@@ -1,5 +1,17 @@
 /** Reviewed sprite sheets: each cell is one vocabulary illustration, in reading order. */
 const sheets = [
+  { file: 'communicatie.svg', aspect: 1600 / 1500, entries: [
+    ['misverstand', 'two people talking: one thinks of a cat, the other of a car'], ['compromis', 'two people each giving a little and meeting in the middle, shaking hands'],
+    ['onderhandelen', 'two business people at a table negotiating over papers'], ['verwijt', 'a woman pointing at a man and blaming him, he looks guilty'],
+    ['bezwaar', 'a man raising his hand to object in a meeting, a red cross on a paper'], ['instemmen', 'a group of people raising their hands to agree, with a big green tick'],
+    ['toegeven', 'a man shrugging and admitting he was wrong, the other person smiling'], ['verontschuldigen', 'a man bowing his head and saying sorry with flowers in his hand'],
+    ['tegenspreken', 'a child arguing back to her mother with crossed arms'], ['onderbreken', 'a man interrupting a woman who is talking, putting up his hand'],
+    ['beschuldigen', 'a police officer pointing at a man and accusing him, the man raises his hands'], ['verzoenen', 'two friends hugging after a fight, a broken heart mended'],
+    ['vergeven', 'a woman putting her hand on a man’s shoulder, forgiving him'], ['geruststellen', 'a mother comforting a frightened child: everything is all right'],
+    ['zwijgen', 'a man keeping silent with his finger on his lips'], ['fluisteren', 'a girl whispering a secret in her friend’s ear'],
+    ['roddelen', 'two neighbours gossiping behind a third person’s back'], ['roddel', 'a speech bubble with a juicy story spreading from ear to ear'],
+    ['geheim', 'a locked diary with a key: a secret'], ['excuus', 'a card with sorry on it and a sad face, held out to someone'],
+  ] },
   { file: 'geneeskunde.svg', aspect: 1600 / 1500, entries: [
     ['diagnose', 'a doctor at a desk explaining a diagnosis to a patient with a chart'], ['behandeling', 'a patient lying on a bed receiving treatment from a drip'],
     ['symptoom', 'a man with symptoms: a red nose, a cough and a hot forehead'], ['chronisch', 'a calendar with every day marked with a pill: a long-lasting illness'],
