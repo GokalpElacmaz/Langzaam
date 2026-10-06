@@ -406,7 +406,7 @@ const coreWords = [
   { id: 'kind', dutch: 'kind', article: 'het', english: 'child', kind: 'target', image: 'child', laterForms: { 'twee-katten': ['kinderen'] } },
   { id: 'deur', dutch: 'deur', article: 'de', english: 'door', kind: 'target', image: 'door', laterForms: { 'twee-katten': ['deuren'] } },
   { id: 'raam', dutch: 'raam', article: 'het', english: 'window', kind: 'target', image: 'window', laterForms: { 'twee-katten': ['ramen'] } },
-  { id: 'auto', dutch: 'auto', article: 'de', english: 'car', kind: 'target', image: 'car' },
+  { id: 'auto', dutch: 'auto', article: 'de', english: 'car', kind: 'target', image: 'car', forms: ["auto's"] },
   { id: 'straat', dutch: 'straat', article: 'de', english: 'street', kind: 'target', image: 'neighbourhood', laterForms: { 'twee-katten': ['straten'] } },
   { id: 'dit', dutch: 'dit', english: 'this', kind: 'structure' },
   { id: 'zijn', dutch: 'zijn', english: 'to be', kind: 'structure', forms: ['is'], laterForms: { 'ik-ben': ['ben', 'bent', 'zijn'], gisteren: ['geweest'], toen: ['was', 'waren'] } },
@@ -869,8 +869,8 @@ const coreWords = [
   { id: 'stelen', dutch: 'stelen', english: 'to steal', kind: 'target', image: 'bike-stolen', forms: ['steel', 'steelt', 'gestolen', 'stal', 'stalen'] },
   { id: 'repareren', dutch: 'repareren', english: 'to repair', kind: 'target', forms: ['repareer', 'repareert', 'gerepareerd', 'repareerde'] },
   { id: 'vernieuwen', dutch: 'vernieuwen', english: 'to renew / to renovate', kind: 'target', image: 'construction', forms: ['vernieuw', 'vernieuwt', 'vernieuwd', 'vernieuwde'] },
-  { id: 'politie', dutch: 'politie', article: 'de', english: 'police', kind: 'target', image: 'police' },
-  { id: 'brug', dutch: 'brug', article: 'de', english: 'bridge', kind: 'target', image: 'bridge', forms: ['bruggen'] },
+  { id: 'politie', dutch: 'politie', article: 'de', english: 'police', kind: 'target', image: 'practice-politieagent' },
+  { id: 'brug', dutch: 'brug', article: 'de', english: 'bridge', kind: 'target', image: 'practice-brug', forms: ['bruggen'] },
   { id: 'plein', dutch: 'plein', article: 'het', english: 'square', kind: 'target', image: 'city', forms: ['pleinen'] },
   { id: 'gebouw', dutch: 'gebouw', article: 'het', english: 'building', kind: 'target', image: 'construction', forms: ['gebouwen'] },
   { id: 'dief', dutch: 'dief', article: 'de', english: 'thief', kind: 'target', image: 'bike-stolen', forms: ['dieven'] },
@@ -883,10 +883,10 @@ const coreWords = [
   { id: 'bibliotheek', dutch: 'bibliotheek', article: 'de', english: 'library', kind: 'target', image: 'library', forms: ['bibliotheken'] },
   { id: 'stichten', dutch: 'stichten', english: 'to found', kind: 'target', forms: ['sticht', 'gesticht', 'stichtte'] },
   { id: 'verwoesten', dutch: 'verwoesten', english: 'to destroy', kind: 'target', forms: ['verwoest', 'verwoestte'] },
-  { id: 'herbouwen', dutch: 'herbouwen', english: 'to rebuild', kind: 'target', image: 'library', forms: ['herbouw', 'herbouwt', 'herbouwd', 'herbouwde'] },
+  { id: 'herbouwen', dutch: 'herbouwen', english: 'to rebuild', kind: 'target', image: 'library', forms: ['herbouw', 'herbouwt', 'herbouwd', 'herbouwde', 'herbouwden'] },
   { id: 'toren', dutch: 'toren', article: 'de', english: 'tower', kind: 'target', image: 'library', forms: ['torens'] },
   { id: 'kerk', dutch: 'kerk', article: 'de', english: 'church', kind: 'target', image: 'church', forms: ['kerken'] },
-  { id: 'beroemd', dutch: 'beroemd', english: 'famous', kind: 'target', forms: ['beroemde'] },
+  { id: 'beroemd', dutch: 'beroemd', english: 'famous', kind: 'target', forms: ['beroemde', 'beroemder', 'beroemdst', 'beroemdste'] },
 
   // 31 — Ik laat mijn fiets repareren
   { id: 'laten', dutch: 'laten', english: 'to let / to have (something done) · ik laat, hij laat — same spelling as laat (late)', kind: 'target', forms: ['gelaten', 'liet', 'lieten'] },
@@ -1077,7 +1077,7 @@ export const volumes = [
 ];
 
 /** Proper names may appear anywhere; they are never tracked as vocabulary. */
-export const names = ['Bram', 'Lotte', 'Max', 'Leuven', 'Gent', 'Brussel', 'Antwerpen', 'Sofie', 'Tom', 'Emma', 'Jonas', 'Noor', 'Mimi', 'België', 'Spanje', 'Oostende', 'Claes', 'Duitsland', 'Amerika', 'Europa', 'Nederland', 'Frankrijk', 'Vlaanderen', 'Wallonië', 'Karim', 'Sarah', 'Janssens', 'Ines', 'Pieter', 'Yasmine'];
+export const names = ['Bram', 'Lotte', 'Max', 'Leuven', 'Gent', 'Brussel', 'Antwerpen', 'Sofie', 'Tom', 'Emma', 'Jonas', 'Noor', 'Mimi', 'België', 'Spanje', 'Oostende', 'Claes', 'Duitsland', 'Amerika', 'Europa', 'Nederland', 'Frankrijk', 'Vlaanderen', 'Wallonië', 'Karim', 'Sarah', 'Janssens', 'Ines', 'Pieter', 'Yasmine', 'Wouter'];
 
 export const grammarPoints = [
   { id: 'dit-is', title: 'Dit is een …', summary: 'Naming what you see: “Dit is een huis.”' },

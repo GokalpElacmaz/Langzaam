@@ -26,7 +26,7 @@ test('splitting pages preserves every authored answer, page ID and recall event 
   });
   const moved = steps.find(step => step.id === 'wat-is-dit-35-dictation').items[0];
   const state = recordEncounter(createInitialState(), ['vrouw'], true, 1, `passed:${moved.progressId}`);
-  assert.equal(recordEncounter(state, ['vrouw'], true, 2, 'passed:wat-is-dit-35:9'), state);
+  assert.equal(recordEncounter(state, ['vrouw'], true, 2, 'passed:wat-is-dit-35:17'), state);
 });
 
 test('legacy bookmarks after a split resolve to the same authored page', () => {

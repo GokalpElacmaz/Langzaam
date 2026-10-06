@@ -807,11 +807,11 @@ export default [
     items: [
       { nl: 'twee ___', cue: 'examen', answer: 'examens' },
       { nl: 'Hij ___ het niet.', cue: 'weten', answer: 'weet' },
-      { nl: '___ jij het?', cue: 'begrijpen', answer: 'Begrijp' },
+      { en: 'Lotte is in her room, because it is raining and she is tired. (use omdat)', answer: 'Lotte is in haar kamer, omdat het regent en zij moe is.', accept: ['Lotte is in haar kamer, omdat het regent en ze moe is.'] },
       { nl: 'Lotte is thuis, omdat zij vrijdag een examen ___.', cue: 'hebben', answer: 'heeft' },
       { nl: 'Ik ga niet, want morgen ___ ik een examen.', cue: 'hebben', answer: 'heb' },
       { nl: 'Als het regent, ___ Max niet naar het park.', cue: 'gaan', answer: 'gaat' },
-      { nl: 'Er ___ drie kamers in het huis.', cue: 'zijn', answer: 'zijn' },
+      { en: 'Do you know where Bram is? I think that he is working in the house. (one person)', answer: 'Weet jij waar Bram is? Ik denk dat hij in het huis werkt.', accept: ['Weet je waar Bram is? Ik denk dat hij in het huis werkt.', 'Weet jij waar Bram is? Ik denk dat hij in huis werkt.', 'Weet je waar Bram is? Ik denk dat hij in huis werkt.'] },
       { nl: 'Bram is thuis.', task: 'Start with “Ik denk dat”', answer: 'Ik denk dat Bram thuis is.' },
       { nl: 'Waar is mijn telefoon?', task: 'Start with “Ik weet niet”', answer: 'Ik weet niet waar mijn telefoon is.' },
       { nl: 'Waar is mijn sleutel? Ik weet niet waar ___ is.', cue: 'hij / het', answer: 'hij' },

@@ -908,9 +908,9 @@ export default [
       { en: 'Bram has no bike, but he walks faster than Lotte.', answer: 'Bram heeft geen fiets, maar hij loopt sneller dan Lotte.' },
       { en: 'The long coat is the most expensive.', answer: 'De lange jas is het duurst.', accept: ['De lange jas is het duurste.', 'De lange jas is de duurste.'] },
       { image: 'snail', nl: 'Is dit een hond?', answer: 'Nee, dit is een slak.', accept: ['Nee, dit is geen hond.', 'Nee, dit is geen hond, maar een slak.', 'Nee, dit is geen hond. Dit is een slak.', 'Nee, het is een slak.', 'Nee, het is geen hond.'] },
-      { en: 'Is it snowing outside?', answer: 'Sneeuwt het buiten?' },
+      { en: 'If it snows outside, Lotte would rather drink tea than coffee.', answer: 'Als het buiten sneeuwt, drinkt Lotte liever thee dan koffie.' },
       { en: 'A coffee costs three euros.', answer: 'Een koffie kost drie euro.' },
-      { listen: 'Als het sneeuwt, is de trein altijd langzamer.' },
+      { listen: 'Als het sneeuwt, is de trein altijd langzamer, en dan komt Bram laat thuis.' },
     ],
   },
   {

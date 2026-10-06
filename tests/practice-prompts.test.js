@@ -115,7 +115,7 @@ test('standard twenty-word practice keeps stable page IDs and all target context
     ...[0, 1, 2, 3].map(i => 'listen-' + i),
     ...[0, 1, 2, 3].map(i => 'recall-' + i),
     'review-0', 'review-1', 'story', 'story-questions',
-    'arrange-0', 'arrange-1', 'arrange-2', 'last-look', 'complete',
+    'arrange-0', 'arrange-1', 'arrange-2', 'last-look', 'challenge-0', 'challenge-1', 'complete',
   ];
   for (const module of practiceModules) {
     const steps = build(module);

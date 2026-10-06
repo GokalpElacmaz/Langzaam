@@ -159,7 +159,7 @@ function Drill({ step, preferences, encounter, onDone, onStuck }) {
   }
   const wrong = statuses.filter(s => s === 'wrong').length;
   const firstOpen = statuses.findIndex(s => s !== 'correct');
-  return <form id={`check-${step.id}`} onSubmit={check} className={`drill ${step.layout === 'table' ? 'drill-table' : ''}`} noValidate>
+  return <form id={`check-${step.id}`} onSubmit={check} className={`drill ${step.layout === 'table' ? 'drill-table' : ''} ${step.responseLines ? 'drill-messages' : ''}`} noValidate>
     {step.image && <Illustration className="drill-hero" image={step.image} alt={imageAlt(step.image)} />}
     {step.layout === 'table' && step.verb && <div className="drill-table-head" lang="nl">{step.verb}{step.verbEn && <small>{step.verbEn}</small>}</div>}
     <div className="drill-items">{step.items.map((item, i) => <DrillItem key={i} {...{ item, step, index: i, value: values[i], status: statuses[i], revealed, translations: preferences.translations }} autoFocus={i === 0 && !item.listen && !step.choices && !item.choices} onChange={value => { setValues(v => v.map((old, j) => j === i ? value : old)); setStatuses(s => s.map((old, j) => j === i && old === 'wrong' ? null : old)); }} />)}</div>

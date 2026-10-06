@@ -331,3 +331,51 @@ for (const viewport of viewports) {
     expect(errors).toEqual([]);
   });
 }
+
+for (const width of [375, 1440]) {
+  test(`cumulative practice endings can be edited and solved at ${width}px`, async ({ page }) => {
+    test.setTimeout(240_000);
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/');
+    for (const lesson of publishedLessons.filter(lesson => lesson.track === 'practice')) {
+      const challenges = lesson.steps.slice(-3, -1);
+      await page.evaluate(({ id, first }) => {
+        const state = JSON.parse(localStorage.getItem('langzaam-v2'));
+        state.positionStepIds = { ...state.positionStepIds, [id]: first };
+        localStorage.setItem('langzaam-v2', JSON.stringify(state));
+      }, { id: lesson.id, first: challenges[0].id });
+      await page.reload();
+      await page.goto(`/#lesson/${lesson.id}`);
+      for (const step of challenges) {
+        await expect(page.getByRole('heading', { name: `${step.title}.`, exact: true })).toBeVisible();
+        await expect(page.locator('textarea.drill-input')).toHaveCount(4);
+        await expect(page.locator('.drill-image.vocabulary-illustration')).toHaveCount(4);
+        const loaded = await page.locator('.drill-image image').evaluateAll(nodes => Promise.all(nodes.map(node => new Promise(resolve => {
+          const img = new Image();
+          img.onload = () => resolve(img.naturalWidth > 0);
+          img.onerror = () => resolve(false);
+          img.src = node.getAttribute('href');
+        }))));
+        expect(loaded).toEqual([true, true, true, true]);
+        await assertNoHorizontalOverflow(page);
+        // Missing parts of a message must not count as a complete answer.
+        await page.locator('textarea').first().fill('ik');
+        await page.getByRole('button', { name: 'Check my answers', exact: true }).click();
+        await expect(page.getByRole('status')).toContainText('still need work');
+        await solve(page, step);
+        expect(await page.locator('textarea').evaluateAll(nodes => nodes.every(node => node.scrollHeight <= node.clientHeight + 2))).toBe(true);
+        if (shots && ['a1-thuis', 'a1-doen', 'a2-digitaal', 'a2-sport'].includes(lesson.id)) {
+          await page.screenshot({ path: `${shots}/${step.id}-${width}.png`, fullPage: true });
+        }
+        await page.getByRole('button', { name: 'Check my answers', exact: true }).click();
+        await expect(page.getByRole('status')).toContainText('Correct.');
+        await assertNoHorizontalOverflow(page);
+        await page.getByRole('button', { name: 'Turn the page', exact: true }).click();
+      }
+      await expect(page.getByRole('button', { name: 'Finish this lesson', exact: true })).toBeVisible();
+    }
+    expect(errors).toEqual([]);
+  });
+}

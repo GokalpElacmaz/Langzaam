@@ -840,11 +840,11 @@ export default [
     type: 'drill', title: 'The whole lesson in one round', grammar: ['modals', 'infinitive-end', 'dt-rule', 'de-het', 'dit-is', 'geen', 'er-is-zijn', 'adjective-e', 'plural', 'numbers', 'possessives', 'geen-niet', 'v2-inversion', 'yes-no-question', 'question-word', 'present-regular', 'spelling-stem'],
     instruction: 'A final, demanding round: this lesson and everything before it, mixed. Type every answer.',
     items: [
-      { nl: '___ keuken', cue: 'de / het', answer: 'de' },
+      { en: 'Can you drive? No, but I can swim very well. (one person)', answer: 'Kan jij rijden? Nee, maar ik kan heel goed zwemmen.', accept: ['Kan je rijden? Nee, maar ik kan heel goed zwemmen.'] },
       { nl: '___ jaar', cue: 'de / het', answer: 'het' },
       { nl: 'Hij ___ naar Gent.', cue: 'rijden', answer: 'rijdt' },
       { nl: '___ jij met de fiets?', cue: 'rijden', answer: 'Rijd' },
-      { nl: 'Bram ___ koffie drinken.', cue: 'willen', answer: 'wil' },
+      { nl: 'Bram drinkt koffie.', task: 'Add “willen” and start with “morgen”', answer: 'Morgen wil Bram koffie drinken.' },
       { nl: 'Jij ___ goed zwemmen.', cue: 'kunnen', answer: 'kunt', accept: ['kan'] },
       { nl: 'Lotte ___ heel goed Engels.', cue: 'spreken', answer: 'spreekt' },
       { nl: 'Er ___ vier stoelen in de keuken.', cue: 'is / zijn', answer: 'zijn' },

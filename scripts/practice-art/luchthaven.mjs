@@ -1,0 +1,39 @@
+import { C, p, c, e, r, g, at, shadow, glow, marks, man, woman, stand, bust, hand, cloud } from './lib.mjs';
+
+const hall = () => g('', r(0, 0, 400, 300, '#ebeee9', 0, { stroke: 'none' }), r(0, 250, 400, 50, '#cfd2c8', 0, { stroke: 'none' }), r(0, 30, 400, 120, C.water, 0, { stroke: 'none', opacity: '.35' }));
+const plane = (x, y, s = 1, rot = 0) => g(`translate(${x} ${y}) rotate(${rot}) scale(${s})`, p('M-120 0Q-120 -18 -96 -18H90Q120 -18 130 0Q120 12 90 12H-96Q-120 12 -120 0Z', C.white, 2.4),
+  p('M-20 -6L-60 -60H-40L20 -6ZM-20 6L-60 50H-40L20 6Z', C.grey2, 2), p('M-110 -14L-126 -50H-110L-90 -14Z', C.brick, 2), ...[-70, -50, -30, -10, 10, 30, 50].map((cx) => c(cx, -4, 4, C.water, 1.2)));
+const suitcase = (x, y, s = 1, fill = C.blue) => at(x, y, s, r(-36, -80, 72, 90, fill, 2.4, { rx: 8 }), p('M-14 -80V-96H14V-80', 'none', 4), p('M0 -100V-130', 'none', 4), r(-12, -136, 24, 8, C.dark, 1.4), c(-24, 14, 7, C.dark, 1.4), c(24, 14, 7, C.dark, 1.4));
+const screen = (x, y, w, h) => g('', r(x, y, w, h, C.dark, 2.4), ...Array.from({ length: 4 }, (_, i) => marks(`M${x + 12} ${y + 18 + i * 18}H${x + w * 0.45}M${x + w * 0.55} ${y + 18 + i * 18}H${x + w - 12}`, i === 1 ? C.yellow : C.white, 3)));
+const pass = (x, y, s = 1, rot = 0) => g(`translate(${x} ${y}) rotate(${rot}) scale(${s})`, r(-90, -40, 180, 80, C.white, 2.4, { rx: 6 }), r(-90, -40, 180, 20, C.blue2, 2.4), marks('M-74 0H20M-74 16H0', C.dark, 2), p('M40 -20V40', 'none', 1.6, { strokeDasharray: '4 3' }), plane(64, 10, 0.12));
+
+export default [
+  { word: 'luchthaven', alt: 'an airport terminal building with a plane taking off behind it', art: g('', r(0, 0, 400, 300, '#e3ebee', 0, { stroke: 'none' }), r(0, 230, 400, 70, C.grey3, 0, { stroke: 'none' }), p('M30 230V140Q200 90 370 140V230Z', C.water, 2.4), p('M30 160H370', 'none', 2), plane(270, 70, 0.6, -14), r(180, 60, 20, 80, C.grey2, 2), r(170, 50, 40, 20, C.dark, 2)) },
+  { word: 'vlucht', alt: 'a plane flying above the clouds', art: g('', r(0, 0, 400, 300, '#dbe7ee', 0, { stroke: 'none' }), cloud(90, 220, 1.2), cloud(310, 240, 1.4), plane(200, 120, 1)) },
+  { word: 'instappen', alt: 'passengers walking up the steps into the plane', art: g('', r(0, 0, 400, 300, '#e3ebee', 0, { stroke: 'none' }), r(0, 250, 400, 50, C.grey3, 0, { stroke: 'none' }), plane(240, 120, 1.3),
+    p('M80 250L170 136H186L110 250Z', C.grey2, 2), stand(120, 210, 0.4, woman()), stand(150, 170, 0.4, man())) },
+  { word: 'gate', alt: 'a departure gate with a sign and a door to the plane', art: g('', hall(), r(140, 60, 120, 40, C.yellow, 2.4), marks('M160 80H240', C.dark, 4), r(150, 120, 100, 130, C.grey2, 2.4), r(160, 130, 80, 120, C.water, 1.6), seatsRow()) },
+  { word: 'handbagage', alt: 'a small backpack and a small trolley case allowed in the cabin', art: g('', hall(), shadow(200, 262, 120), suitcase(250, 240, 0.9, C.brick), p('M110 160Q110 120 150 120Q190 120 190 160V250H110Z', C.green3, 2.4), p('M130 170H170V210H130Z', C.green2, 1.8)) },
+  { word: 'douane', alt: 'a customs officer checking a suitcase on a table', art: g('', hall(), r(150, 180, 220, 70, C.grey2, 2.4), suitcase(260, 180, 0.8, C.blue), stand(90, 272, 0.75, man({ jacket: C.blue2, sleeve: C.blue2, trousers: C.dark })), p('M70 64H110L106 76H74Z', C.dark, 2)) },
+  { word: 'annuleren', alt: 'a departures board with one flight crossed out in red', art: g('', hall(), screen(60, 50, 280, 100), p('M66 82H334', 'none', 4, { stroke: C.brick }), r(160, 180, 80, 40, C.brick, 2.2, { rx: 6 }), p('M184 190L216 210M216 190L184 210', 'none', 4, { stroke: C.white })) },
+  { word: 'landen', alt: 'a plane touching down on a runway', art: g('', r(0, 0, 400, 300, '#e3ebee', 0, { stroke: 'none' }), r(0, 220, 400, 80, C.grey3, 0, { stroke: 'none' }), marks('M20 260H80M120 260H180M220 260H280M320 260H380', C.white, 5), plane(220, 196, 0.9, 6), marks('M60 200L100 210M70 180L110 196', C.grey, 2)) },
+  { word: 'opstijgen', alt: 'a plane taking off from the runway, nose up', art: g('', r(0, 0, 400, 300, '#e3ebee', 0, { stroke: 'none' }), r(0, 240, 400, 60, C.grey3, 0, { stroke: 'none' }), plane(220, 150, 0.9, -24), marks('M60 230L100 214M80 246L120 232', C.grey, 2)) },
+  { word: 'stewardess', alt: 'a flight attendant in uniform in the aisle of a plane', art: g('', r(0, 0, 400, 300, '#eceff0', 0, { stroke: 'none' }), ...[40, 300].map((x) => g('', r(x, 150, 60, 80, C.blue2, 2, { rx: 8 }), r(x, 120, 60, 40, C.blue2, 2, { rx: 8 }))), stand(200, 272, 0.82, woman({ top: C.blue2, skirt: C.blue2 })), p('M186 84L200 92 214 84', 'none', 4, { stroke: C.brick })) },
+  { word: 'boardingpas', alt: 'a boarding pass with a plane icon', art: g('', hall(), shadow(200, 252, 120), pass(200, 150, 1.4, -6)) },
+  { word: 'terminal', alt: 'a large airport hall with a high glass roof and travellers', art: g('', r(0, 0, 400, 300, '#ebeee9', 0, { stroke: 'none' }), p('M0 120Q200 0 400 120V250H0Z', C.water, 2.4, { opacity: '.6' }), ...[80, 160, 240, 320].map((x) => p(`M${x} ${x === 80 || x === 320 ? 80 : 50}V250`, 'none', 2)), r(0, 250, 400, 50, '#cfd2c8', 0, { stroke: 'none' }),
+    stand(120, 272, 0.45, man()), stand(260, 272, 0.45, woman()), suitcase(300, 266, 0.35)) },
+  { word: 'bagageband', alt: 'suitcases going round on the baggage carousel', art: g('', hall(), r(30, 200, 340, 40, C.dark, 2.4, { rx: 20 }), marks('M50 220H350', C.grey, 2), suitcase(110, 214, 0.5, C.brick), suitcase(200, 214, 0.5, C.blue), suitcase(290, 214, 0.5, C.yellow2)) },
+  { word: 'inchecken', alt: 'a traveller handing over a suitcase at the check-in desk', art: g('', hall(), r(200, 170, 180, 80, C.grey2, 2.4), r(280, 120, 60, 50, C.dark, 2), at(320, 180, 0.6, bust({ style: 'bun', shirt: C.blue2 })), stand(110, 272, 0.75, man()), suitcase(190, 250, 0.6, C.brick)) },
+  { word: 'vertrekhal', alt: 'the departures hall with a big board and travellers with suitcases', art: g('', hall(), screen(100, 40, 200, 90), p('M70 50L90 30M88 46L96 38', 'none', 0), plane(60, 70, 0.18, -20), stand(150, 272, 0.55, woman()), suitcase(190, 266, 0.4, C.green3), stand(280, 272, 0.55, man()), suitcase(316, 266, 0.4, C.blue)) },
+  { word: 'aankomsthal', alt: 'family waiting with flowers in the arrivals hall', art: g('', hall(), plane(340, 70, 0.18, 20), stand(110, 272, 0.6, woman({ top: C.purple })), stand(200, 272, 0.6, man({ jacket: C.rust, sleeve: C.rust })), p('M240 140L250 110 270 110 280 140Z', C.pink, 2), c(260, 104, 10, C.yellow2, 1.4), stand(310, 272, 0.6, woman())) },
+  { word: 'paspoortcontrole', alt: 'an officer in a booth checking a passport', art: g('', hall(), r(200, 120, 160, 130, C.grey2, 2.4), r(220, 140, 120, 60, C.water, 1.8), at(280, 196, 0.6, bust({ shirt: C.blue2 })), stand(110, 272, 0.75, woman()), r(170, 150, 30, 40, C.brick2, 1.8)) },
+  { word: 'gangpad', alt: 'the long aisle between the rows of seats in a plane', art: g('', r(0, 0, 400, 300, '#eceff0', 0, { stroke: 'none' }), p('M150 300L185 60H215L250 300Z', C.brick, 0, { stroke: 'none', opacity: '.5' }),
+    ...[0, 1, 2, 3].flatMap((i) => [r(40 + i * 24, 190 - i * 40, 90 - i * 18, 70 - i * 12, C.blue2, 1.8, { rx: 6 }), r(270 - i * 6, 190 - i * 40, 90 - i * 18, 70 - i * 12, C.blue2, 1.8, { rx: 6 })])) },
+  { word: 'rolkoffer', alt: 'a suitcase on wheels with a long handle', art: g('', hall(), shadow(200, 262, 80), suitcase(200, 250, 1.4, C.yellow2)) },
+  { word: 'bestemming', alt: 'a map with a dotted line from Belgium to a red pin in Spain', art: g('', r(0, 0, 400, 300, '#e3ebe0', 0, { stroke: 'none' }), p('M60 40Q140 30 200 60Q260 50 340 80L360 260Q240 280 160 250Q80 270 40 240Z', C.sand, 2.4), p('M250 80Q220 140 160 200', 'none', 3, { strokeDasharray: '8 6' }),
+    c(250, 80, 8, C.blue2, 1.6), p('M160 214L148 190Q148 174 160 174Q172 174 172 190Z', C.brick, 2), c(160, 188, 4, C.white, 0, { stroke: 'none' })) },
+];
+
+function seatsRow() {
+  return g('', ...[40, 280].map((x) => g('', ...[0, 1, 2].map((i) => r(x + i * 28, 210, 24, 30, C.blue2, 1.6, { rx: 4 })))));
+}

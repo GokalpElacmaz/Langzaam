@@ -893,7 +893,11 @@ export default [
       { en: 'Do you know Tom? — Yes, I know him.', answer: 'Ken jij Tom? Ja, die ken ik.', accept: ['Ken jij Tom? Ja, ik ken hem.'] },
       { en: 'Lotte is at home, because she is ill. (use omdat)', answer: 'Lotte is thuis, omdat zij ziek is.' },
       { en: 'The hotel that Bram has found is by the sea.', answer: 'Het hotel dat Bram gevonden heeft, is aan zee.', accept: ['Het hotel dat Bram heeft gevonden, is aan zee.'] },
-      { listen: 'Ken jij de man die ik gisteren ontmoet heb?' },
+      { image: 'neighbours', nl: 'Wie zijn dit? (de buren — zij wonen in onze straat)', answer: 'Dit zijn de buren die in onze straat wonen.' },
+      { nl: 'Wij ontmoeten de buren in het park.', task: 'Use the perfect and start with “gisteren”', answer: 'Gisteren hebben wij de buren in het park ontmoet.', accept: ['Gisteren hebben we de buren in het park ontmoet.'] },
+      { en: 'The woman who lives in our street knows where Bram works.', answer: 'De vrouw die in onze straat woont, weet waar Bram werkt.' },
+      { en: 'I don’t know the man who helped Lotte, but I know where he lives.', answer: 'Ik ken de man niet die Lotte geholpen heeft, maar ik weet waar hij woont.', accept: ['Ik ken de man niet die Lotte heeft geholpen, maar ik weet waar hij woont.', 'Ik ken de man die Lotte geholpen heeft niet, maar ik weet waar hij woont.', 'Ik ken de man die Lotte heeft geholpen niet, maar ik weet waar hij woont.'] },
+      { listen: 'Ken jij de man die ik gisteren in het park ontmoet heb? Hij is onze nieuwe buurman.' },
     ],
   },
   {

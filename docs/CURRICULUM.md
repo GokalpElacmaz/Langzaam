@@ -9,16 +9,16 @@ Only reviewed, sufficiently complete lessons are available; the app identifies u
 | 0 | 1–10, plus vocabulary practice | A1 | First things first |
 | 1 | 11–12, plus vocabulary practice | A2 | A life in Dutch |
 | 2 | 13–18, plus vocabulary practice | A2 | More to say |
-| 3 | 19–24 (drafts) | B1 | A new year in Leuven |
-| 4 | 25–30 (drafts) | B1 | Work and the city |
+| 3 | 19–24, plus vocabulary practice | B1 | A new year in Leuven |
+| 4 | 25–30, plus vocabulary practice | B1 | Work and the city |
 | 5 | 31–36 (drafts) | B2 | City and society |
 | 6 | 37–42 (drafts) | B2 | Academic Dutch |
 
 Numbers in the story bible below refer to the original grammar lesson files, not their current display
 position. IDs are stable so inserting practice does not erase saved progress. Current counts, open work and
 verification results are recorded in [CURRICULUM-EXPANSION.md](CURRICULUM-EXPANSION.md).
-The current course has 56 published lessons (18 core and 38 practice), with 1,004 distinct entries:
-510 in A1 and 494 first introduced in A2. All existing lesson pages, answers and IDs are preserved.
+The current course has 106 published lessons (30 core and 76 practice), with 2,005 distinct entries:
+510 in A1, 494 first introduced in A2 and 1,001 first introduced in B1. All existing lesson pages, answers and IDs are preserved.
 All published lessons are unlocked at the user's request; unpublished drafts remain unavailable.
 
 Cumulative editorial vocabulary goals are **A1: 500–1,000; A2: 1,000–1,500; B1: 2,000–2,500;
@@ -38,7 +38,8 @@ is not an A1 qualification.
    lesson, but once is enough.
    **Practice lessons.** Aim for twenty genuinely new entries and 250 answers. The allowed ranges are
    **15–25 new entries and 245–300 answers**, depending on topic, repetition and difficulty.
-   All 38 current practice modules have 20 targets, 36 pages and an 83% typed-answer share. These
+   All 76 current practice modules have 20 targets, 38 pages, 258 answers and an 83–84% typed-answer share;
+   each ends with eight final-challenge items that mix its words with the grammar of the lesson it follows. These
    authoring ranges do not change any existing core or practice lesson.
    Each target has at least two distinct authored contexts and twelve uses, plus typed recall, dictation,
    grammar transformations and comprehension. Twenty earlier targets are revisited in a bounded schedule;
@@ -269,7 +270,13 @@ Each lesson moves through the same parts (set `part` on the first page of each):
    deliberately tempting (“woont” when “woon” is right).
 4. **Read** — an 8–12 line story or dialogue that continues the story bible, then comprehension
    questions and full-sentence answers.
-5. **Write** — dictation, translation from English (8+ sentences), and final review drills grouped by response format.
+5. **Write** — the hardest part of the lesson, modelled on app lesson 10 (*Vandaag*, `06-vandaag.js`):
+   a dictation of eight real sentences (several clauses, not single words); “Now say it in Dutch” with about
+   thirteen sentences that mix this lesson’s grammar with earlier points; an `arrange` page whose instruction names
+   its traps; and **“The whole course in one round”** — 14–20 items with at most 40 % one-word answers, at least four
+   `task` transformations, four whole sentences to translate, one picture question and a long `listen` sentence.
+   `tests/lesson-endings.test.js` checks every published core lesson against this, and also rejects stray
+   self-corrections (“… — nee: …”) in lesson text.
 6. **complete** — the closing page.
 
 ## Vocabulary-practice authoring
@@ -383,7 +390,9 @@ lesson-author agent to write lesson 7 from plan.js, then the dutch-reviewer agen
 
 1. For an original grammar lesson, add its plan to `coreLessonPlan` and its words to the base catalog in `src/curriculum/plan.js`.
 2. Write `src/curriculum/lessons/NN-id.js` and import it in `src/content.js`.
-3. Run `node scripts/validate-content.mjs <id>` until it passes.
+3. Run `node scripts/validate-content.mjs <id>` until it passes; from volume three on, `node scripts/recycling-gaps.mjs <id>`
+   lists the earlier words and grammar the lesson still has to bring back (`src/curriculum/review-pages.js` builds
+   recall and listening pages for the remaining words).
 4. Commission missing pictures (see `.claude/agents/illustrator.md`) and regenerate audio with
    `node scripts/generate-audio.mjs`.
 5. Review the Dutch, answer alternatives and illustrations, fix findings, then run `npm test` and browser checks. Parallel authoring and review can use agents with clearly separated file ownership under the session instructions.

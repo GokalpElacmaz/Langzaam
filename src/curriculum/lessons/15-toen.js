@@ -818,10 +818,10 @@ export default [
     items: [
       { nl: 'Vandaag woont Bram in Leuven, maar vroeger ___ hij in Oostende.', cue: 'wonen', answer: 'woonde' },
       { nl: 'Wij ___ elke dag in de zee.', cue: 'zwemmen', answer: 'zwommen' },
-      { nl: 'Opa ___ een uur op de trein.', cue: 'wachten', answer: 'wachtte' },
+      { image: 'photo', nl: 'Wat deed oma op het strand?', answer: 'Oma maakte een foto.', accept: ['Zij maakte een foto.', 'Oma nam een foto.', 'Zij nam een foto.'] },
       { nl: 'Lotte heeft vrijdag een examen. Op school in Antwerpen ___ zij elk jaar examens.', cue: 'hebben', en: 'Lotte has an exam on Friday. At school in Antwerp she had exams every year.', answer: 'had' },
       { nl: 'Lotte ___ de oude foto heel mooi.', cue: 'vinden', en: 'Lotte thinks the old photo is very beautiful. (present!)', answer: 'vindt' },
-      { nl: 'Oma en opa ___ vroeger graag met de trein.', cue: 'reizen', answer: 'reisden' },
+      { en: 'When we arrived at the sea, grandpa was already waiting at the station.', answer: 'Toen wij aan zee aankwamen, wachtte opa al op het station.', accept: ['Toen we aan zee aankwamen, wachtte opa al op het station.', 'Toen wij aan de zee aankwamen, wachtte opa al op het station.'] },
       { nl: 'Toen de trein ___, stond oma op het station.', cue: 'aankomen', answer: 'aankwam' },
       { nl: 'Hij ___ het niet.', cue: 'weten', en: 'He didn’t know.', answer: 'wist' },
       { nl: 'Lotte ___: “Waar is Tom?”', cue: 'vragen', en: 'Lotte asked: “Where is Tom?”', answer: 'vroeg' },

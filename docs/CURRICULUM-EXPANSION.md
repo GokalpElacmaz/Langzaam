@@ -1,8 +1,9 @@
 # Curriculum expansion checkpoint
 
-Updated 2026-10-05. Existing lessons are categorized as A1, A2, B1 and B2 without changing lesson
+Updated 2026-10-06. Existing lessons are categorized as A1, A2, B1 and B2 without changing lesson
 contents. Eight new A2 practice lessons follow transport, bringing published A2 coverage to its
-1,000-entry minimum. The earlier review record remains in [LESSON-REVIEW-2026-10-04.md](LESSON-REVIEW-2026-10-04.md).
+1,000-entry minimum. Core lessons 19–30 are published at B1, and thirty-eight B1 practice lessons placed
+between them bring B1 coverage to its 2,000-entry minimum. The earlier review record remains in [LESSON-REVIEW-2026-10-04.md](LESSON-REVIEW-2026-10-04.md).
 
 ## User requirements
 
@@ -14,19 +15,69 @@ check image meaning and cropping, and keep each exercise page’s answer format 
 
 ## Available course
 
-**56 lessons: 18 core grammar lessons and 38 vocabulary-practice lessons.** Every practice lesson has
-36 stable page IDs, 250 answers, 208 typed answers (83%), twenty target entries and twenty earlier
-entries for review. The builder and validator also support variable topic sizes.
+**106 lessons: 30 core grammar lessons and 76 vocabulary-practice lessons.** Every practice lesson has
+38 stable page IDs, 258 answers (about 84% typed), twenty target entries, twenty earlier entries for review
+and a closing final challenge of eight whole-sentence tasks. The builder and validator also support variable topic sizes.
 
 | Level | Available lessons | New distinct entries | Cumulative coverage | Cumulative goal |
 | --- | ---: | ---: | ---: | ---: |
 | A1 | 28 | 510 | 510 | 500–1,000 |
 | A2 | 28 | 494 | 1,004 | 1,000–1,500 |
-| B1 | 0 | 0 | 1,004 | 2,000–2,500 |
-| B2 | 0 | 0 | 1,004 | 4,000–5,000 |
+| B1 | 50 | 1,001 | 2,005 | 2,000–2,500 |
+| B2 | 0 | 0 | 2,005 | 4,000–5,000 |
 
 Volumes 0 / 1–2 / 3–4 / 5–6 map to A1 / A2 / B1 / B2. Keep volume numbers for the original authoring
 rules and saved navigation. `levels.js` defines goals; `levelCoverage` derives published coverage.
+
+### 2026-10-06 batch: thirty-eight B1 practice lessons
+
+Each B1 practice lesson sits after the core lesson whose grammar it revisits (`after`), so a learner meets it
+right after that grammar. Every one has twenty new entries (checked with `node scripts/word-check.mjs`, which
+also refuses words owned by the drafts 31–42), two contexts per entry, twenty grammar tasks (ten rewrites, ten
+gaps), an eight-line story continuing the story bible, eight questions and an eight-item final challenge in
+`src/curriculum/practice/final-challenges.js`. All Dutch stays within the vocabulary published before the
+anchor lesson. Each has a hand-drawn twenty-picture sheet in `scripts/practice-art/<topic>.mjs`.
+
+| Module | After | Title | Grammar revisited (first four) |
+| --- | --- | --- | --- |
+| b1-relaties | hem-haar | Sofie gaat trouwen | object-pronouns, indirect-object, van-voor-bij, perfect-hebben |
+| b1-school | hem-haar | Een dag op de school van Noor | object-pronouns, indirect-object, perfect-hebben, separable |
+| b1-meubels | op-de-kast | Een zetel voor Tom | position-verbs, place-prepositions, er-daar-place, object-pronouns |
+| b1-kamperen | op-de-kast | Een weekend op de camping | position-verbs, place-prepositions, object-pronouns, separable-perfect |
+| b1-bank | hoeveel-kost | Geld op de bank | numbers-big, dates, er-quantity, indirect-object |
+| b1-zee | hoeveel-kost | Een dag aan zee | er-quantity, numbers, object-pronouns, position-verbs |
+| b1-cultuur | wachten-op | Emma speelt toneel | verb-preposition, er-preposition, waar-preposition, object-pronouns |
+| b1-weer | wachten-op | Een jaar met de weerman | verb-preposition, waar-preposition, object-pronouns, position-verbs |
+| b1-voetbal | wachten-op | De finale in het stadion | verb-preposition, waar-preposition, object-pronouns, perfect-hebben |
+| b1-studie | terwijl | Een nieuw semester | time-conjunctions, hoewel-zodat, of-whether, verb-final |
+| b1-landschap | terwijl | Wandelen in Wallonië | time-conjunctions, hoewel-zodat, verb-final, perfect-hebben |
+| b1-keuken | om-te | Koken voor vrienden | om-te, hoeven-te, demonstratives, time-conjunctions |
+| b1-lichaam | om-te | Tom in de sportschool | om-te, hoeven-te, demonstratives, reflexive |
+| b1-ongeluk | had-gedaan | Uitgegleden op het ijs | pluperfect, indefinite-pronouns, niet-meer, perfect-zijn |
+| b1-boerderij | had-gedaan | Een weekend op de boerderij | pluperfect, indefinite-pronouns, niet-meer, perfect-hebben |
+| b1-kantoor | kunt-u | Op kantoor in Brussel | time-conjunctions, hoewel-zodat, verb-final, position-verbs |
+| b1-klachten | kunt-u | Het apparaat is kapot | formal-u, polite-zou, modal-particles, pluperfect |
+| b1-gezondheid | kunt-u | Bij de huisarts | formal-u, polite-zou, modal-particles, reflexive |
+| b1-verbouwen | kunt-u | Het huis wordt verbouwd | formal-u, polite-zou, modal-particles, perfect-hebben |
+| b1-luchthaven | als-ik-rijk-was | Op de luchthaven | hypothetical-zou, advice-zou, wishes, pluperfect |
+| b1-emoties | als-ik-rijk-was | Wachten op het cijfer | hypothetical-zou, advice-zou, wishes, reflexive |
+| b1-dieren | als-ik-rijk-was | Dieren van de wereld | comparative, superlative, relative-clause, hypothetical-zou |
+| b1-mode | als-ik-rijk-was | Iets moois voor het feest | hypothetical-zou, advice-zou, wishes, adjective-e |
+| b1-verkeer | sollicitatie | Met de auto naar Brussel | pluperfect, indefinite-pronouns, niet-meer, perfect-hebben |
+| b1-werk | sollicitatie | Het bedrijf waarvoor Bram solliciteert | relative-preposition, relative-wat-waar, relative-clause, formal-u |
+| b1-technologie | sollicitatie | Een laptop voor meneer Claes | relative-preposition, relative-wat-waar, formal-u, separable-perfect |
+| b1-economie | sollicitatie | Een goed jaar voor het bedrijf | relative-preposition, relative-wat-waar, relative-clause, formal-u |
+| b1-post | wordt-gebouwd | Post voor Lotte | object-pronouns, indirect-object, van-voor-bij, perfect-hebben |
+| b1-gereedschap | wordt-gebouwd | Een gat in de muur | position-verbs, place-prepositions, imperative, object-pronouns |
+| b1-materialen | wordt-gebouwd | Waarvan is het gemaakt? | passive-present, passive-past, comparative, adjective-e |
+| b1-fiets | wordt-gebouwd | Een nieuwe fiets voor Lotte | passive-present, passive-past, impersonal-passive, relative-clause |
+| b1-feestdagen | is-gebouwd | Van Sinterklaas tot Pasen | object-pronouns, indirect-object, reflexive, perfect-hebben |
+| b1-stad | is-gebouwd | Een dag in Gent | passive-present, passive-past, passive-perfect, passive-modal |
+| b1-misdaad | is-gebouwd | Er is ingebroken | passive-present, passive-past, passive-perfect, passive-modal |
+| b1-geschiedenis | is-gebouwd | Een zondag in het museum | passive-past, passive-perfect, passive-present, pluperfect |
+| b1-milieu | is-gebouwd | Een groener huis | passive-modal, passive-present, passive-perfect, state-vs-action |
+| b1-muziek | is-gebouwd | Een band in de garage | passive-past, passive-perfect, passive-present, relative-clause |
+| b1-voeding | is-gebouwd | Een week gezond eten | passive-present, passive-modal, comparative, superlative |
 
 ### 2026-10-05 batch: eight A2 topics after transport
 

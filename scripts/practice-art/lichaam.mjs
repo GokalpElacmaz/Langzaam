@@ -1,0 +1,28 @@
+import { C, p, c, e, r, g, at, shadow, glow, marks, man, woman, stand, bust, hand, limb } from './lib.mjs';
+
+const wall = (fill = '#efe9e0') => r(0, 0, 400, 300, fill, 0, { stroke: 'none' });
+const ring = (x, y, rad) => c(x, y, rad, 'none', 4, { stroke: C.brick, strokeDasharray: '8 6' });
+const face = (x, y, s, opts = {}) => at(x, y, s, bust({ shirt: C.green3, ...opts }));
+
+export default [
+  { word: 'duim', alt: 'a hand giving a thumbs up', art: g('', wall(), at(200, 170, 6, hand(0, 0, 0)), p('M160 70Q150 30 170 26Q186 26 184 70', C.skin2, 2.4), ring(172, 50, 30)) },
+  { word: 'hiel', alt: 'a bare foot from the side with the heel circled', art: g('', wall(), p('M80 120V200Q80 240 120 240H320Q350 240 350 220Q350 204 320 200H160V120Z', C.skin2, 2.6), ring(110, 222, 36)) },
+  { word: 'heup', alt: 'a person with hands on the hips, the hip circled', art: g('', wall(), stand(200, 280, 0.85, woman({ top: C.purple })), ring(228, 176, 28)) },
+  { word: 'borst', alt: 'a man breathing in deeply, his chest circled', art: g('', wall('#e7ecef'), face(200, 300, 1.1, { eyes: 'closed', shirt: C.blue }), ring(200, 260, 46), marks('M120 100Q110 80 124 66M280 100Q290 80 276 66', C.water, 3)) },
+  { word: 'kin', alt: 'a thoughtful man with his hand on his chin', art: g('', wall(), face(200, 300, 1.15, { eyes: 'side', mouth: 'flat' }), hand(200, 244, 0), ring(200, 224, 24)) },
+  { word: 'voorhoofd', alt: 'a face with the forehead circled and a hand wiping sweat from it', art: g('', wall(), face(200, 300, 1.15, { mouth: 'flat', sweat: true }), ring(200, 150, 40)) },
+  { word: 'wenkbrauw', alt: 'a surprised face with raised eyebrows, one circled', art: g('', wall(), face(200, 300, 1.15, { brows: 'raised', eyes: 'wide', mouth: 'o' }), ring(180, 132, 24)) },
+  { word: 'wimper', alt: 'a close-up of an eye with long eyelashes', art: g('', wall(), e(200, 150, 100, 50, C.white, 2.6), c(200, 150, 32, C.brown2, 2), c(200, 150, 12, C.dark, 0, { stroke: 'none' }), ...Array.from({ length: 9 }, (_, i) => { const x = 120 + i * 20; return p(`M${x} ${110 + Math.abs(4 - i) * 3}L${x - 4 + (i - 4) * 2} ${80 + Math.abs(4 - i) * 4}`, 'none', 3); })) },
+  { word: 'tong', alt: 'a child sticking out his tongue', art: g('', wall(), face(200, 300, 1.15, { style: 'child', mouth: 'tongue', eyes: 'wink', shirt: C.yellow })) },
+  { word: 'spier', alt: 'a strong arm flexing its muscle', art: g('', wall(), limb('M80 260L150 180Q170 150 210 160', 40, C.skin2), limb('M210 160L230 80', 34, C.skin2), at(232, 70, 2.6, hand(0, 0, 10)), p('M150 170Q180 120 220 150', C.skin2, 2.6), ring(186, 150, 40)) },
+  { word: 'bot', alt: 'a white bone', art: g('', wall(), shadow(200, 232, 130), g('rotate(-20 200 150)', r(120, 136, 160, 28, C.cream, 2.6, { rx: 10 }), c(116, 132, 18, C.cream, 2.6), c(116, 168, 18, C.cream, 2.6), c(284, 132, 18, C.cream, 2.6), c(284, 168, 18, C.cream, 2.6), r(120, 138, 160, 24, C.cream, 0, { stroke: 'none' }))) },
+  { word: 'longen', alt: 'a drawing of the two lungs in the chest', art: g('', wall('#e7ecef'), p('M140 60Q200 30 260 60V260H140Z', C.skin2, 2.4), p('M196 90Q140 80 136 160Q132 230 190 230Z', C.pink, 2.4), p('M204 90Q260 80 264 160Q268 230 210 230Z', C.pink, 2.4), p('M200 40V100M200 100L190 120M200 100L210 120', 'none', 5, { stroke: C.pink2 })) },
+  { word: 'bloed', alt: 'a small cut on a finger with a drop of red blood', art: g('', wall(), at(200, 200, 5, hand(0, 0, 0)), p('M190 110L210 104', 'none', 3, { stroke: C.brick }), p('M206 120Q196 140 204 152Q214 156 216 144Q216 132 206 120Z', C.brick, 2)) },
+  { word: 'zweet', alt: 'a runner with drops of sweat flying off his face', art: g('', wall('#f5e3cc'), face(200, 300, 1.1, { mouth: 'o', eyes: 'half', sweat: true, shirt: C.brick }), ...[[110, 120], [100, 160], [300, 120], [310, 170]].map(([x, y]) => e(x, y, 6, 10, C.water, 1.4))) },
+  { word: 'hersenen', alt: 'a head seen from the side with the brain visible inside', art: g('', wall('#e7ecef'), p('M120 260V200Q80 180 90 120Q100 50 190 40Q290 40 300 130Q306 190 260 210V260Z', C.skin2, 2.6), p('M120 130Q120 70 200 66Q280 70 280 130Q280 170 200 170Q120 170 120 130Z', C.pink, 2.4), marks('M140 110Q170 90 200 110T260 110M140 140Q170 120 200 140T260 140', C.pink2, 2.4)) },
+  { word: 'schedel', alt: 'a white skull', art: g('', wall(), shadow(200, 262, 120), p('M120 140Q120 50 200 50Q280 50 280 140Q280 180 250 190V230H150V190Q120 180 120 140Z', C.cream, 2.6), c(166, 140, 20, C.dark, 0, { stroke: 'none' }), c(234, 140, 20, C.dark, 0, { stroke: 'none' }), p('M194 176L200 162 206 176Z', C.dark, 0, { stroke: 'none' }), marks('M170 220V230M190 220V230M210 220V230M230 220V230', C.dark, 3)) },
+  { word: 'kuit', alt: 'a leg from behind with the calf muscle circled', art: g('', wall(), limb('M170 20V140Q150 200 170 260', 50, C.skin2), limb('M230 20V140Q250 200 230 260', 50, C.skin2), ring(160, 180, 34)) },
+  { word: 'vuist', alt: 'a hand closed into a fist', art: g('', wall(), shadow(200, 252, 100), r(130, 110, 140, 110, C.skin2, 2.6, { rx: 30 }), marks('M160 110V150M195 110V150M230 110V150', C.line, 2), p('M130 160Q110 150 120 130Q140 120 170 140', C.skin2, 2.4), r(160, 220, 80, 40, C.skin2, 2.4)) },
+  { word: 'gewricht', alt: 'a knee joint with the bones meeting, circled', art: g('', wall('#e7ecef'), limb('M200 20V140', 40, C.skin2), limb('M200 160V280', 40, C.skin2), r(186, 40, 28, 96, C.cream, 2), r(186, 164, 28, 96, C.cream, 2), e(200, 150, 26, 14, C.cream, 2), ring(200, 150, 40)) },
+  { word: 'ruggengraat', alt: 'a back with the spine shown as a line of small bones', art: g('', wall(), p('M110 40Q200 20 290 40L300 280H100Z', C.skin2, 2.6), ...Array.from({ length: 11 }, (_, i) => r(188, 40 + i * 22, 24, 16, C.cream, 1.8, { rx: 5 }))) },
+];

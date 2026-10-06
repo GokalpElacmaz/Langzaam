@@ -11,4 +11,4 @@ export const vocabularyGoal = level => `${level.minWords.toLocaleString('en-US')
 export const practiceGoals = { minWords: 15, targetWords: 20, maxWords: 25, minAnswers: 245, targetAnswers: 250, maxAnswers: 300 };
 
 /** Core grammar lessons are published in order; later ones stay drafts until written and reviewed. */
-export const publishedCoreLessons = 27;
+export const publishedCoreLessons = 30;

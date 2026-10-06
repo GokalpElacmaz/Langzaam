@@ -1,3 +1,4 @@
+import { buildFinalChallenges } from './final-challenges.js';
 import { practiceGoals } from '../levels.js';
 import { seededShuffle, tokenize } from '../text.js';
 
@@ -90,7 +91,13 @@ export function buildPracticeLesson(module, reviewWords) {
   })), 10).forEach((items, i) => drill('translate-' + i, 'Write it in Dutch', items, {
     part: 'Write and listen', instruction: 'Translate the complete sentence into Dutch. Use the vocabulary and grammar you have learned.', grammar,
   }));
-  groups(contexts(seededShuffle(module.entries, module.id + '-listen'), (entry, example) => ({ listen: example.nl })), 10).forEach((items, i) => drill('listen-' + i, 'Listen and write', items, {
+  // At the 25-word authoring limit, trim only repeated dictation contexts to
+  // leave room for the cumulative ending within the 300-answer ceiling.
+  const challengePages = buildFinalChallenges(module);
+  const challengeAnswers = challengePages.reduce((sum, page) => sum + page.items.length, 0);
+  const excess = Math.max(0, count * 10 + 50 + (module.extraTranslations?.length || 0) + challengeAnswers - practiceGoals.maxAnswers);
+  const listening = contexts(seededShuffle(module.entries, module.id + '-listen'), (entry, example) => ({ listen: example.nl }));
+  groups(listening.slice(0, listening.length - excess), 10).forEach((items, i) => drill('listen-' + i, 'Listen and write', items, {
     instruction: 'Type exactly what you hear. Replay at either speed; punctuation and capital letters do not affect the answer.', grammar,
   }));
   const recall = seededShuffle(module.entries, module.id + '-recall-again');
@@ -126,6 +133,7 @@ export function buildPracticeLesson(module, reviewWords) {
   add('last-look', { type: 'grammar', title: 'One last grammar check', body: module.reminders, grammar,
     examples: [module.entries[7].examples[1], module.entries[Math.min(18, count - 1)].examples[1]],
   });
+  steps.push(...challengePages);
   add('complete', { type: 'complete', title: `${count === 20 ? 'Twenty' : count} words, ready to revisit`, instruction: `You have practised ${count === 20 ? 'twenty' : count} vocabulary entries in context. Use A little review to bring them back after a break.` });
   return steps;
 }

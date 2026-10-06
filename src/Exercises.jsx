@@ -40,7 +40,15 @@ export function DrillItem({ item, step = {}, index, value, onChange, status, rev
   const locked = status === 'correct';
   const inputId = `${step.id || 'review'}-item-${index}`;
   const width = '12ch';
-  const input = (className = '', extra = {}) => <input id={inputId} className={`drill-input ${className} ${status || ''}`} lang="nl" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck="false" value={value} disabled={locked} onChange={e => onChange(e.target.value)} autoFocus={autoFocus} {...extra} />;
+  const Input = step.responseLines ? 'textarea' : 'input';
+  function edit(event) {
+    onChange(event.target.value);
+    if (step.responseLines) {
+      event.target.style.height = 'auto';
+      event.target.style.height = `${event.target.scrollHeight + 2}px`;
+    }
+  }
+  const input = (className = '', extra = {}) => <Input id={inputId} rows={step.responseLines} className={`drill-input ${className} ${status || ''}`} lang="nl" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck="false" value={value} disabled={locked} onChange={edit} autoFocus={autoFocus} {...extra} />;
   const buttons = choices && <div className="drill-choices" role="group" aria-label="Choose an answer">{choices.map(choice => <button type="button" key={choice} lang="nl" className={`word-token ${value === choice ? 'selected' : ''} ${locked && value === choice ? 'correct' : ''}`} aria-pressed={value === choice} disabled={locked} onClick={() => onChange(choice)}>{choice}</button>)}</div>;
   const mark = status && <span className={`drill-mark ${status}`} aria-label={status === 'correct' ? 'Correct' : 'Not yet right'}>{status === 'correct' ? <Check size={14} /> : <X size={14} />}</span>;
 

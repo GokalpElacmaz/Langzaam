@@ -12,6 +12,7 @@ import { practiceArt } from './curriculum/practice/art.js';
 import { fillBlank, stripMarkup, tokenize } from './curriculum/text.js';
 import { practiceModules } from './curriculum/practice/index.js';
 import { buildPracticeLesson } from './curriculum/practice/build-lesson.js';
+import { addCoreFinalChallenges } from './curriculum/final-challenges.js';
 import { splitDrillPages } from './curriculum/drill-pages.js';
 import lesson1 from './curriculum/lessons/01-wat-is-dit.js';
 import lesson2 from './curriculum/lessons/02-ik-ben.js';
@@ -143,7 +144,7 @@ export function stepTexts(step) {
 
 export const lessons = lessonPlan.map((plan, lessonIndex) => {
   const module = practiceModules.find((item) => item.id === plan.id);
-  const pages = module ? buildPracticeLesson(module, plan.reviewWordIds.map((id) => wordById[id])) : (authored[plan.id] || []);
+  const pages = module ? buildPracticeLesson(module, plan.reviewWordIds.map((id) => wordById[id])) : addCoreFinalChallenges(authored[plan.id] || [], plan);
   const steps = splitDrillPages(pages, plan.id).map((step) => {
     const texts = stepTexts(step);
     return { ...step, wordIds: wordsIn(...texts.spoken, ...texts.checked) };
