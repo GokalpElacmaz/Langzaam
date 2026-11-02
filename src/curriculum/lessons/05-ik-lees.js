@@ -559,7 +559,7 @@ export default [
     instruction: 'Here is the answer. Write the question that asks for it, with the question word given.',
     items: [
       { nl: 'Lotte leest een boek.', task: 'Ask with “wat”', answer: 'Wat leest Lotte?' },
-      { nl: 'Bram schrijft een boek.', task: 'Ask with “wat”', answer: 'Wat schrijft Bram?' },
+      { nl: 'Lotte leest een boek.', task: 'Ask with “wat”', answer: 'Wat leest Lotte?' },
       { nl: 'Lotte drinkt graag thee.', task: 'Ask with “wat” — keep “graag”', answer: 'Wat drinkt Lotte graag?' },
       { nl: 'Lotte leest graag op de bank.', task: 'Ask with “waar” — keep “graag”', answer: 'Waar leest Lotte graag?' },
       { nl: 'De sleutel is in de tas.', task: 'Ask with “waar”', answer: 'Waar is de sleutel?' },
@@ -596,6 +596,13 @@ export default [
   },
 
   // ——— Read ———
+  {
+    id: 'ik-lees-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['spelling-z-s', 'adverb-position', 'de-het', 'hij-het-things', 'geen-niet', 'dit-is', 'inversion', 'adjective-e'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { en: 'The young woman is reading a big book.', answer: 'De jonge vrouw leest een groot boek.' },
+    ],
+  },
   {
     part: 'Read', type: 'story', title: 'Koffie of thee?', image: 'people-home', grammar: ['adverb-position', 'spelling-z-s', 'zijn', 'adjective-e', 'question-word', 'inversion', 'geen-niet', 'hij-het-things'],
     instruction: 'A morning at home in Leuven. Read, listen to every line, then read it again without the English.',
@@ -645,7 +652,7 @@ export default [
     part: 'Write', type: 'drill', title: 'Dictation', grammar: ['adverb-position', 'spelling-z-s', 'geen-niet'],
     instruction: 'Listen to each sentence and write it. Use slow audio if you need it; capitals and punctuation do not matter.',
     items: [
-      { listen: 'Bram drinkt altijd koffie.' },
+      { listen: 'Bram drinkt altijd koffie, maar Lotte drinkt thee.' },
       { listen: 'Lotte drinkt geen koffie, maar thee.' },
       { listen: 'Schrijf jij graag? Nee, ik lees graag.' },
       { listen: 'Bram eet graag oude kaas.' },
@@ -679,23 +686,10 @@ export default [
     nl: 'Lotte drinkt geen koffie, maar thee.', en: 'Lotte doesn’t drink coffee, but tea.', image: 'tea', distractors: ['niet', 'drink'],
   },
   {
-    type: 'drill', title: 'Everything together', grammar: ['spelling-z-s', 'adverb-position', 'de-het', 'hij-het-things', 'geen-niet', 'dit-is', 'inversion', 'adjective-e'],
-    instruction: 'A last mixed round. Type every answer.',
+    type: 'drill', title: 'Everything together — dictation', grammar: ['spelling-z-s', 'adverb-position', 'de-het', 'hij-het-things', 'geen-niet', 'dit-is', 'inversion', 'adjective-e'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: '___ water', cue: 'de / het', answer: 'het' },
-      { en: 'Bram never drinks tea; he always drinks coffee.', answer: 'Bram drinkt nooit thee; hij drinkt altijd koffie.' },
-      { nl: 'Hij ___ een boek.', cue: 'lezen', en: 'He is reading a book.', answer: 'leest' },
-      { en: 'Do you like reading? No, I like writing. (one person)', answer: 'Lees jij graag? Nee, ik schrijf graag.', accept: ['Lees je graag? Nee, ik schrijf graag.'] },
-      { nl: '___ jij brood?', cue: 'eten', en: 'Do you eat bread?', answer: 'Eet' },
-      { nl: 'Jij ___ graag thee.', cue: 'drinken', en: 'You like tea.', answer: 'drinkt' },
-      { nl: 'Ik schrijf graag.', task: 'Change to jij and make it a question', answer: 'Schrijf jij graag?' },
-      { en: 'The child likes playing in the street.', answer: 'Het kind speelt graag op straat.' },
-      { en: 'Are you waiting for Lotte?', answer: 'Wacht jij op Lotte?' },
       { listen: 'De kat zit in de boom, niet in het raam.' },
-      { image: 'apple', nl: 'Wat is dit?', task: 'Answer in full', answer: 'Dit is een appel.', accept: ['Het is een appel.'] },
-      { nl: 'De kaas is oud.', task: 'Use hij or het', answer: 'Hij is oud.' },
-      { nl: 'Ik heb thee.', task: 'Make it negative', answer: 'Ik heb geen thee.' },
-      { en: 'The young woman is reading a big book.', answer: 'De jonge vrouw leest een groot boek.' },
     ],
   },
   {

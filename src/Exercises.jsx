@@ -3,7 +3,8 @@ import React, { Fragment } from 'react';
 import { Check, X } from 'lucide-react';
 import { AudioButton } from './audio.jsx';
 import { images, itemModel } from './content.js';
-import { isAnswerCorrect } from './curriculum/text.js';
+import { answerDiff, isAccepted } from './curriculum/answers.js';
+import { isDisputed } from './disputes.js';
 
 /** “**bold**”, “*italic*” and “[ending]” highlights, nestable, as React nodes. */
 export function Rich({ text }) {
@@ -29,13 +30,25 @@ export function Rich({ text }) {
 export const imageAlt = (key) => images[key] || 'an illustration';
 
 export { itemModel };
-export const checkItem = (item, value, step) => isAnswerCorrect(value, itemModel(item, step).answer, item.accept);
+export function checkItem(item, value, step) {
+  const model = itemModel(item, step);
+  return isAccepted(value, item, model) || isDisputed(model.answer, value);
+}
+
+/** The learner's own words, with those that differ from the nearest accepted answer marked. */
+function Diff({ item, step, value }) {
+  const words = answerDiff(value, item, itemModel(item, step));
+  if (!words?.some((word) => word.missing || !word.ok)) return null;
+  return <p className="drill-diff" lang="nl"><span className="drill-diff-label">Check the marked words:</span> {words.map((word, i) => word.missing
+    ? <span key={i} className="diff-missing" title="A word is missing here" aria-label="a word is missing here">‸</span>
+    : <Fragment key={i}>{word.ok ? <span>{word.text}</span> : <mark className="diff-wrong">{word.text}</mark>} </Fragment>)}</p>;
+}
 
 /**
  * One drill item. `status` is null | 'correct' | 'wrong'; `revealed` shows the answer under a wrong item.
  * Used by lesson drills and by the review.
  */
-export function DrillItem({ item, step = {}, index, value, onChange, status, revealed, translations, autoFocus }) {
+export function DrillItem({ item, step = {}, index, value, onChange, status, revealed, translations, autoFocus, onDispute }) {
   const { kind, choices, answer, spoken, task } = itemModel(item, step);
   const locked = status === 'correct';
   const inputId = `${step.id || 'review'}-item-${index}`;
@@ -58,6 +71,7 @@ export function DrillItem({ item, step = {}, index, value, onChange, status, rev
     <span className="drill-row-end">{mark}{locked && <AudioButton text={spoken} />}</span>
     {revealed && status === 'wrong' && <span className="drill-reveal">→ <b lang="nl">{answer}</b></span>}
   </div>;
+  const typed = status === 'wrong' && !choices && value.trim();
 
   return <div className={`drill-item ${status || ''} ${item.image ? 'has-image' : ''}`}>
     <span className="drill-number">{index + 1}</span>
@@ -70,7 +84,9 @@ export function DrillItem({ item, step = {}, index, value, onChange, status, rev
       {item.en && kind !== 'translate' && (kind === 'cloze' || translations) && <p className="drill-gloss">{item.en}</p>}
       {task && kind !== 'cloze' && <span className="drill-task">{task}</span>}
       {choices && kind !== 'row' ? buttons : kind !== 'cloze' && <label className="block-answer"><span className="sr-only">{kind === 'translate' ? 'Dutch translation' : kind === 'listen' ? 'What you hear' : 'Your answer'}</span>{input('block', { placeholder: kind === 'translate' ? 'In Dutch…' : kind === 'listen' ? 'Type what you hear…' : 'Your answer…' })}</label>}
+      {typed && value.trim().includes(' ') && <Diff {...{ item, step, value }} />}
       {revealed && status === 'wrong' && <p className="drill-reveal">Answer: <b lang="nl">{answer}</b></p>}
+      {typed && onDispute && kind !== 'listen' && <button type="button" className="subtle-link dispute-link" onClick={onDispute}>I think my answer is correct</button>}
       {locked && spoken && kind !== 'listen' && <p className="drill-done" lang="nl"><AudioButton text={spoken} />{spoken}</p>}
     </div>
     {mark}

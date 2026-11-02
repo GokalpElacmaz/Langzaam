@@ -17,9 +17,12 @@ const formats = {
 
 export function splitDrillPages(pages, lessonId) {
   let part = 'Words';
+  // Pages with their own id take no number, so inserting one never renames the pages after it.
+  let number = 0;
   return pages.flatMap((page, sourceIndex) => {
     part = page.part || part;
-    const id = page.id || `${lessonId}-${String(sourceIndex + 1).padStart(2, '0')}`;
+    if (!page.id) number += 1;
+    const id = page.id || `${lessonId}-${String(number).padStart(2, '0')}`;
     const step = { ...page, id, part, sourceIndex };
     if (page.type !== 'drill') return [step];
     const groups = new Map();

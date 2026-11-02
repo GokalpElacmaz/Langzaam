@@ -117,14 +117,14 @@ test('every published lesson passes the curriculum validator; drafts remain audi
 });
 
 test('declared vocabulary loads, derived word tracking, and a clean speech corpus', () => {
-  for (const lesson of lessons) assert.equal(lesson.targets.length, lesson.track === 'practice' ? 20 : 10, lesson.id);
+  for (const lesson of lessons) assert.equal(lesson.targets.length, { practice: 20, studio: 0, sounds: 0 }[lesson.track] ?? 10, lesson.id);
   assert.deepEqual(wordsIn('Hij woont niet in Gent.'), ['hij', 'wonen', 'niet', 'in']);
   assert.deepEqual(wordsIn('Ben jij moe?'), ['zijn', 'jij', 'moe']);
   assert.equal(audioTexts.some((text) => /___|[[\]]/.test(text)), false);
   assert.ok(audioTexts.includes('jij woont'));
   const known = allowedForms(0);
   assert.ok(known.has('is') && !known.has('ben') && !known.has('zijn'));
-  assert.ok(allowedForms(1).has('bent'));
+  assert.ok(allowedForms(lessons.findIndex(l => l.id === 'ik-ben')).has('bent'));
   assert.ok(!allowedForms(lessons.findIndex(l => l.id === 'ik-woon')).has('grote'));
   assert.ok(allowedForms(lessons.findIndex(l => l.id === 'ik-heb')).has('grote'));
 });

@@ -410,6 +410,13 @@ export default [
 
   // ——— Read ———
   {
+    id: 'is-gebouwd-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['passive-perfect', 'passive-past', 'passive-present', 'passive-modal', 'state-vs-action', 'impersonal-passive', 'participle-no-ge', 'imperfect-weak', 'relative-preposition', 'relative-wat-waar', 'hypothetical-zou', 'wishes', 'formal-u', 'polite-zou', 'pluperfect', 'indefinite-pronouns', 'niet-meer', 'om-te'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { en: 'Nobody knows who stole the bike, but the thief was filmed.', answer: 'Niemand weet wie de fiets gestolen heeft, maar de dief is gefilmd.', accept: ['Niemand weet wie de fiets heeft gestolen, maar de dief is gefilmd.', 'Niemand weet wie de fiets gestolen heeft, maar de dief werd gefilmd.'] },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Leuven, een oude stad', image: 'library', grammar: ['passive-perfect', 'passive-past', 'passive-modal', 'state-vs-action', 'relative-clause'],
     instruction: 'Emma visits Leuven on a Saturday. Read and listen to every line, then read it again without the English. Find every is or zijn before a participle.',
     lines: [
@@ -500,25 +507,9 @@ export default [
     nl: 'Dit is de kerk waarvan de toren nooit klaar is geworden.', en: 'This is the church whose tower was never finished.', image: 'church', distractors: ['die', 'wordt'],
   },
   {
-    type: 'drill', title: 'The whole course in one round', grammar: ['passive-perfect', 'passive-past', 'passive-present', 'passive-modal', 'state-vs-action', 'impersonal-passive', 'participle-no-ge', 'imperfect-weak', 'relative-preposition', 'relative-wat-waar', 'hypothetical-zou', 'wishes', 'formal-u', 'polite-zou', 'pluperfect', 'indefinite-pronouns', 'niet-meer', 'om-te'],
-    instruction: 'A final, demanding round: volume four and everything before it, mixed. Type every answer — most of them are whole sentences.',
+    type: 'drill', title: 'The whole course in one round — dictation', grammar: ['passive-perfect', 'passive-past', 'passive-present', 'passive-modal', 'state-vs-action', 'impersonal-passive', 'participle-no-ge', 'imperfect-weak', 'relative-preposition', 'relative-wat-waar', 'hypothetical-zou', 'wishes', 'formal-u', 'polite-zou', 'pluperfect', 'indefinite-pronouns', 'niet-meer', 'om-te'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'De universiteit is in 1425 ___.', cue: 'stichten', answer: 'gesticht' },
-      { nl: 'De bibliotheek werd ___.', cue: 'verwoesten', answer: 'verwoest' },
-      { nl: 'In 1940 ___ de bibliotheek weer.', cue: 'branden', answer: 'brandde' },
-      { nl: 'Dit gebouw moet bewaard ___.', answer: 'worden' },
-      { image: 'church', nl: 'Wat is er met de toren van deze kerk?', answer: 'De toren is nooit klaar geworden.', accept: ['De toren van de kerk is nooit klaar geworden.', 'Hij is nooit klaar geworden.'] },
-      { nl: 'De bibliotheek werd herbouwd.', task: 'Use the perfect passive', answer: 'De bibliotheek is herbouwd.' },
-      { nl: 'Zij bewaren hier oude boeken.', task: 'Make it passive, without zij', answer: 'Hier worden oude boeken bewaard.', accept: ['Oude boeken worden hier bewaard.'] },
-      { nl: 'De toren wordt bezocht.', task: 'Add “mogen”', answer: 'De toren mag bezocht worden.', accept: ['De toren mag worden bezocht.'] },
-      { nl: 'Mijn fiets is gestolen.', task: 'Start with “Lotte zegt dat haar fiets …”', answer: 'Lotte zegt dat haar fiets gestolen is.', accept: ['Lotte zegt dat haar fiets is gestolen.'] },
-      { nl: 'De toren is open. Wij bezoeken hem.', task: 'Make it unreal: “Als de toren open was, …”', answer: 'Als de toren open was, zouden wij hem bezoeken.', accept: ['Als de toren open was, zouden we hem bezoeken.'] },
-      { nl: 'Kun je mij zeggen waar de kerk is?', task: 'Ask the guide formally and politely, with zou: “Zou u …”', answer: 'Zou u mij kunnen zeggen waar de kerk is?' },
-      { en: 'Nobody knows who stole the bike, but the thief was filmed.', answer: 'Niemand weet wie de fiets gestolen heeft, maar de dief is gefilmd.', accept: ['Niemand weet wie de fiets heeft gestolen, maar de dief is gefilmd.', 'Niemand weet wie de fiets gestolen heeft, maar de dief werd gefilmd.'] },
-      { en: 'The library where Lotte studies was rebuilt with American help.', answer: 'De bibliotheek waar Lotte studeert, is met Amerikaanse hulp herbouwd.', accept: ['De bibliotheek waar Lotte studeert, werd met Amerikaanse hulp herbouwd.'] },
-      { en: 'If only the tower were open today!', answer: 'Was de toren vandaag maar open!' },
-      { en: 'The town hall, which was built in the fifteenth century, is the most famous building in Leuven.', answer: 'Het stadhuis, dat in de vijftiende eeuw gebouwd is, is het beroemdste gebouw van Leuven.', accept: ['Het stadhuis, dat in de vijftiende eeuw is gebouwd, is het beroemdste gebouw van Leuven.'] },
-      { en: 'Emma came to Leuven to see the old city.', answer: 'Emma kwam naar Leuven om de oude stad te zien.', accept: ['Emma is naar Leuven gekomen om de oude stad te zien.'] },
       { listen: 'De bibliotheek werd in de oorlog verwoest, maar met Amerikaanse hulp is zij herbouwd, en nu worden er weer veel boeken bewaard.' },
     ],
   },

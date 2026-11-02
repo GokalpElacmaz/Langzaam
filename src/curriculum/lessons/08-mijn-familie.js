@@ -612,6 +612,16 @@ export default [
 
   // ——— Read ———
   {
+    id: 'mijn-familie-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['de-het', 'possessives', 'wie-hoe', 'present-regular', 'v2-inversion', 'adjective-e', 'plural', 'question-word', 'geen-niet', 'yes-no-question', 'er-is-zijn', 'hij-het-things', 'adverb-position', 'time-place', 'numbers'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { nl: 'Nu ___ haar vriendin een appel.', cue: 'eten', answer: 'eet' },
+      { en: 'Our new door is big, but their door is small.', answer: 'Onze nieuwe deur is groot, maar hun deur is klein.' },
+      { nl: 'Dit is mijn auto.', task: 'Make it negative', answer: 'Dit is niet mijn auto.', accept: ['Dit is mijn auto niet.'] },
+      { nl: 'Er is een kamer in hun huis.', task: 'Make it “drie”', answer: 'Er zijn drie kamers in hun huis.' },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Wie is dit?', image: 'phone', grammar: ['possessives', 'wie-hoe', 'er-is-zijn', 'v2-inversion', 'adverb-position', 'geen-niet'],
     instruction: 'Emma visits Lotte, and Lotte shows her the family on her phone. Read and listen to every line, then read it again without the English. Mark every possessive: whose is it?',
     lines: [
@@ -703,26 +713,9 @@ export default [
     nl: 'Ons huis heeft drie kamers en een tuin.', en: 'Our house has three rooms and a garden.', image: 'house', distractors: ['onze', 'heb'],
   },
   {
-    type: 'drill', title: 'Everything so far, in one round', grammar: ['de-het', 'possessives', 'wie-hoe', 'present-regular', 'v2-inversion', 'adjective-e', 'plural', 'question-word', 'geen-niet', 'yes-no-question', 'er-is-zijn', 'hij-het-things', 'adverb-position', 'time-place', 'numbers'],
-    instruction: 'A final, demanding round: every grammar point so far, mixed. Type every answer. No hints beyond the task.',
+    type: 'drill', title: 'Everything so far, in one round — dictation', grammar: ['de-het', 'possessives', 'wie-hoe', 'present-regular', 'v2-inversion', 'adjective-e', 'plural', 'question-word', 'geen-niet', 'yes-no-question', 'er-is-zijn', 'hij-het-things', 'adverb-position', 'time-place', 'numbers'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: '___ familie', cue: 'ons / onze', answer: 'onze' },
-      { image: 'family', nl: 'Bram: wie zijn dit?', task: 'Answer for Bram in full: my father, my mother and my sister', answer: 'Dit zijn mijn vader, mijn moeder en mijn zus.', accept: ['Dit zijn mijn vader, moeder en zus.'] },
-      { nl: 'Hoe ___ jouw zus?', cue: 'heten', answer: 'heet' },
-      { nl: 'Morgen ___ jij met jouw broer naar Gent.', cue: 'gaan', answer: 'ga' },
-      { nl: 'Nu ___ haar vriendin een appel.', cue: 'eten', answer: 'eet' },
-      { en: 'Our new door is big, but their door is small.', answer: 'Onze nieuwe deur is groot, maar hun deur is klein.' },
-      { nl: 'Lotte en ___ broer', cue: 'zijn / haar', answer: 'haar' },
-      { nl: 'Mijn broer woont in Gent.', task: 'Make “broer” plural', answer: 'Mijn broers wonen in Gent.' },
-      { nl: 'Haar vriendin woont in Brussel.', task: 'Ask with “waar”', answer: 'Waar woont haar vriendin?' },
-      { nl: 'Bram gaat met Jonas naar de winkel.', task: 'Ask with “met wie”', answer: 'Met wie gaat Bram naar de winkel?' },
-      { nl: 'Dit is mijn auto.', task: 'Make it negative', answer: 'Dit is niet mijn auto.', accept: ['Dit is mijn auto niet.'] },
-      { nl: 'Jij woont met jouw familie in Leuven.', task: 'Make it a question', answer: 'Woon jij met jouw familie in Leuven?', accept: ['Woon jij met je familie in Leuven?'] },
-      { nl: 'Er is een kamer in hun huis.', task: 'Make it “drie”', answer: 'Er zijn drie kamers in hun huis.' },
-      { nl: 'Zijn auto is oud.', task: 'Replace the subject with a pronoun', answer: 'Hij is oud.' },
-      { en: 'My name is Tom, and I live in Antwerp.', answer: 'Mijn naam is Tom, en ik woon in Antwerpen.', accept: ['Ik heet Tom, en ik woon in Antwerpen.'] },
-      { en: 'At home his father always drinks coffee.', answer: 'Thuis drinkt zijn vader altijd koffie.', accept: ['Zijn vader drinkt thuis altijd koffie.'] },
-      { en: 'Tomorrow we are going to Antwerp by train.', answer: 'Morgen gaan wij met de trein naar Antwerpen.', accept: ['Wij gaan morgen met de trein naar Antwerpen.'] },
       { listen: 'Hoe heet jij, hoe oud ben jij, en waar woont jouw familie?' },
     ],
   },

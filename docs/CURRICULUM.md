@@ -11,8 +11,8 @@ Only reviewed, sufficiently complete lessons are available; the app identifies u
 | 2 | 13–18, plus vocabulary practice | A2 | More to say |
 | 3 | 19–24, plus vocabulary practice | B1 | A new year in Leuven |
 | 4 | 25–30, plus vocabulary practice | B1 | Work and the city |
-| 5 | 31–36 (drafts) | B2 | City and society |
-| 6 | 37–42 (drafts) | B2 | Academic Dutch |
+| 5 | 31–36 | B2 | City and society |
+| 6 | 37–42 | B2 | Academic Dutch |
 
 Numbers in the story bible below refer to the original grammar lesson files, not their current display
 position. IDs are stable so inserting practice does not erase saved progress. Current counts, open work and
@@ -31,13 +31,13 @@ is not an A1 qualification.
 ## Principles
 
 1. **Core grammar lessons retain ten targets; practice lessons aim for twenty.** The original grammar sequence keeps its ten-target recurrence rules. Core targets are used
-   at least 12 times in their own lesson (most far more), the previous core lesson's targets return at least
+   at least 10 times in their own lesson (most far more), the previous core lesson's targets return at least
    4 times, and **every older core target returns at least twice in every later core lesson** — so nothing leaves
    the cycle. A few structure words (pronouns, prepositions, negation) come with the grammar that needs them.
    From volume three on, targets and grammar from more than twelve lessons back must still return in every
    lesson, but once is enough.
    **Practice lessons.** Aim for twenty genuinely new entries and 250 answers. The allowed ranges are
-   **15–25 new entries and 245–300 answers**, depending on topic, repetition and difficulty.
+   **15–25 new entries and 215–300 answers**, depending on topic, repetition and difficulty.
    All 76 current practice modules have 20 targets, 38 pages, 258 answers and an 83–84% typed-answer share;
    each ends with eight final-challenge items that mix its words with the grammar of the lesson it follows. These
    authoring ranges do not change any existing core or practice lesson.
@@ -211,14 +211,14 @@ article, an interview, a debate, an information page about Belgium.
 - **Lesson 33, the climate:** the warm, dry summer that just ended; Leuven's climate plans; solar panels on the
   house of de buurman; recycling; “Hoe meer we fietsen, hoe schoner de lucht”; not only … but also; Lotte and Tom
   disagree about flying to Spanje (lesson 17!).
-- **Lesson 34, in the newspaper:** a journalist (speaker “De journaliste”) interviews Lotte about her thesis on
+- **Lesson 34, in the newspaper:** a journalist (speaker “De journalist”, a man) interviews Lotte about her research on
   student rooms; next day the article reports what she said (reported speech); a rumour in the news that rents will
   rise “zou”; Lotte is annoyed that the paper got one figure wrong. Invented figures must be plausible and stay the
   same across the lesson.
 - **Lesson 35, choices:** Tom was offered a job in a hospital in Spanje last year and refused it; would he have been
   happier? “Als ik het aanbod had aangenomen, …”; Bram's regrets that he did not leave Brussel earlier; Lotte's
   choice of subject; “mocht je twijfelen, …”. The tone is reflective, not sad.
-- **Lesson 36, Belgium:** Emma's cousin from abroad asks how Belgium works: three official languages (Dutch, French,
+- **Lesson 36, Belgium:** Emma's cousin Julia from Toronto asks how Belgium works: three official languages (Dutch, French,
   German), communities and regions (Vlaanderen, Wallonië, Brussel), the federal government, the king, compulsory
   voting, the language border. Word formation throughout (regeren → regering, veilig → veiligheid, begrijpen →
   begrijpelijk). Stay factual and neutral.
@@ -273,8 +273,9 @@ Each lesson moves through the same parts (set `part` on the first page of each):
 5. **Write** — the hardest part of the lesson, modelled on app lesson 10 (*Vandaag*, `06-vandaag.js`):
    a dictation of eight real sentences (several clauses, not single words); “Now say it in Dutch” with about
    thirteen sentences that mix this lesson’s grammar with earlier points; an `arrange` page whose instruction names
-   its traps; and **“The whole course in one round”** — 14–20 items with at most 40 % one-word answers, at least four
-   `task` transformations, four whole sentences to translate, one picture question and a long `listen` sentence.
+   its traps; and **“The whole course in one round — dictation”**, one long `listen` sentence. (Its gaps, rewrites
+   and translations were removed on 2026-10-29: after the hardest pages they were too easy. The few that earlier
+   targets, extra words or earlier grammar needed sit on an “Earlier lessons, mixed” page before the story.)
    `tests/lesson-endings.test.js` checks every published core lesson against this, and also rejects stray
    self-corrections (“… — nee: …”) in lesson text.
 6. **complete** — the closing page.
@@ -288,7 +289,7 @@ twenty entries the shared builder retains the existing 36-page, 250-answer seque
 
 The base workload is `10 × entries + grammarItems.length + reviewWords.length + questions.length + 2`.
 For smaller topics, author `extraTranslations: [{ en, answer, accept? }]` using additional complete-sentence
-contexts to bring the total to 245–300. With the usual 20 grammar tasks, 20 review words and eight story
+contexts to bring the total to 215–300. With the usual 20 grammar tasks, 20 review words and eight story
 questions, 15 entries need 45–100 extra translations; 25 entries already produce 300 answers. Do not pad
 with mechanical duplicates: choose contexts that help with difficult meanings, articles and word order.
 Recognition and recall pages split by answer format even when word counts are not multiples of ten.
@@ -336,6 +337,7 @@ ids are generated (`lessonId-01` …) before any regrouping. `drill-pages.js` se
 | `drill` | `items: [...]`, optional shared `choices: [...]` (buttons instead of typing), `layout: 'table'` (conjugation table), `task` (shown on every item), `image`, `explanation` |
 | `arrange` | `nl`, `en`, `image`, `distractors: [...]` — the word tiles are generated from `nl`; `accept: [...]` other correct orders of the same tiles |
 | `story` | `image`, `lines: [{ nl, en, image, speaker }]` |
+| `reading` | `paragraphs: [{ nl, en }]`, `glossary`, `items: [{ nl, answer, accept, paragraph }]` — a longer text with Dutch questions; a paragraph's English and glosses appear once its questions are answered or the answers are shown (pilot, `src/curriculum/pilot.js`) |
 | `complete` | `title`, `instruction` |
 
 Drill items — the shape decides how the item is shown:
@@ -350,11 +352,18 @@ Drill items — the shape decides how the item is shown:
 | `{ listen: 'Hij woont in Gent.' }` | a play button only | what they hear |
 | `{ image: 'tree', answer: 'boom' }` | a picture (can combine with `nl`) | the word or answer |
 
-`accept: [...]` adds other correct answers. The pronoun pairs jij/je, zij/ze, wij/we are accepted
-automatically. Capitals and punctuation never matter; spelling and word order always do.
+`accept: [...]` adds other correct answers. `src/curriculum/answers.js` also accepts, without listing them:
+the pronoun pairs jij/je, zij/ze, wij/we where the pronoun is the subject; two verbs at the end of a dependent
+clause in either order (*dat hij het heeft gezien / gezien heeft*); and, in translations, a time phrase in front or
+after the verb (*Gisteren heb ik … / Ik heb gisteren …*) — not for dictation, and not when a task asks to start
+with a word. Capitals and punctuation never matter; spelling otherwise does. A wrong answer shows which of the
+learner's words differ, and the learner may count an answer as correct; those answers are listed in the notebook
+for the author to review.
 
 Every Dutch string is tokenized and checked against the forms introduced so far, and every spoken
-string gets a recording. Proper names (`names` in plan.js) are always allowed.
+string gets a recording. Proper names (`names` in plan.js) are always allowed. A page may add
+`glossary: [{ nl, en }]`: those words are allowed on that page only (spoken Flemish, pronunciation examples,
+and at most 3% new words in a `reading` text).
 
 ## Dutch standard
 

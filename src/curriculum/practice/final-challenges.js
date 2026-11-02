@@ -928,7 +928,7 @@ Object.assign(finalChallenges, {
   'b2-ruimte': [
     [
       rewrite('lancering', 'Zij bouwden de raket in Frankrijk. Wij keken naar de lancering.', 'Make the first sentence passive in the past, and join with en.', 'De raket werd in Frankrijk gebouwd, en wij keken naar de lancering.', ['De raket werd in Frankrijk gebouwd en wij keken naar de lancering.']),
-      rewrite('telescoop', 'Dit is de telescoop. Noor heeft de kraters met de telescoop gezien.', 'Make one sentence with waarmee.', 'Dit is de telescoop waarmee Noor de kraters heeft gezien.', ['Dit is de telescoop waarmee Noor de kraters gezien heeft.']),
+      rewrite('telescoop', 'Dit is de telescoop. Noor heeft de melkweg met de telescoop gezien.', 'Make one sentence with waarmee.', 'Dit is de telescoop waarmee Noor de melkweg heeft gezien.', ['Dit is de telescoop waarmee Noor de melkweg gezien heeft.']),
       rewrite('zuurstof', 'Er is geen zuurstof in de ruimte. De astronauten dragen een ruimtepak.', 'Join with omdat: begin with De astronauten dragen een ruimtepak.', 'De astronauten dragen een ruimtepak, omdat er geen zuurstof in de ruimte is.'),
       rewrite('planeet', 'Ik heb een raket. Ik vlieg naar een andere planeet.', 'Make it unreal: begin with Als ik een raket had.', 'Als ik een raket had, zou ik naar een andere planeet vliegen.'),
     ], [
@@ -962,6 +962,357 @@ Object.assign(finalChallenges, {
       say('besmettelijk', 'If the flu were not contagious, Tom would go to work.', 'Als de griep niet besmettelijk was, zou Tom gaan werken.', ['Als de griep niet besmettelijk was, zou Tom naar zijn werk gaan.']),
       say('chronisch', 'Diabetes is a chronic illness, but with a good treatment you can live well.', 'Diabetes is een chronische ziekte, maar met een goede behandeling kan je goed leven.'),
       say('erfelijk', 'The illness that his grandfather had is hereditary.', 'De ziekte die zijn opa had, is erfelijk.'),
+    ],
+  ],
+  'b2-communicatie': [
+    [
+      rewrite('verontschuldigen', 'Bram verontschuldigt zich. Daarna vergeeft Lotte hem.', 'Tell it in the past with nadat and the pluperfect: begin with Nadat Bram.', 'Nadat Bram zich had verontschuldigd, vergaf Lotte hem.', ['Nadat Bram zich verontschuldigd had, vergaf Lotte hem.']),
+      rewrite('toegeven', 'Bram moet toegeven. Hij luisterde niet goed.', 'Join with dat and put the second part in the pluperfect: begin with Bram moet toegeven dat.', 'Bram moet toegeven dat hij niet goed had geluisterd.', ['Bram moet toegeven dat hij niet goed geluisterd had.']),
+      rewrite('geheim', 'Dat is het geheim. Noor heeft het geheim aan Lotte gefluisterd.', 'Make one sentence with dat.', 'Dat is het geheim dat Noor aan Lotte heeft gefluisterd.', ['Dat is het geheim dat Noor aan Lotte gefluisterd heeft.']),
+      rewrite('onderbreken', 'Je onderbreekt mij.', 'Tell one person not to do it (imperative), and add a reason with want: ik ben nog niet klaar.', 'Onderbreek mij niet, want ik ben nog niet klaar.'),
+    ], [
+      say('compromis', 'After they had negotiated for a long time, they found a good compromise.', 'Nadat zij lang hadden onderhandeld, vonden zij een goed compromis.', ['Nadat zij lang onderhandeld hadden, vonden zij een goed compromis.']),
+      say('beschuldigen', 'He was accused of theft, but it was a misunderstanding.', 'Hij werd van diefstal beschuldigd, maar het was een misverstand.'),
+      say('roddel', 'The gossip that the neighbours tell is not true.', 'De roddels die de buren vertellen, zijn niet waar.', ['De roddels die de buren vertellen zijn niet waar.']),
+      say('zwijgen', 'Lotte was silent all evening, because Bram had interrupted her.', 'Lotte zweeg de hele avond, omdat Bram haar had onderbroken.', ['Lotte zweeg de hele avond, omdat Bram haar onderbroken had.']),
+    ],
+  ],
+  'b2-architectuur': [
+    [
+      rewrite('glasraam', 'Zij maakten de glasramen in de middeleeuwen.', 'Make it passive in the past (werden + participle).', 'De glasramen werden in de middeleeuwen gemaakt.'),
+      rewrite('bouwvergunning', 'De gemeente moet de bouwvergunning nog geven.', 'Make it passive with moeten and keep the council with door.', 'De bouwvergunning moet nog door de gemeente gegeven worden.'),
+      rewrite('architect', 'Dit is de architect. Emma heeft met hem gepraat.', 'Make one sentence with met wie.', 'Dit is de architect met wie Emma heeft gepraat.', ['Dit is de architect met wie Emma gepraat heeft.']),
+      rewrite('wolkenkrabber', 'De wolkenkrabber is hoog. Hij is hoger dan alle andere gebouwen.', 'Make one sentence with the superlative: begin with Dit is het hoogste.', 'Dit is het hoogste gebouw.'),
+    ], [
+      say('restaureren', 'The old town hall, which was built in the fifteenth century, is being restored.', 'Het oude stadhuis, dat in de vijftiende eeuw werd gebouwd, wordt gerestaureerd.', ['Het oude stadhuis, dat in de vijftiende eeuw is gebouwd, wordt gerestaureerd.']),
+      say('gotisch', 'A Gothic church has higher arches than a modern church.', 'Een gotische kerk heeft hogere bogen dan een moderne kerk.'),
+      say('erfgoed', 'Everything that is heritage must be preserved.', 'Alles wat erfgoed is, moet bewaard worden.'),
+      say('maquette', 'Emma shows the scale model that she made for school.', 'Emma toont de maquette die zij voor school heeft gemaakt.', ['Emma toont de maquette die zij voor school gemaakt heeft.', 'Emma toont de maquette die zij voor school maakte.']),
+    ],
+  ],
+  'b2-tradities': [
+    [
+      rewrite('stoet', 'De stoet komt. Iedereen begint te dansen.', 'Join with zodra and put both parts in the simple past: begin with Zodra.', 'Zodra de stoet kwam, begon iedereen te dansen.'),
+      rewrite('volksfeest', 'Zij vierden het volksfeest al in de middeleeuwen.', 'Make it passive in the past (werd + participle).', 'Het volksfeest werd al in de middeleeuwen gevierd.'),
+      rewrite('legende', 'Dit is de legende. Opa vertelt de legende elk jaar.', 'Make one sentence with die.', 'Dit is de legende die opa elk jaar vertelt.'),
+      rewrite('dialect', 'Opa spreekt dialect. Bram begrijpt hem niet.', 'Join with omdat: begin with Bram begrijpt opa niet.', 'Bram begrijpt opa niet, omdat hij dialect spreekt.'),
+    ], [
+      say('reus', 'The giants that are carried through the streets are very tall.', 'De reuzen die door de straten worden gedragen, zijn heel hoog.', ['De reuzen die door de straten gedragen worden, zijn heel hoog.']),
+      say('ambacht', 'Making baskets is an old craft that hardly anyone knows any more.', 'Manden maken is een oud ambacht dat bijna niemand nog kent.'),
+      say('kermis', 'As soon as the funfair comes to the village, Noor wants to go to it.', 'Zodra de kermis in het dorp komt, wil Noor naar de kermis gaan.'),
+      say('traditie', 'This tradition has been celebrated in our region for centuries.', 'Deze traditie wordt al eeuwen in onze streek gevierd.'),
+    ],
+  ],
+  'b2-socialemedia': [
+    [
+      rewrite('filmpje', 'Duizenden mensen hebben het filmpje geliket.', 'Make it passive in the perfect and keep the people with door.', 'Het filmpje is door duizenden mensen geliket.'),
+      rewrite('scrollen', 'Bram scrolt te veel. Hij slaapt slecht.', 'Give advice with zou … moeten and join with omdat: begin with Je zou minder moeten scrollen.', 'Je zou minder moeten scrollen, omdat je slecht slaapt.'),
+      rewrite('screenshot', 'Dit is de screenshot. Iemand heeft hem gepost.', 'Make one sentence with die and make the second part passive in the perfect.', 'Dit is de screenshot die is gepost.', ['Dit is de screenshot die gepost is.']),
+      rewrite('blokkeren', 'Emma blokkeert de mensen die haar pesten. Zij ziet hun berichten niet meer.', 'Put the first part in the perfect and join with zodat.', 'Emma heeft de mensen die haar pesten geblokkeerd, zodat zij hun berichten niet meer ziet.'),
+    ], [
+      say('nepnieuws', 'Although the message was fake news, it went viral.', 'Hoewel het bericht nepnieuws was, ging het viraal.'),
+      say('algoritme', 'The algorithm chooses everything you see on your timeline.', 'Het algoritme kiest alles wat je op je tijdlijn ziet.'),
+      say('privacy', 'As soon as she thought about her privacy, her address was no longer on her profile.', 'Zodra zij aan haar privacy dacht, stond haar adres niet meer op haar profiel.'),
+      say('influencer', 'If I were an influencer, I would have a lot of followers.', 'Als ik een influencer was, zou ik veel volgers hebben.'),
+    ],
+  ],
+  'b2-recht': [
+    [
+      rewrite('veroordelen', 'De rechter veroordeelde de dief tot twee jaar gevangenis.', 'Make it passive in the past and keep the judge with door.', 'De dief werd door de rechter tot twee jaar gevangenis veroordeeld.', ['De dief werd tot twee jaar gevangenis veroordeeld door de rechter.']),
+      rewrite('vrijspreken', 'De rechter spreekt Karim vrij. Karim belt zijn moeder.', 'Join with zodra, begin with Zodra, and bring the two parts of the verb together.', 'Zodra de rechter Karim vrijspreekt, belt Karim zijn moeder.', ['Zodra de rechter Karim vrijspreekt, belt hij zijn moeder.']),
+      rewrite('getuigenis', 'Dit is de getuigenis. De advocaat heeft lang op de getuigenis gewacht.', 'Make one sentence with waarop.', 'Dit is de getuigenis waarop de advocaat lang heeft gewacht.', ['Dit is de getuigenis waarop de advocaat lang gewacht heeft.']),
+      rewrite('vooroordeel', 'De agent heeft vooroordelen. Hij stopt Karim. Karim is onschuldig.', 'Make one sentence: begin with Hoewel Karim onschuldig is and use omdat for the prejudice.', 'Hoewel Karim onschuldig is, stopt de agent hem omdat hij vooroordelen heeft.'),
+    ], [
+      say('rechtszaak', 'The trial was long, but after the acquittal Karim was free.', 'De rechtszaak was lang, maar na de vrijspraak was Karim vrij.'),
+      say('discriminatie', 'The lawyer says that Karim was stopped because of discrimination.', 'De advocaat zegt dat Karim door discriminatie werd gestopt.', ['De advocaat zegt dat Karim door discriminatie gestopt werd.', 'De advocaat zegt dat Karim gestopt werd door discriminatie.']),
+      say('gelijkheid', 'Freedom and equality are human rights for everyone.', 'Vrijheid en gelijkheid zijn mensenrechten voor iedereen.'),
+      say('plicht', 'It is your duty to tell the judge what you have seen.', 'Het is je plicht om de rechter te vertellen wat je hebt gezien.', ['Het is je plicht om de rechter te vertellen wat je gezien hebt.', 'Het is jouw plicht om de rechter te vertellen wat je hebt gezien.', 'Het is jouw plicht om de rechter te vertellen wat je gezien hebt.']),
+    ],
+  ],
+  'b2-rampen': [
+    [
+      rewrite('evacueren', 'De politie evacueerde het dorp na de aardbeving.', 'Make it passive in the past and keep the police with door.', 'Het dorp werd na de aardbeving door de politie geëvacueerd.', ['Het dorp werd door de politie na de aardbeving geëvacueerd.', 'Na de aardbeving werd het dorp door de politie geëvacueerd.']),
+      rewrite('instorten', 'Het huis stort in. Pieter hoort een kind in het puin.', 'Join with nadat in the perfect: begin with Nadat het huis is ingestort.', 'Nadat het huis is ingestort, hoort Pieter een kind in het puin.', ['Nadat het huis ingestort is, hoort Pieter een kind in het puin.']),
+      rewrite('overleven', 'Het kind heeft de aardbeving overleefd. Pieter vond het kind.', 'Make one sentence with dat and put the second part in the passive: begin with Het kind dat de aardbeving heeft overleefd.', 'Het kind dat de aardbeving heeft overleefd, werd door Pieter gevonden.', ['Het kind dat de aardbeving overleefd heeft, werd door Pieter gevonden.', 'Het kind dat de aardbeving heeft overleefd, werd gevonden door Pieter.']),
+      rewrite('rook', 'Er is veel rook. De reddingswerkers zoeken verder. Zij willen iedereen vinden.', 'Make one sentence: begin with Hoewel and use om … te.', 'Hoewel er veel rook is, zoeken de reddingswerkers verder om iedereen te vinden.'),
+    ], [
+      say('vluchteling', 'After the hurricane the refugees slept in tents.', 'Na de orkaan sliepen de vluchtelingen in tenten.'),
+      say('vulkaan', 'As soon as the volcano erupted, the village was evacuated.', 'Zodra de vulkaan een uitbarsting had, werd het dorp geëvacueerd.', ['Zodra de vulkaan een uitbarsting had, is het dorp geëvacueerd.']),
+      say('natuurramp', 'If there were no rescue workers, nobody would survive a natural disaster.', 'Als er geen reddingswerkers waren, zou niemand een natuurramp overleven.'),
+      say('noodhulp', 'The emergency aid that was brought by plane helps a lot of people.', 'De noodhulp die met het vliegtuig werd gebracht, helpt veel mensen.', ['De noodhulp die met het vliegtuig is gebracht, helpt veel mensen.']),
+    ],
+  ],
+  'b2-woningmarkt': [
+    [
+      rewrite('bod', 'De makelaar las ons bod. Hij belde de eigenaar.', 'Make the first part passive in the past and join with nadat: begin with Nadat ons bod door de makelaar.', 'Nadat ons bod door de makelaar was gelezen, belde hij de eigenaar.', ['Nadat ons bod door de makelaar gelezen was, belde hij de eigenaar.']),
+      rewrite('opknapper', 'Dat is de opknapper. Wij hebben er een bod op gedaan.', 'Make one sentence with waarop.', 'Dat is de opknapper waarop wij een bod hebben gedaan.', ['Dat is de opknapper waarop wij een bod gedaan hebben.']),
+      rewrite('isolatie', 'Het huis heeft geen isolatie. Zij kopen het. Zij willen het energiezuinig maken.', 'Make one sentence: begin with Hoewel and use omdat for the last part.', 'Hoewel het huis geen isolatie heeft, kopen zij het omdat zij het energiezuinig willen maken.', ['Hoewel het huis geen isolatie heeft, kopen zij het, omdat zij het energiezuinig willen maken.']),
+      rewrite('akte', 'De notaris heeft de akte geschreven. Wij tekenen de akte morgen.', 'Make one sentence with die: begin with Wij tekenen morgen de akte die.', 'Wij tekenen morgen de akte die de notaris heeft geschreven.', ['Wij tekenen morgen de akte die de notaris geschreven heeft.', 'Wij tekenen morgen de akte die door de notaris is geschreven.']),
+    ], [
+      say('woningmarkt', 'Although the housing market is difficult, they want to buy a house.', 'Hoewel de woningmarkt moeilijk is, willen zij een huis kopen.'),
+      say('bieden', 'If we had more money, we would offer more.', 'Als wij meer geld hadden, zouden wij meer bieden.'),
+      say('hypotheek', 'They are going to the bank to ask for a mortgage.', 'Zij gaan naar de bank om een hypotheek te vragen.'),
+      say('bezichtigen', 'The house that we viewed on Saturday already has a new owner.', 'Het huis dat wij zaterdag hebben bezichtigd, heeft al een nieuwe eigenaar.', ['Het huis dat wij zaterdag bezichtigd hebben, heeft al een nieuwe eigenaar.']),
+    ],
+  ],
+  'b2-media': [
+    [
+      rewrite('publiceren', 'De krant publiceerde de reportage. De eigenaar van de fabriek belde.', 'Make the first part passive in the past and join with nadat: begin with Nadat de reportage.', 'Nadat de reportage was gepubliceerd, belde de eigenaar van de fabriek.', ['Nadat de reportage gepubliceerd was, belde de eigenaar van de fabriek.', 'Nadat de reportage door de krant was gepubliceerd, belde de eigenaar van de fabriek.']),
+      rewrite('redacteur', 'Dit is de redacteur. Wouter heeft zijn reportage naar hem gestuurd.', 'Make one sentence with naar wie.', 'Dit is de redacteur naar wie Wouter zijn reportage heeft gestuurd.', ['Dit is de redacteur naar wie Wouter zijn reportage gestuurd heeft.']),
+      rewrite('censuur', 'De eigenaar wil censuur. De redacteur publiceert de reportage toch.', 'Join with hoewel: begin with Hoewel and leave out toch.', 'Hoewel de eigenaar censuur wil, publiceert de redacteur de reportage.'),
+      rewrite('uitzending', 'Kunt u na de uitzending een vraag beantwoorden?', 'Make it more polite with zou: begin with Zou u.', 'Zou u na de uitzending een vraag willen beantwoorden?', ['Zou u na de uitzending een vraag kunnen beantwoorden?']),
+    ], [
+      say('persvrijheid', 'Without freedom of the press the report could not be published.', 'Zonder persvrijheid kon de reportage niet gepubliceerd worden.', ['Zonder persvrijheid kon de reportage niet worden gepubliceerd.', 'Zonder persvrijheid zou de reportage niet gepubliceerd kunnen worden.']),
+      say('fotograaf', 'The photographer who works for the newspaper took photos of the dirty water.', 'De fotograaf die voor de krant werkt, maakte foto’s van het vuile water.'),
+      say('lezer', 'As soon as the newspaper was in the shops, thousands of readers sent messages.', 'Zodra de krant in de winkels lag, stuurden duizenden lezers berichten.'),
+      say('abonnement', 'If I had a subscription, I would read the newspaper every day.', 'Als ik een abonnement had, zou ik elke dag de krant lezen.'),
+    ],
+  ],
+  'b2-wildernis': [
+    [
+      rewrite('beschermen', 'Wij moeten de neushoorns beschermen, anders kunnen zij uitsterven.', 'Make the first part passive with moeten and keep anders: begin with De neushoorns moeten.', 'De neushoorns moeten beschermd worden, anders kunnen zij uitsterven.', ['De neushoorns moeten worden beschermd, anders kunnen zij uitsterven.']),
+      rewrite('reservaat', 'Dit is het reservaat. De stropers komen er ’s nachts. Ines werkt er.', 'Make one sentence: begin with Dit is het reservaat waar Ines werkt and add the poachers with en.', 'Dit is het reservaat waar Ines werkt en waar de stropers ’s nachts komen.', ['Dit is het reservaat waar Ines werkt en waar ’s nachts de stropers komen.']),
+      rewrite('uitsterven', 'De ijsbeer kan uitsterven. Wij doen niets.', 'Join with als and begin with De ijsbeer kan uitsterven.', 'De ijsbeer kan uitsterven als wij niets doen.'),
+      rewrite('broeden', 'De vogels broeden. Niemand mag in het natuurgebied komen.', 'Join with als: begin with Als and keep the verb order right.', 'Als de vogels broeden, mag niemand in het natuurgebied komen.'),
+    ], [
+      say('stroper', 'Although the poachers come at night, Ines sees them.', 'Hoewel de stropers ’s nachts komen, ziet Ines hen.', ['Hoewel de stropers ’s nachts komen, ziet Ines ze.']),
+      say('soort', 'There are fewer species than a hundred years ago.', 'Er zijn minder soorten dan honderd jaar geleden.'),
+      say('jager', 'If I were a hunter, I would go to the forest early.', 'Als ik een jager was, zou ik vroeg naar het bos gaan.', ['Als ik jager was, zou ik vroeg naar het bos gaan.']),
+      say('biodiversiteit', 'Ines goes to the nature area every day to protect the biodiversity.', 'Ines gaat elke dag naar het natuurgebied om de biodiversiteit te beschermen.'),
+    ],
+  ],
+  'b2-mentaal': [
+    [
+      rewrite('ontspannen', 'Je werkt te veel. Je ontspant je te weinig.', 'Give advice with zou … moeten for both parts: begin with Je zou minder moeten werken en.', 'Je zou minder moeten werken en je meer moeten ontspannen.'),
+      rewrite('piekeren', 'Lotte piekerde elke nacht. Zij werd uitgeput.', 'Join with omdat: begin with Lotte werd uitgeput omdat.', 'Lotte werd uitgeput omdat zij elke nacht piekerde.'),
+      rewrite('psycholoog', 'Dit is de psycholoog. Lotte gaat elke week naar haar.', 'Make one sentence with naar wie.', 'Dit is de psycholoog naar wie Lotte elke week gaat.'),
+      rewrite('werkdruk', 'De werkdruk is hoog. Lotte blijft werken. Zij is uitgeput.', 'Make one sentence: begin with Hoewel Lotte uitgeput is and use omdat for the pressure.', 'Hoewel Lotte uitgeput is, blijft zij werken omdat de werkdruk hoog is.', ['Hoewel Lotte uitgeput is, blijft zij werken, omdat de werkdruk hoog is.']),
+    ], [
+      say('uitputting', 'Although mental exhaustion is an illness, it is still a taboo for many people.', 'Hoewel mentale uitputting een ziekte is, is het voor veel mensen nog een taboe.'),
+      say('meditatie', 'As soon as she does a meditation, she worries less.', 'Zodra zij een meditatie doet, piekert zij minder.'),
+      say('dagboek', 'Before she goes to sleep, she writes in her diary.', 'Voordat zij gaat slapen, schrijft zij in haar dagboek.'),
+      say('slapeloosheid', 'If I had insomnia, I would go to a psychologist.', 'Als ik slapeloosheid had, zou ik naar een psycholoog gaan.'),
+    ],
+  ],
+  'b2-religie': [
+    [
+      rewrite('moskee', 'Dat is de moskee. Karim bidt daar op vrijdag. Hij woont ernaast.', 'Make one sentence: begin with Dat is de moskee waar Karim op vrijdag bidt and add the last part with en.', 'Dat is de moskee waar Karim op vrijdag bidt en waarnaast hij woont.', ['Dat is de moskee waar Karim op vrijdag bidt en naast welke hij woont.']),
+      rewrite('vasten', 'Karim zegt: “Ik heb vorig jaar voor het eerst gevast.”', 'Report it with dat: begin with Karim zegt dat hij.', 'Karim zegt dat hij vorig jaar voor het eerst heeft gevast.', ['Karim zegt dat hij vorig jaar voor het eerst gevast heeft.']),
+      rewrite('atheïst', 'De leraar is atheïst. Hij vindt religie belangrijk.', 'Join with hoewel: begin with Hoewel.', 'Hoewel de leraar atheïst is, vindt hij religie belangrijk.'),
+      rewrite('doop', 'De familie viert de doop op zondag.', 'Make it passive and keep the family with door.', 'De doop wordt op zondag door de familie gevierd.', ['De doop wordt door de familie op zondag gevierd.', 'Op zondag wordt de doop door de familie gevierd.']),
+    ], [
+      say('bidden', 'As soon as it is evening, Karim prays and eats.', 'Zodra het avond is, bidt Karim en eet hij.', ['Zodra het avond is, bidt en eet Karim.']),
+      say('geloven', 'Grandma believes, but Pieter does not.', 'Oma gelooft, maar Pieter niet.'),
+      say('begrafenis', 'After the funeral, which was in the old church, the family drank coffee.', 'Na de begrafenis, die in de oude kerk was, dronk de familie koffie.'),
+      say('godsdienst', 'If I were a teacher, I would talk about every religion.', 'Als ik leraar was, zou ik over elke godsdienst praten.', ['Als ik een leraar was, zou ik over elke godsdienst praten.', 'Als ik leraar was, zou ik over elke religie praten.']),
+    ],
+  ],
+  'b2-gezin': [
+    [
+      rewrite('adopteren', 'Zij adopteerden Jonas. Hij was een jaar oud.', 'Make the first part passive in the past and join with toen: begin with Jonas werd geadopteerd toen.', 'Jonas werd geadopteerd toen hij een jaar oud was.'),
+      rewrite('scheiding', 'Haar ouders gingen uit elkaar. Daarna kreeg Sofie een halfbroer.', 'Use the noun scheiding: begin with Na de scheiding van haar ouders.', 'Na de scheiding van haar ouders kreeg Sofie een halfbroer.'),
+      rewrite('opvoeden', 'Oma heeft vijf kinderen opgevoed. Zij is al tien jaar weduwe.', 'Make one sentence with die: begin with Oma, die al tien jaar weduwe is.', 'Oma, die al tien jaar weduwe is, heeft vijf kinderen opgevoed.'),
+      rewrite('pleegkind', 'Het pleegkind was bang geweest. Nu lacht het elke dag.', 'Join with hoewel: begin with Hoewel het pleegkind.', 'Hoewel het pleegkind bang was geweest, lacht het nu elke dag.', ['Hoewel het pleegkind bang geweest was, lacht het nu elke dag.']),
+    ], [
+      say('zwanger', 'Although Sofie is pregnant, she still cycles to work every day.', 'Hoewel Sofie zwanger is, fietst zij nog elke dag naar het werk.', ['Hoewel Sofie zwanger is, fietst zij elke dag nog naar het werk.']),
+      say('geboorte', 'As soon as the baby was born, they sent a card.', 'Zodra de baby geboren was, stuurden zij een kaartje.', ['Zodra de baby was geboren, stuurden zij een kaartje.']),
+      say('voogd', 'If something happens, Yasmine will be the guardian of our child.', 'Als er iets gebeurt, wordt Yasmine de voogd van ons kind.', ['Als er iets gebeurt, zal Yasmine de voogd van ons kind zijn.']),
+      say('stiefmoeder', 'Her stepmother, who lives in Ghent, reads books to her half-brother.', 'Haar stiefmoeder, die in Gent woont, leest boeken voor aan haar halfbroer.', ['Haar stiefmoeder, die in Gent woont, leest haar halfbroer boeken voor.']),
+    ],
+  ],
+  'b2-migratie': [
+    [
+      rewrite('gastarbeider', 'Opa kwam als gastarbeider naar België. Hij was nog nooit in een grote stad geweest.', 'Join with toen and keep the pluperfect: begin with Toen opa als gastarbeider naar België kwam.', 'Toen opa als gastarbeider naar België kwam, was hij nog nooit in een grote stad geweest.'),
+      rewrite('asielzoeker', 'De asielzoeker zegt: “Ik ben zonder familie naar België gekomen.”', 'Report it with dat: begin with De asielzoeker zegt dat hij.', 'De asielzoeker zegt dat hij zonder familie naar België is gekomen.', ['De asielzoeker zegt dat hij zonder familie naar België gekomen is.']),
+      rewrite('verblijfsvergunning', 'Hij heeft nog geen verblijfsvergunning. Hij gaat al naar een taalcursus.', 'Join with hoewel: begin with Hoewel.', 'Hoewel hij nog geen verblijfsvergunning heeft, gaat hij al naar een taalcursus.'),
+      rewrite('tolk', 'Dit is de tolk. De dokter heeft met haar gepraat.', 'Make one sentence with met wie.', 'Dit is de tolk met wie de dokter heeft gepraat.', ['Dit is de tolk met wie de dokter gepraat heeft.']),
+    ], [
+      say('heimwee', 'Although grandpa was homesick, he stayed in Belgium.', 'Hoewel opa heimwee had, bleef hij in België.'),
+      say('visum', 'You go to the embassy to get a visa.', 'Je gaat naar de ambassade om een visum te krijgen.'),
+      say('integreren', 'If I lived in another country, I would want to integrate quickly.', 'Als ik in een ander land woonde, zou ik snel willen integreren.'),
+      say('moedertaal', 'The children who speak another language at home learn Dutch at school.', 'De kinderen die thuis een andere taal spreken, leren Nederlands op school.'),
+    ],
+  ],
+  'b2-oorlog': [
+    [
+      rewrite('aanvallen', 'In 1914 viel het leger van Duitsland België aan. De bondgenoten hielpen.', 'Make the first part passive in the past and join with nadat in the pluperfect: begin with Nadat België was aangevallen.', 'Nadat België was aangevallen, hielpen de bondgenoten.', ['Nadat België aangevallen was, hielpen de bondgenoten.']),
+      rewrite('loopgraaf', 'Dit is de loopgraaf. Zijn oom is hier gesneuveld.', 'Make one sentence with waar.', 'Dit is de loopgraaf waar zijn oom is gesneuveld.', ['Dit is de loopgraaf waar zijn oom gesneuveld is.']),
+      rewrite('vechten', 'De soldaten waren moe. Zij vochten vier jaar.', 'Join with hoewel: begin with Hoewel de soldaten moe waren.', 'Hoewel de soldaten moe waren, vochten zij vier jaar.'),
+      rewrite('wapenstilstand', 'De wapenstilstand werd getekend. De mensen dansten op straat.', 'Join with zodra in the past: begin with Zodra de wapenstilstand.', 'Zodra de wapenstilstand getekend was, dansten de mensen op straat.', ['Zodra de wapenstilstand was getekend, dansten de mensen op straat.', 'Zodra de wapenstilstand getekend werd, dansten de mensen op straat.']),
+    ], [
+      say('klaproos', 'Now poppies grow where the soldiers fought.', 'Nu groeien er klaprozen waar de soldaten vochten.', ['Nu groeien er klaprozen waar de soldaten hebben gevochten.', 'Nu groeien er klaprozen waar de soldaten gevochten hebben.']),
+      say('gifgas', 'The soldiers who wore a mask survived the poison gas.', 'De soldaten die een masker droegen, overleefden het gifgas.'),
+      say('bevrijding', 'After the liberation there was a big party in every village.', 'Na de bevrijding was er een groot feest in elk dorp.'),
+      say('herdenking', 'Every evening people go to the remembrance ceremony to think of the soldiers.', 'Elke avond gaan mensen naar de herdenking om aan de soldaten te denken.'),
+    ],
+  ],
+  'b2-literatuur': [
+    [
+      rewrite('vertalen', 'Zij vertaalden de roman in vijf talen. Hij werd een bestseller.', 'Make the first part passive in the pluperfect and join with nadat: begin with Nadat de roman.', 'Nadat de roman in vijf talen was vertaald, werd hij een bestseller.', ['Nadat de roman in vijf talen vertaald was, werd hij een bestseller.']),
+      rewrite('hoofdpersoon', 'De hoofdpersoon is een dichter. Hij verliest al zijn gedichten.', 'Make one sentence with die.', 'De hoofdpersoon is een dichter die al zijn gedichten verliest.'),
+      rewrite('spannend', 'Haar eerste roman is spannend. Haar tweede roman is nog spannender.', 'Use the superlative: begin with Haar tweede roman is haar.', 'Haar tweede roman is haar spannendste roman.', ['Haar tweede roman is haar spannendste.']),
+      rewrite('uitgeverij', 'De uitgeverij had nog niets gezegd. Sarah schreef al verder.', 'Join with hoewel: begin with Hoewel de uitgeverij.', 'Hoewel de uitgeverij nog niets had gezegd, schreef Sarah al verder.', ['Hoewel de uitgeverij nog niets gezegd had, schreef Sarah al verder.']),
+    ], [
+      say('gedicht', 'The poem that grandpa likes most is very short.', 'Het gedicht dat opa het liefst heeft, is heel kort.', ['Het gedicht waarvan opa het meest houdt, is heel kort.']),
+      say('einde', 'As soon as I had read the ending, I read the whole book once more.', 'Zodra ik het einde had gelezen, las ik het hele boek nog een keer.', ['Zodra ik het einde gelezen had, las ik het hele boek nog een keer.']),
+      say('strip', 'Comics are often funnier than novels.', 'Strips zijn vaak grappiger dan romans.'),
+      say('titel', 'If I wrote a book, I would look for a short title.', 'Als ik een boek schreef, zou ik een korte titel zoeken.'),
+    ],
+  ],
+  'b2-wetenschap': [
+    [
+      rewrite('experiment', 'Emma begon het experiment. Na drie weken zag zij iets anders.', 'Join with nadat in the pluperfect: begin with Nadat Emma het experiment.', 'Nadat Emma het experiment was begonnen, zag zij na drie weken iets anders.', ['Nadat Emma het experiment begonnen was, zag zij na drie weken iets anders.']),
+      rewrite('bacterie', 'De bacteriën zaten in de blauwe vloeistof. Zij groeiden niet.', 'Make one sentence with die: begin with De bacteriën die.', 'De bacteriën die in de blauwe vloeistof zaten, groeiden niet.'),
+      rewrite('meting', 'De laborant deed elke ochtend een meting.', 'Make it passive in the past and keep the lab assistant with door.', 'Elke ochtend werd er door de laborant een meting gedaan.', ['Elke ochtend werd een meting door de laborant gedaan.', 'Er werd elke ochtend door de laborant een meting gedaan.']),
+      rewrite('ontdekking', 'De ontdekking is klein. Zij kan tegen ziektes helpen.', 'Join with hoewel and imagine it with zou: begin with Hoewel de ontdekking klein is.', 'Hoewel de ontdekking klein is, zou zij tegen ziektes kunnen helpen.'),
+    ], [
+      say('berekenen', 'As soon as she had calculated everything, she called her brother.', 'Zodra zij alles had berekend, belde zij haar broer.', ['Zodra zij alles berekend had, belde zij haar broer.']),
+      say('genie', 'Tom, who loves maths, thinks his sister is a genius.', 'Tom, die van wiskunde houdt, vindt zijn zus een genie.', ['Tom, die van wiskunde houdt, denkt dat zijn zus een genie is.']),
+      say('wiskunde', 'If I were better at maths, I would study physics.', 'Als ik beter was in wiskunde, zou ik natuurkunde studeren.'),
+      say('cel', 'Everything you see under the microscope is made of cells.', 'Alles wat je onder de microscoop ziet, is gemaakt van cellen.'),
+    ],
+  ],
+  'b2-anatomie': [
+    [
+      rewrite('nier', 'De nieren maakten het bloed schoon. Het ging verder door het lichaam.', 'Make the first part passive in the past and join with nadat in the pluperfect: begin with Nadat het bloed door de nieren.', 'Nadat het bloed door de nieren was schoongemaakt, ging het verder door het lichaam.', ['Nadat het bloed door de nieren schoongemaakt was, ging het verder door het lichaam.']),
+      rewrite('slagader', 'Dit is de slagader. Het bloed gaat erdoor naar het hoofd.', 'Make one sentence with waardoor.', 'Dit is de slagader waardoor het bloed naar het hoofd gaat.'),
+      rewrite('ademhaling', 'Tom ontspant zich. Zijn ademhaling wordt langzaam.', 'Join with zodra: begin with Zodra Tom.', 'Zodra Tom zich ontspant, wordt zijn ademhaling langzaam.'),
+      rewrite('rib', 'Hij had een rib gebroken. Hij liep toch naar huis.', 'Join with hoewel: begin with Hoewel and leave out toch.', 'Hoewel hij een rib had gebroken, liep hij naar huis.', ['Hoewel hij een rib gebroken had, liep hij naar huis.']),
+    ], [
+      say('lever', 'The liver, which is on the right side of the belly, helps with digestion.', 'De lever, die rechts in de buik zit, helpt bij de spijsvertering.'),
+      say('hartslag', 'After he had run for an hour, his pulse was high.', 'Nadat hij een uur had gelopen, was zijn hartslag hoog.', ['Nadat hij een uur gelopen had, was zijn hartslag hoog.']),
+      say('skelet', 'Tom looks at the skeleton to learn all the bones.', 'Tom kijkt naar het skelet om alle botten te leren.'),
+      say('bloedsomloop', 'If you went walking every day, your circulation would be better.', 'Als je elke dag ging wandelen, zou je bloedsomloop beter zijn.'),
+    ],
+  ],
+  'b2-fraude': [
+    [
+      rewrite('hacken', 'Een hacker hackte de computer. Hij had toegang tot alle foto’s.', 'Make the first part passive in the pluperfect and join with nadat: begin with Nadat de computer.', 'Nadat de computer was gehackt, had de hacker toegang tot alle foto’s.', ['Nadat de computer gehackt was, had de hacker toegang tot alle foto’s.', 'Nadat de computer door een hacker was gehackt, had hij toegang tot alle foto’s.']),
+      rewrite('nepwebsite', 'Dit is de nepwebsite. Oma moest er haar code geven.', 'Make one sentence with waar.', 'Dit is de nepwebsite waar oma haar code moest geven.'),
+      rewrite('waarschuwen', 'Bram zegt: “Klik nooit op een link in een sms.”', 'Report it with dat: begin with Bram zegt dat oma.', 'Bram zegt dat oma nooit op een link in een sms moet klikken.', ['Bram zegt dat oma nooit op een link in een sms mag klikken.']),
+      rewrite('verdacht', 'Het bericht was verdacht. Oma belde eerst Bram.', 'Join with omdat: begin with Oma belde eerst Bram omdat.', 'Oma belde eerst Bram omdat het bericht verdacht was.'),
+    ], [
+      say('oplichter', 'Although the scammer was very friendly, grandma did not give her code.', 'Hoewel de oplichter heel vriendelijk was, gaf oma haar code niet.'),
+      say('beveiligen', 'Bram protects her mobile so that nobody has access.', 'Bram beveiligt haar gsm, zodat niemand toegang heeft.'),
+      say('code', 'You should choose a new code every month.', 'Je zou elke maand een nieuwe code moeten kiezen.'),
+      say('bankgegevens', 'Never give your bank details to someone who calls you!', 'Geef je bankgegevens nooit aan iemand die je belt!', ['Geef nooit je bankgegevens aan iemand die je belt!', 'Geef je bankgegevens nooit aan iemand die jou belt!']),
+    ],
+  ],
+  'b2-stroom': [
+    [
+      rewrite('opwekken', 'Wij moeten meer stroom met wind opwekken.', 'Make it passive with moeten: begin with Er moet meer stroom.', 'Er moet meer stroom met wind opgewekt worden.', ['Er moet meer stroom met wind worden opgewekt.']),
+      rewrite('warmtepomp', 'Wij hebben geen warmtepomp. Wij verbruiken veel gas.', 'Imagine the opposite with als and zou: begin with Als wij een warmtepomp hadden.', 'Als wij een warmtepomp hadden, zouden wij minder gas verbruiken.', ['Als wij een warmtepomp hadden, zouden wij niet zo veel gas verbruiken.']),
+      rewrite('stroomuitval', 'Er was een stroomuitval. Sofie zocht een kaars.', 'Join with toen: begin with Toen er.', 'Toen er een stroomuitval was, zocht Sofie een kaars.'),
+      rewrite('laadpaal', 'Dit is de laadpaal. Jonas heeft er een jaar op gewacht.', 'Make one sentence with waarop.', 'Dit is de laadpaal waarop Jonas een jaar heeft gewacht.', ['Dit is de laadpaal waarop Jonas een jaar gewacht heeft.']),
+    ], [
+      say('energiefactuur', 'Although the energy bill is high, they keep the heating on.', 'Hoewel de energiefactuur hoog is, houden zij de verwarming aan.'),
+      say('diesel', 'The neighbour, who drives on diesel, says that fuel is expensive.', 'De buurman, die met diesel rijdt, zegt dat brandstof duur is.'),
+      say('verbruik', 'In winter the usage is higher than in summer.', 'In de winter is het verbruik hoger dan in de zomer.'),
+      say('zonneboiler', 'They put a solar water heater on the roof so that hot water is cheaper.', 'Zij zetten een zonneboiler op het dak, zodat warm water goedkoper is.'),
+    ],
+  ],
+  'b2-gevoelens': [
+    [
+      rewrite('opluchting', 'De jury had lang gepraat. Noor voelde een grote opluchting. Zij had gewonnen.', 'Make one sentence: begin with Nadat de jury lang had gepraat, and add the reason with omdat.', 'Nadat de jury lang had gepraat, voelde Noor een grote opluchting, omdat zij had gewonnen.', ['Nadat de jury lang gepraat had, voelde Noor een grote opluchting omdat zij gewonnen had.', 'Nadat de jury lang had gepraat, voelde Noor een grote opluchting omdat zij had gewonnen.']),
+      rewrite('medelijden', 'Dat is Yasmine. Noor heeft medelijden met haar.', 'Make one sentence with met wie: begin with Dat is Yasmine.', 'Dat is Yasmine, met wie Noor medelijden heeft.', ['Dat is Yasmine met wie Noor medelijden heeft.']),
+      rewrite('wrok', 'Yasmine had verloren. Zij had geen wrok.', 'Join with hoewel: begin with Hoewel Yasmine.', 'Hoewel Yasmine had verloren, had zij geen wrok.', ['Hoewel Yasmine verloren had, had zij geen wrok.']),
+      rewrite('ongeduld', 'Noor wacht op de jury. Zij is heel ongeduldig.', 'Use the noun with met: begin with Met veel ongeduld.', 'Met veel ongeduld wacht Noor op de jury.'),
+    ], [
+      say('ontroering', 'Grandma, who is sitting next to Bram, cries because she is so moved.', 'Oma, die naast Bram zit, huilt van ontroering.'),
+      say('teleurstelling', 'After last year’s disappointment she played the piano every day.', 'Na de teleurstelling van vorig jaar speelde zij elke dag piano.'),
+      say('respect', 'Yasmine says that she has a lot of respect for Noor.', 'Yasmine zegt dat zij veel respect voor Noor heeft.', ['Yasmine zegt dat zij veel respect heeft voor Noor.']),
+      say('wraak', 'Revenge makes nothing better, so she shakes her hand.', 'Wraak maakt niets beter, dus zij geeft haar een hand.'),
+    ],
+  ],
+  'b2-avontuur': [
+    [
+      rewrite('zandstorm', 'De zandstorm stopte. De kamelen liepen verder naar de oase.', 'Join with nadat in the pluperfect: begin with Nadat de zandstorm.', 'Nadat de zandstorm was gestopt, liepen de kamelen verder naar de oase.', ['Nadat de zandstorm gestopt was, liepen de kamelen verder naar de oase.']),
+      rewrite('landkaart', 'Mijn landkaart is oud. Ik zoek de weg.', 'Make it a wish with had … maar and a better map: begin with Had ik maar.', 'Had ik maar een betere landkaart!', ['Had ik maar een nieuwe landkaart!', 'Had ik maar een betere landkaart.']),
+      rewrite('savanne', 'Dit is de savanne. Tom zag er leeuwen.', 'Make one sentence with waar.', 'Dit is de savanne waar Tom leeuwen zag.'),
+      rewrite('gletsjer', 'Het was koud. Tom liep naar de gletsjer. Hij wilde hem zien.', 'Make one sentence: begin with Hoewel het koud was and use om … te.', 'Hoewel het koud was, liep Tom naar de gletsjer om hem te zien.'),
+    ], [
+      say('backpacker', 'The backpacker who slept next to Tom came from Spain.', 'De backpacker die naast Tom sliep, kwam uit Spanje.'),
+      say('oerwoud', 'In the jungle, where it rained every day, he slept in a canoe.', 'In het oerwoud, waar het elke dag regende, sliep hij in een kano.'),
+      say('souvenir', 'As soon as he was home, he gave grandma a souvenir.', 'Zodra hij thuis was, gaf hij oma een souvenir.'),
+      say('avonturier', 'If I were an adventurer, I would travel through the desert on a camel.', 'Als ik een avonturier was, zou ik met een kameel door de woestijn reizen.', ['Als ik avonturier was, zou ik met een kameel door de woestijn reizen.']),
+    ],
+  ],
+  'b2-koers': [
+    [
+      rewrite('valpartij', 'Er was een valpartij op de kasseien. Er zaten nog twintig renners in de kopgroep.', 'Join with nadat in the pluperfect: begin with Nadat er een valpartij.', 'Nadat er een valpartij op de kasseien was geweest, zaten er nog twintig renners in de kopgroep.', ['Nadat er een valpartij op de kasseien geweest was, zaten er nog twintig renners in de kopgroep.']),
+      rewrite('sprinter', 'Hij is een snelle sprinter. In het peloton is niemand sneller.', 'Use the superlative: begin with Hij is de.', 'Hij is de snelste sprinter van het peloton.', ['Hij is de snelste sprinter in het peloton.']),
+      rewrite('ontsnapping', 'Dit is de helling. De klimmer begon er zijn ontsnapping.', 'Make one sentence with waar.', 'Dit is de helling waar de klimmer zijn ontsnapping begon.'),
+      rewrite('renfiets', 'Ik heb geen renfiets. Ik fiets elke dag.', 'Make it unreal: begin with Als ik een renfiets had.', 'Als ik een renfiets had, zou ik elke dag fietsen.'),
+    ], [
+      say('klimmer', 'Although the climber is small, he is the fastest on the hill.', 'Hoewel de klimmer klein is, is hij de snelste op de helling.'),
+      say('ploegleider', 'The team manager, who is sitting in the car, talks to his riders.', 'De ploegleider, die in de auto zit, praat met zijn renners.'),
+      say('wereldkampioen', 'As soon as he had won, he became world champion.', 'Zodra hij had gewonnen, werd hij wereldkampioen.', ['Zodra hij gewonnen had, werd hij wereldkampioen.']),
+      say('peloton', 'The peloton is faster than the leading group.', 'Het peloton is sneller dan de kopgroep.'),
+    ],
+  ],
+  'b2-klimaat': [
+    [
+      rewrite('vervuilen', 'Fabrieken vervuilden de rivier. Er waren geen vissen meer.', 'Make the first part passive in the pluperfect and join with nadat: begin with Nadat de rivier.', 'Nadat de rivier door fabrieken was vervuild, waren er geen vissen meer.', ['Nadat de rivier door fabrieken vervuild was, waren er geen vissen meer.', 'Nadat de rivier was vervuild, waren er geen vissen meer.']),
+      rewrite('klimaatakkoord', 'Veel landen moeten het klimaatakkoord tekenen.', 'Make it passive with moeten: begin with Het klimaatakkoord moet.', 'Het klimaatakkoord moet door veel landen getekend worden.', ['Het klimaatakkoord moet door veel landen worden getekend.']),
+      rewrite('poolijs', 'De klimaatactivist zegt: “Het poolijs is vorig jaar kleiner geworden.”', 'Report it with dat: begin with De klimaatactivist zegt dat.', 'De klimaatactivist zegt dat het poolijs vorig jaar kleiner is geworden.', ['De klimaatactivist zegt dat het poolijs vorig jaar kleiner geworden is.']),
+      rewrite('herbruikbaar', 'Noor heeft een fles. De fles is herbruikbaar. Zij koopt geen water meer in de winkel.', 'Make one sentence: begin with Omdat Noor een herbruikbare fles heeft.', 'Omdat Noor een herbruikbare fles heeft, koopt zij geen water meer in de winkel.'),
+    ], [
+      say('klimaatmars', 'Although it was raining, thousands of people joined the climate march.', 'Hoewel het regende, liepen duizenden mensen mee in de klimaatmars.', ['Hoewel het regende, liepen er duizenden mensen mee in de klimaatmars.']),
+      say('fossiel', 'If we needed fewer fossil fuels, there would be less carbon dioxide.', 'Als wij minder fossiele brandstoffen nodig hadden, zou er minder koolstofdioxide zijn.'),
+      say('compost', 'Grandma makes compost so that her plants grow better.', 'Oma maakt compost, zodat haar planten beter groeien.'),
+      say('klimaatverandering', 'Because of climate change the summer is warmer now than in the past.', 'Door de klimaatverandering is de zomer nu warmer dan vroeger.', ['De zomer is nu warmer dan vroeger door de klimaatverandering.']),
+    ],
+  ],
+  'b2-film': [
+    [
+      rewrite('opname', 'De opnames waren klaar. De montage begon. Zij was heel moeilijk.', 'Make one sentence: begin with Nadat de opnames klaar waren and add the last part with die.', 'Nadat de opnames klaar waren, begon de montage, die heel moeilijk was.'),
+      rewrite('scenario', 'Sarah en een scenarist hebben het scenario geschreven.', 'Make it passive in the perfect and keep Sarah and the screenwriter with door.', 'Het scenario is door Sarah en een scenarist geschreven.', ['Het scenario is geschreven door Sarah en een scenarist.']),
+      rewrite('auditie', 'Zij ging naar tien audities. Zij kreeg de hoofdrol.', 'Join with nadat in the pluperfect: begin with Nadat zij naar tien audities.', 'Nadat zij naar tien audities was gegaan, kreeg zij de hoofdrol.', ['Nadat zij naar tien audities gegaan was, kreeg zij de hoofdrol.']),
+      rewrite('filmfestival', 'Dit is het filmfestival. De première was er.', 'Make one sentence with waar.', 'Dit is het filmfestival waar de première was.'),
+    ], [
+      say('bijrol', 'Although her supporting role was small, Sarah was very happy.', 'Hoewel haar bijrol klein was, was Sarah heel blij.'),
+      say('stuntman', 'The stuntman who jumps through the window is never afraid.', 'De stuntman die door het raam springt, is nooit bang.'),
+      say('trailer', 'As soon as the trailer was on the internet, thousands of people watched it.', 'Zodra de trailer op internet was, keken duizenden mensen ernaar.'),
+      say('ondertitels', 'The film is shown with subtitles in five languages.', 'De film wordt met ondertitels in vijf talen getoond.', ['De film wordt getoond met ondertitels in vijf talen.']),
+    ],
+  ],
+  'b2-landbouw': [
+    [
+      rewrite('melkmachine', 'De boer melkte de koeien met de hand. Nu doet een melkmachine het werk.', 'Make the first part passive in the past and join with vroeger … nu: begin with Vroeger werden de koeien.', 'Vroeger werden de koeien met de hand gemolken, nu doet een melkmachine het werk.', ['Vroeger werden de koeien met de hand gemolken, maar nu doet een melkmachine het werk.']),
+      rewrite('irrigatie', 'De zomer is droog. Zonder irrigatie groeit er weinig.', 'Join with omdat: begin with Zonder irrigatie groeit er weinig omdat.', 'Zonder irrigatie groeit er weinig omdat de zomer droog is.', ['Zonder irrigatie groeit er weinig, omdat de zomer droog is.']),
+      rewrite('boomgaard', 'Dit is de boomgaard. De fruitteler plukt er appels.', 'Make one sentence with waar.', 'Dit is de boomgaard waar de fruitteler appels plukt.'),
+      rewrite('veeteelt', 'Veeteelt is zwaar werk. Haar oom wil niets anders doen.', 'Join with hoewel and use zou … willen: begin with Hoewel veeteelt.', 'Hoewel veeteelt zwaar werk is, zou haar oom niets anders willen doen.'),
+    ], [
+      say('kunstmest', 'If farmers needed less fertiliser, the water would be better.', 'Als boeren minder kunstmest nodig hadden, zou het water beter zijn.', ['Als de boeren minder kunstmest nodig hadden, zou het water beter zijn.']),
+      say('oogstmachine', 'As soon as the grain is yellow, the combine harvester comes.', 'Zodra het graan geel is, komt de oogstmachine.'),
+      say('boerderijwinkel', 'In the farm shop, which is open on Saturday, you can buy dairy.', 'In de boerderijwinkel, die op zaterdag open is, kun je zuivel kopen.'),
+      say('biggetje', 'The piglets that sleep in the straw are ten days old.', 'De biggetjes die in het stro slapen, zijn tien dagen oud.'),
+    ],
+  ],
+  'b2-gemeente': [
+    [
+      rewrite('adreswijziging', 'Je moet de adreswijziging binnen acht dagen aanvragen. Anders krijg je een boete.', 'Make the first part passive with moet and keep anders: begin with De adreswijziging moet.', 'De adreswijziging moet binnen acht dagen aangevraagd worden, anders krijg je een boete.', ['De adreswijziging moet binnen acht dagen worden aangevraagd, anders krijg je een boete.']),
+      rewrite('geboorteakte', 'De baby was geboren. Jonas ging naar het gemeentehuis voor de geboorteakte.', 'Join with nadat: begin with Nadat de baby.', 'Nadat de baby was geboren, ging Jonas naar het gemeentehuis voor de geboorteakte.', ['Nadat de baby geboren was, ging Jonas naar het gemeentehuis voor de geboorteakte.']),
+      rewrite('ambtenaar', 'Dit is de ambtenaar. Wij hebben het attest van haar gekregen.', 'Make one sentence with van wie.', 'Dit is de ambtenaar van wie wij het attest hebben gekregen.', ['Dit is de ambtenaar van wie wij het attest gekregen hebben.']),
+      rewrite('vergunning', 'De buurman heeft een vergunning aangevraagd. Hij wacht al drie maanden.', 'Join with hoewel: begin with Hoewel de buurman.', 'Hoewel de buurman een vergunning heeft aangevraagd, wacht hij al drie maanden.', ['Hoewel de buurman een vergunning aangevraagd heeft, wacht hij al drie maanden.']),
+    ], [
+      say('volgnummer', 'As soon as you have a queue number, you can sit down.', 'Zodra je een volgnummer hebt, kun je gaan zitten.'),
+      say('kinderbijslag', 'They have applied for child benefit for the baby.', 'Zij hebben kinderbijslag aangevraagd voor de baby.', ['Zij hebben voor de baby kinderbijslag aangevraagd.']),
+      say('wachtrij', 'If the queue were shorter, we would be home already.', 'Als de wachtrij korter was, zouden wij al thuis zijn.'),
+      say('ziekenfonds', 'Every child who lives in Belgium has to be with a health insurance fund.', 'Elk kind dat in België woont, moet bij een ziekenfonds zijn.'),
+    ],
+  ],
+  'b2-brein': [
+    [
+      rewrite('dementie', 'De dokter zegt: “Uw moeder heeft het begin van dementie.”', 'Report it with dat to Noor’s father: begin with De dokter zegt dat zijn moeder.', 'De dokter zegt dat zijn moeder het begin van dementie heeft.'),
+      rewrite('vergeetachtig', 'Oma is vergeetachtig. Zij weet niet meer wat zij gisteren deed. Zij weet nog alles van vroeger.', 'Make one sentence: begin with Hoewel oma niet meer weet wat zij gisteren deed.', 'Hoewel oma niet meer weet wat zij gisteren deed, weet zij nog alles van vroeger.'),
+      rewrite('concentreren', 'Noor kan zich niet concentreren. Zij is moe.', 'Join with omdat and put it in the past: begin with Noor kon zich niet concentreren.', 'Noor kon zich niet concentreren omdat zij moe was.', ['Noor kon zich niet concentreren, omdat zij moe was.']),
+      rewrite('brein', 'Dat is het boek. Noor heeft er alles over het brein in gelezen.', 'Make one sentence with waarin.', 'Dat is het boek waarin Noor alles over het brein heeft gelezen.', ['Dat is het boek waarin Noor alles over het brein gelezen heeft.']),
+    ], [
+      say('slaapwandelen', 'As soon as it is dark, grandma sometimes goes sleepwalking.', 'Zodra het donker is, gaat oma soms slaapwandelen.'),
+      say('intuïtie', 'Grandma, who was always extroverted, still has a strong intuition.', 'Oma, die altijd extravert was, heeft nog een sterke intuïtie.'),
+      say('nachtmerrie', 'After the film the child had nightmares.', 'Na de film had het kind nachtmerries.'),
+      say('creativiteit', 'Although her memory is bad, her creativity is still great.', 'Hoewel haar geheugen slecht is, is haar creativiteit nog groot.'),
     ],
   ],
   'b1-meubels': [
@@ -1040,6 +1391,1126 @@ Object.assign(finalChallenges, {
       say('ruzie', 'Yesterday Bram and Lotte quarrelled about the food, but now Bram is giving her a hug. (use ruzie maken)', 'Gisteren hebben Bram en Lotte ruzie gemaakt over het eten, maar nu geeft Bram haar een knuffel.', ['Gisteren maakten Bram en Lotte ruzie over het eten, maar nu geeft Bram haar een knuffel.']),
       say('samenwonen', 'Sofie and Wouter have lived together for two years, and in May they are getting married.', 'Sofie en Wouter wonen al twee jaar samen, en in mei trouwen zij.'),
       say('echtgenoot', 'The man who is giving her the ring is her husband now.', 'De man die haar de ring geeft, is nu haar echtgenoot.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-loopbaan': [
+    [
+      rewrite('ontslaan', 'De directie ontslaat dertig mensen.', 'Make it passive in the perfect: begin with Dertig mensen.', 'Dertig mensen zijn ontslagen.', ['Dertig mensen zijn door de directie ontslagen.']),
+      rewrite('kandidaat', 'Dat is de kandidaat. Wij hebben gisteren met haar gepraat.', 'Make one sentence with met wie.', 'Dat is de kandidaat met wie wij gisteren hebben gepraat.', ['Dat is de kandidaat met wie wij gisteren gepraat hebben.']),
+      rewrite('proefperiode', 'Lotte zegt: “Mijn proefperiode was goed.”', 'Report it with dat: begin with Lotte zegt dat haar.', 'Lotte zegt dat haar proefperiode goed was.'),
+      rewrite('leidinggevende', 'Mijn leidinggevende geeft mij een bonus. Ik werk hard.', 'Join with omdat and put it in the past: begin with Mijn leidinggevende gaf.', 'Mijn leidinggevende gaf mij een bonus, omdat ik hard werkte.', ['Mijn leidinggevende gaf mij een bonus omdat ik hard werkte.', 'Mijn leidinggevende gaf me een bonus, omdat ik hard werkte.', 'Mijn leidinggevende gaf me een bonus omdat ik hard werkte.']),
+    ], [
+      say('werkloosheid', 'Although unemployment is high, Lotte has found a permanent job.', 'Hoewel de werkloosheid hoog is, heeft Lotte een vaste baan gevonden.', ['Hoewel de werkloosheid hoog is, vond Lotte een vaste baan.']),
+      say('arbeidscontract', 'The employment contract that she has signed is temporary.', 'Het arbeidscontract dat zij heeft getekend, is tijdelijk.', ['Het arbeidscontract dat zij getekend heeft, is tijdelijk.', 'Het arbeidscontract dat ze heeft getekend, is tijdelijk.']),
+      say('ploegendienst', 'If you work shifts, you should sleep enough.', 'Als je in ploegendienst werkt, zou je genoeg moeten slapen.'),
+      say('freelancer', 'As a freelancer he has no fixed desk.', 'Als freelancer heeft hij geen vaste werkplek.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-verzekering': [
+    [
+      rewrite('vergoeden', 'De verzekeraar vergoedt de nieuwe kast.', 'Make it passive in the perfect: begin with De nieuwe kast.', 'De nieuwe kast is vergoed.', ['De nieuwe kast is door de verzekeraar vergoed.']),
+      rewrite('expert', 'Dat is de expert. Bram heeft gisteren met hem gebeld.', 'Make one sentence with met wie.', 'Dat is de expert met wie Bram gisteren heeft gebeld.', ['Dat is de expert met wie Bram gisteren gebeld heeft.']),
+      rewrite('premie', 'De premie is hoog. Bram neemt een betere verzekering.', 'Join with hoewel and put it in the past: begin with Hoewel de premie.', 'Hoewel de premie hoog was, nam Bram een betere verzekering.'),
+      rewrite('polis', 'De verzekeraar zegt: “Uw polis dekt geen glasbreuk.”', 'Report it to Bram with dat: begin with De verzekeraar zegt dat zijn.', 'De verzekeraar zegt dat zijn polis geen glasbreuk dekt.'),
+    ], [
+      say('waterschade', 'If there is water damage, you should call your insurer straight away.', 'Als er waterschade is, zou je meteen je verzekeraar moeten bellen.', ['Als er waterschade is, zou je je verzekeraar meteen moeten bellen.']),
+      say('lek', 'The leak that the plumber found was behind the wall.', 'Het lek dat de loodgieter vond, zat achter de muur.', ['Het lek dat de loodgieter heeft gevonden, zat achter de muur.', 'Het lek dat de loodgieter gevonden heeft, zat achter de muur.']),
+      say('inboedel', 'Our contents were insured, so we got a payment.', 'Onze inboedel was verzekerd, dus wij kregen een vergoeding.', ['Onze inboedel was verzekerd, dus we kregen een vergoeding.']),
+      say('hospitalisatie', 'After the accident the insurance paid for his hospital stay.', 'Na het ongeluk betaalde de verzekering zijn hospitalisatie.', ['Na het ongeluk heeft de verzekering zijn hospitalisatie betaald.', 'Na het ongeluk vergoedde de verzekering zijn hospitalisatie.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-kunst': [
+    [
+      rewrite('veiling', 'Op de veiling koopt een rijke man het meesterwerk.', 'Make it passive in the past: begin with Het meesterwerk.', 'Het meesterwerk werd op de veiling door een rijke man gekocht.', ['Het meesterwerk werd op de veiling gekocht.', 'Het meesterwerk werd door een rijke man op de veiling gekocht.']),
+      rewrite('atelier', 'Dat is het atelier. Sofie heeft er tien jaar in gewerkt.', 'Make one sentence with waarin.', 'Dat is het atelier waarin Sofie tien jaar heeft gewerkt.', ['Dat is het atelier waarin Sofie tien jaar gewerkt heeft.', 'Dat is het atelier waar Sofie tien jaar heeft gewerkt.']),
+      rewrite('vervalsing', 'De expert zegt: “Dit portret is een vervalsing.”', 'Report it with dat: begin with De expert zegt dat.', 'De expert zegt dat dit portret een vervalsing is.'),
+      rewrite('abstract', 'Sofie maakt abstracte kunst. Haar vader begrijpt het niet.', 'Join with hoewel: begin with Hoewel haar vader.', 'Hoewel haar vader het niet begrijpt, maakt Sofie abstracte kunst.'),
+    ], [
+      say('restauratie', 'After the restoration the portrait was beautiful again.', 'Na de restauratie was het portret weer mooi.'),
+      say('beeldhouwen', 'Jonas would like to learn to sculpt.', 'Jonas zou graag willen leren beeldhouwen.', ['Jonas wil graag leren beeldhouwen.', 'Jonas zou graag leren beeldhouwen.']),
+      say('schets', 'The sketch that she made yesterday is better than the painting.', 'De schets die zij gisteren heeft gemaakt, is beter dan het schilderij.', ['De schets die zij gisteren maakte, is beter dan het schilderij.', 'De schets die zij gisteren gemaakt heeft, is beter dan het schilderij.']),
+      say('verkopen', 'If I sold my paintings, I would buy a bigger studio.', 'Als ik mijn schilderijen zou verkopen, zou ik een groter atelier kopen.', ['Als ik mijn schilderijen verkocht, zou ik een groter atelier kopen.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-universiteit': [
+    [
+      rewrite('plagiaat', 'De docent vindt plagiaat in de thesis.', 'Make it passive in the perfect: begin with Er is.', 'Er is plagiaat in de thesis gevonden.', ['Er is door de docent plagiaat in de thesis gevonden.']),
+      rewrite('faculteit', 'Dat is de faculteit. Noor heeft er vijf jaar gestudeerd.', 'Make one sentence with waar.', 'Dat is de faculteit waar Noor vijf jaar heeft gestudeerd.', ['Dat is de faculteit waar Noor vijf jaar gestudeerd heeft.']),
+      rewrite('herexamen', 'Jonas zegt: “Ik heb twee herexamens.”', 'Report it with dat: begin with Jonas zegt dat hij.', 'Jonas zegt dat hij twee herexamens heeft.'),
+      rewrite('blokken', 'Jonas blokt elke dag. Hij is moe.', 'Join with hoewel and put it in the past: begin with Hoewel Jonas moe was.', 'Hoewel Jonas moe was, blokte hij elke dag.'),
+    ], [
+      say('studiebeurs', 'If I had a student grant, I would study in Leuven.', 'Als ik een studiebeurs had, zou ik in Leuven studeren.', ['Als ik een studiebeurs zou hebben, zou ik in Leuven studeren.']),
+      say('thesis', 'The thesis that Jonas wrote is about the sea.', 'De thesis die Jonas schreef, gaat over de zee.', ['De thesis die Jonas heeft geschreven, gaat over de zee.', 'De thesis die Jonas geschreven heeft, gaat over de zee.']),
+      say('lesrooster', 'As soon as the timetable is ready, the students get an email.', 'Zodra het lesrooster klaar is, krijgen de studenten een mail.'),
+      say('studentenkot', 'My student room is smaller than my room at home.', 'Mijn studentenkot is kleiner dan mijn kamer thuis.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-opvoeding': [
+    [
+      rewrite('verwennen', 'Opa en oma verwennen de peuter.', 'Make it passive in the perfect: begin with De peuter.', 'De peuter is verwend.', ['De peuter is door opa en oma verwend.']),
+      rewrite('kinderopvang', 'Dat is de kinderopvang. Ines heeft er vroeger gewerkt.', 'Make one sentence with waar.', 'Dat is de kinderopvang waar Ines vroeger heeft gewerkt.', ['Dat is de kinderopvang waar Ines vroeger gewerkt heeft.']),
+      rewrite('bedtijd', 'Pieter zegt: “Het is bedtijd.”', 'Report it with dat: begin with Pieter zegt dat.', 'Pieter zegt dat het bedtijd is.'),
+      rewrite('ruziën', 'De tiener ruziet met zijn ouders. Hij is moe.', 'Join with omdat and put it in the past: begin with De tiener ruziede.', 'De tiener ruziede met zijn ouders, omdat hij moe was.', ['De tiener ruziede met zijn ouders omdat hij moe was.']),
+    ], [
+      say('beloning', 'If you tidy your room, you get a reward.', 'Als je je kamer opruimt, krijg je een beloning.', ['Als jij je kamer opruimt, krijg je een beloning.']),
+      say('zakgeld', 'When I was a teenager, I got five euros of pocket money a week.', 'Toen ik een tiener was, kreeg ik vijf euro zakgeld per week.'),
+      say('vroedvrouw', 'The midwife who helped at the birth is coming tomorrow.', 'De vroedvrouw die bij de geboorte hielp, komt morgen.', ['De vroedvrouw die bij de geboorte heeft geholpen, komt morgen.', 'De vroedvrouw die bij de geboorte geholpen heeft, komt morgen.']),
+      say('discipline', 'Although discipline is important, you should also reward children.', 'Hoewel discipline belangrijk is, zou je kinderen ook moeten belonen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-ouderen': [
+    [
+      rewrite('verpleegster', 'De verpleegster brengt de medicijnen.', 'Make it passive in the past: begin with De medicijnen.', 'De medicijnen werden door de verpleegster gebracht.', ['De medicijnen werden gebracht.', 'De medicijnen werden gebracht door de verpleegster.']),
+      rewrite('rusthuis', 'Dat is het rusthuis. Opa heeft er drie jaar gewoond.', 'Make one sentence with waar.', 'Dat is het rusthuis waar opa drie jaar heeft gewoond.', ['Dat is het rusthuis waar opa drie jaar gewoond heeft.']),
+      rewrite('testament', 'Opa zegt: “Mijn testament ligt bij de notaris.”', 'Report it with dat: begin with Opa zegt dat zijn.', 'Opa zegt dat zijn testament bij de notaris ligt.'),
+      rewrite('afhankelijk', 'Opa is afhankelijk van zijn familie. Hij wil thuis wonen.', 'Join with hoewel: begin with Hoewel opa.', 'Hoewel opa afhankelijk van zijn familie is, wil hij thuis wonen.', ['Hoewel opa van zijn familie afhankelijk is, wil hij thuis wonen.']),
+    ], [
+      say('mantelzorger', 'If you are a carer, you should rest too.', 'Als je mantelzorger bent, zou je ook moeten rusten.'),
+      say('gehoorapparaat', 'Without his hearing aid grandpa doesn\'t hear the bell.', 'Zonder zijn gehoorapparaat hoort opa de bel niet.'),
+      say('overlijden', 'After grandma had died, grandpa lived with us.', 'Nadat oma was overleden, woonde opa bij ons.', ['Nadat oma overleden was, woonde opa bij ons.']),
+      say('kleinkind', 'The grandchildren who visit every Sunday make grandpa happy.', 'De kleinkinderen die elke zondag op bezoek komen, maken opa blij.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-taal': [
+    [
+      rewrite('vertaler', 'De vertaler heeft het boek vertaald.', 'Make it passive in the perfect: begin with Het boek.', 'Het boek is vertaald.', ['Het boek is door de vertaler vertaald.']),
+      rewrite('woordenschat', 'Karim leest elke dag. Zijn woordenschat wordt groter.', 'Join with zodat: begin with Karim leest elke dag.', 'Karim leest elke dag, zodat zijn woordenschat groter wordt.', ['Karim leest elke dag zodat zijn woordenschat groter wordt.']),
+      rewrite('uitspraak', 'De leraar zegt: “Je uitspraak wordt beter.”', 'Report it to Karim with dat: begin with De leraar zegt dat zijn.', 'De leraar zegt dat zijn uitspraak beter wordt.'),
+      rewrite('synoniem', 'Dat is het woordenboek. Karim zoekt er synoniemen in.', 'Make one sentence with waarin.', 'Dat is het woordenboek waarin Karim synoniemen zoekt.'),
+    ], [
+      say('spelling', 'If your spelling is bad, you should read more.', 'Als je spelling slecht is, zou je meer moeten lezen.', ['Als jouw spelling slecht is, zou je meer moeten lezen.']),
+      say('letterlijk', 'He translated the sentence literally, but it was meant figuratively.', 'Hij vertaalde de zin letterlijk, maar hij was figuurlijk bedoeld.', ['Hij heeft de zin letterlijk vertaald, maar hij was figuurlijk bedoeld.', 'Hij vertaalde de zin letterlijk, maar het was figuurlijk bedoeld.']),
+      say('klinken', 'His Dutch sounds better than last year.', 'Zijn Nederlands klinkt beter dan vorig jaar.'),
+      say('correct', 'The teacher said that the answer was correct.', 'De leraar zei dat het antwoord correct was.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-garage': [
+    [
+      rewrite('garagist', 'De garagist heeft de auto hersteld.', 'Make it passive in the perfect: begin with De auto.', 'De auto is hersteld.', ['De auto is door de garagist hersteld.']),
+      rewrite('sleepdienst', 'Dat is de sleepdienst. Wij hebben hem gisteren gebeld.', 'Make one sentence with die.', 'Dat is de sleepdienst die wij gisteren hebben gebeld.', ['Dat is de sleepdienst die wij gisteren gebeld hebben.']),
+      rewrite('keuring', 'De garagist zegt: “De auto slaagt voor de keuring.”', 'Report it with dat: begin with De garagist zegt dat.', 'De garagist zegt dat de auto voor de keuring slaagt.'),
+      rewrite('accu', 'De accu is leeg. De auto start niet.', 'Join with omdat and put it in the past: begin with De auto startte niet.', 'De auto startte niet, omdat de accu leeg was.', ['De auto startte niet omdat de accu leeg was.']),
+    ], [
+      say('onderhoud', 'Your car should get a service every year.', 'Je auto zou elk jaar onderhoud moeten krijgen.', ['Jouw auto zou elk jaar onderhoud moeten krijgen.']),
+      say('kofferbak', 'The boot of the new car is bigger.', 'De kofferbak van de nieuwe auto is groter.'),
+      say('deuk', 'The dent in the door was made by a bike.', 'De deuk in de deur werd door een fiets gemaakt.', ['De deuk in de deur is door een fiets gemaakt.']),
+      say('ruitenwisser', 'When it rains, the wipers have to work.', 'Als het regent, moeten de ruitenwissers werken.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-fotografie': [
+    [
+      rewrite('statief', 'Emma zet de camera op een statief.', 'Make it passive in the perfect: begin with De camera.', 'De camera is op een statief gezet.', ['De camera is door Emma op een statief gezet.']),
+      rewrite('lens', 'Dat is de lens. Emma heeft er de zee mee gefotografeerd.', 'Make one sentence with waarmee.', 'Dat is de lens waarmee Emma de zee heeft gefotografeerd.', ['Dat is de lens waarmee Emma de zee gefotografeerd heeft.']),
+      rewrite('wazig', 'De foto is wazig. De hond liep.', 'Join with omdat: begin with De foto is wazig.', 'De foto is wazig, omdat de hond liep.', ['De foto is wazig omdat de hond liep.']),
+      rewrite('poseren', 'De fotograaf zegt: “Jullie moeten niet poseren.”', 'Report it with dat: begin with De fotograaf zegt dat wij.', 'De fotograaf zegt dat wij niet moeten poseren.'),
+    ], [
+      say('bewerken', 'If I edited the photo, it would be better.', 'Als ik de foto zou bewerken, zou hij beter zijn.', ['Als ik de foto bewerkte, zou hij beter zijn.']),
+      say('achtergrond', 'The sea that you see in the background is very blue.', 'De zee die je op de achtergrond ziet, is heel blauw.'),
+      say('zwartwit', 'My grandpa\'s photos are in black and white.', 'De foto’s van mijn opa zijn in zwartwit.', ['De foto\'s van mijn opa zijn in zwartwit.']),
+      say('schaduw', 'In the afternoon we sat in the shade.', 'In de middag zaten wij in de schaduw.', ['In de middag zaten we in de schaduw.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-oordelen': [
+    [
+      rewrite('populair', 'Dat is het restaurant. Het is heel populair.', 'Make one sentence with dat.', 'Dat is het restaurant dat heel populair is.'),
+      rewrite('ingewikkeld', 'De uitleg is ingewikkeld. Tom begrijpt hem.', 'Join with hoewel: begin with Hoewel de uitleg.', 'Hoewel de uitleg ingewikkeld is, begrijpt Tom hem.'),
+      rewrite('interessant', 'Het museum is interessant. Het park is nog interessanter.', 'Make one sentence: begin with Het park is.', 'Het park is interessanter dan het museum.'),
+      rewrite('bekend', 'Noor zegt: “Die zanger is bekend.”', 'Report it with dat: begin with Noor zegt dat.', 'Noor zegt dat die zanger bekend is.'),
+    ], [
+      say('handig', 'If I had a map, it would be handy.', 'Als ik een kaart had, zou het handig zijn.', ['Als ik een kaart zou hebben, zou het handig zijn.']),
+      say('raar', 'It\'s weird that nobody is at home.', 'Het is raar dat er niemand thuis is.', ['Het is raar dat niemand thuis is.']),
+      say('prachtig', 'The town hall that we visited is beautiful.', 'Het stadhuis dat wij hebben bezocht, is prachtig.', ['Het stadhuis dat wij bezocht hebben, is prachtig.', 'Het stadhuis dat we hebben bezocht, is prachtig.']),
+      say('serieus', 'You should take the doctor seriously.', 'Je zou de dokter serieus moeten nemen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-wiskunde': [
+    [
+      rewrite('berekening', 'Noor heeft de berekening gemaakt.', 'Make it passive in the perfect: begin with De berekening.', 'De berekening is gemaakt.', ['De berekening is door Noor gemaakt.']),
+      rewrite('getal', 'Dat is het getal. Jonas heeft het op het bord geschreven.', 'Make one sentence with dat.', 'Dat is het getal dat Jonas op het bord heeft geschreven.', ['Dat is het getal dat Jonas op het bord geschreven heeft.']),
+      rewrite('uitkomst', 'Jonas zegt: “De uitkomst is twaalf.”', 'Report it with dat: begin with Jonas zegt dat.', 'Jonas zegt dat de uitkomst twaalf is.'),
+      rewrite('rechthoek', 'De rechthoek is groot. Het vierkant is klein.', 'Make one sentence with a comparison: begin with De rechthoek is.', 'De rechthoek is groter dan het vierkant.'),
+    ], [
+      say('rekenen', 'When I was young, I couldn\'t do sums well.', 'Toen ik jong was, kon ik niet goed rekenen.'),
+      say('breuk', 'If you understood fractions, the exam would be easy.', 'Als je breuken zou begrijpen, zou het examen makkelijk zijn.', ['Als je breuken begreep, zou het examen makkelijk zijn.']),
+      say('cirkel', 'The circle that you drew is not round.', 'De cirkel die je hebt getekend, is niet rond.', ['De cirkel die je getekend hebt, is niet rond.', 'De cirkel die jij hebt getekend, is niet rond.']),
+      say('oppervlakte', 'You should calculate the area first.', 'Je zou eerst de oppervlakte moeten berekenen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-insecten': [
+    [
+      rewrite('steken', 'Een wesp heeft Bram gestoken.', 'Make it passive in the perfect: begin with Bram.', 'Bram is door een wesp gestoken.', ['Bram is gestoken.']),
+      rewrite('imker', 'Dat is de imker. Wij kopen honing bij hem.', 'Make one sentence with bij wie.', 'Dat is de imker bij wie wij honing kopen.'),
+      rewrite('cocon', 'Lotte zegt: “Uit de cocon komt een vlinder.”', 'Report it with dat: begin with Lotte zegt dat.', 'Lotte zegt dat er uit de cocon een vlinder komt.', ['Lotte zegt dat uit de cocon een vlinder komt.']),
+      rewrite('jeuk', 'Lotte heeft jeuk. Zij is geprikt.', 'Join with omdat and put it in the past: begin with Lotte had jeuk.', 'Lotte had jeuk, omdat zij geprikt was.', ['Lotte had jeuk omdat zij geprikt was.', 'Lotte had jeuk, omdat zij was geprikt.']),
+    ], [
+      say('zwerm', 'If a swarm flew over the house, I would stay inside.', 'Als er een zwerm over het huis zou vliegen, zou ik binnen blijven.', ['Als er een zwerm over het huis vloog, zou ik binnen blijven.']),
+      say('spinnenweb', 'The cobweb that hangs in the shed is very big.', 'Het spinnenweb dat in de schuur hangt, is heel groot.'),
+      say('wesp', 'You shouldn\'t eat outside when there are wasps.', 'Je zou niet buiten moeten eten als er wespen zijn.'),
+      say('worm', 'The bird that is in the garden is eating a worm.', 'De vogel die in de tuin zit, eet een worm.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-bouwwerf': [
+    [
+      rewrite('slopen', 'De bouwvakkers hebben de schuur gesloopt.', 'Make it passive in the perfect: begin with De schuur.', 'De schuur is gesloopt.', ['De schuur is door de bouwvakkers gesloopt.']),
+      rewrite('hijskraan', 'Dat is de hijskraan. De balken gaan ermee naar boven.', 'Make one sentence with waarmee.', 'Dat is de hijskraan waarmee de balken naar boven gaan.'),
+      rewrite('fundering', 'De architect zegt: “De fundering moet beter zijn.”', 'Report it with dat: begin with De architect zegt dat.', 'De architect zegt dat de fundering beter moet zijn.'),
+      rewrite('veiligheidshelm', 'Hij draagt geen veiligheidshelm. Hij werkt op de bouwwerf.', 'Join with hoewel: begin with Hoewel hij op de bouwwerf werkt.', 'Hoewel hij op de bouwwerf werkt, draagt hij geen veiligheidshelm.'),
+    ], [
+      say('metselen', 'If I could lay bricks, I would build a wall in the garden.', 'Als ik kon metselen, zou ik een muur in de tuin bouwen.', ['Als ik zou kunnen metselen, zou ik een muur in de tuin bouwen.']),
+      say('kruiwagen', 'The wheelbarrow that is full of sand is very heavy.', 'De kruiwagen die vol zand is, is heel zwaar.'),
+      say('graafmachine', 'The children watched the digger for an hour.', 'De kinderen keken een uur naar de graafmachine.'),
+      say('dakpan', 'After the storm the roof tiles were replaced.', 'Na de storm werden de dakpannen vervangen.', ['Na de storm zijn de dakpannen vervangen.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-naaien': [
+    [
+      rewrite('vermaken', 'De naaister heeft de jas vermaakt.', 'Make it passive in the perfect: begin with De jas.', 'De jas is vermaakt.', ['De jas is door de naaister vermaakt.']),
+      rewrite('kleermaker', 'Dat is de kleermaker. Mijn vader koopt zijn pakken bij hem.', 'Make one sentence with bij wie.', 'Dat is de kleermaker bij wie mijn vader zijn pakken koopt.'),
+      rewrite('naad', 'De naad is gescheurd. Tom is gevallen.', 'Join with omdat and put it in the past: begin with De naad was gescheurd.', 'De naad was gescheurd, omdat Tom was gevallen.', ['De naad was gescheurd omdat Tom was gevallen.', 'De naad was gescheurd, omdat Tom gevallen was.']),
+      rewrite('breien', 'Oma breit een sjaal. Zij kijkt televisie.', 'Join with terwijl: begin with Terwijl oma.', 'Terwijl oma televisie kijkt, breit zij een sjaal.'),
+    ], [
+      say('naaimachine', 'If I had a sewing machine, I would make my own clothes.', 'Als ik een naaimachine had, zou ik mijn eigen kleren maken.', ['Als ik een naaimachine zou hebben, zou ik mijn eigen kleren maken.']),
+      say('speld', 'Careful: there are pins in the fabric.', 'Pas op: er zitten spelden in de stof.'),
+      say('handwerk', 'Knitting and embroidery are handiwork that takes a lot of time.', 'Breien en borduren is handwerk dat veel tijd kost.', ['Breien en borduren zijn handwerk dat veel tijd kost.']),
+      say('lint', 'The present she gave has a red ribbon.', 'Het cadeau dat zij gaf, heeft een rood lint.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-computer': [
+    [
+      rewrite('toepassing', 'De programmeur heeft de toepassing gemaakt.', 'Make it passive in the perfect: begin with De toepassing.', 'De toepassing is gemaakt.', ['De toepassing is door de programmeur gemaakt.']),
+      rewrite('server', 'Dat is de server. De website staat erop.', 'Make one sentence with waarop.', 'Dat is de server waarop de website staat.'),
+      rewrite('crashen', 'Wouter zegt: “De computer is gecrasht.”', 'Report it with dat: begin with Wouter zegt dat.', 'Wouter zegt dat de computer gecrasht is.', ['Wouter zegt dat de computer is gecrasht.']),
+      rewrite('bug', 'De toepassing werkt niet. Er zit een bug in.', 'Join with omdat: begin with De toepassing werkt niet.', 'De toepassing werkt niet, omdat er een bug in zit.', ['De toepassing werkt niet omdat er een bug in zit.']),
+    ], [
+      say('opslag', 'If my phone had more storage, I would take more photos.', 'Als mijn gsm meer opslag had, zou ik meer foto’s maken.', ['Als mijn gsm meer opslag zou hebben, zou ik meer foto’s maken.', 'Als mijn gsm meer opslag had, zou ik meer foto\'s maken.']),
+      say('herstarten', 'You should restart the laptop.', 'Je zou de laptop moeten herstarten.'),
+      say('gebruiker', 'The users who have the old version get a message.', 'De gebruikers die de oude versie hebben, krijgen een bericht.'),
+      say('online', 'Since I have been buying online, I go to the shop less often.', 'Sinds ik online koop, ga ik minder naar de winkel.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-basis': [
+    [
+      rewrite('lijst', 'Haar zoon heeft de lijst gemaakt.', 'Make it passive in the perfect: begin with De lijst.', 'De lijst is gemaakt.', ['De lijst is door haar zoon gemaakt.']),
+      rewrite('dochter', 'Dat is de dochter. Ik ga met haar naar de film.', 'Make one sentence with met wie.', 'Dat is de dochter met wie ik naar de film ga.'),
+      rewrite('duren', 'De film duurde lang. De kinderen sliepen.', 'Join with omdat: begin with De kinderen sliepen.', 'De kinderen sliepen, omdat de film lang duurde.', ['De kinderen sliepen omdat de film lang duurde.']),
+      rewrite('ooit', 'Sarah vraagt: “Heb je ooit een taart gebakken?”', 'Report it with of: begin with Sarah vraagt of ik.', 'Sarah vraagt of ik ooit een taart heb gebakken.', ['Sarah vraagt of ik ooit een taart gebakken heb.']),
+    ], [
+      say('mislukken', 'If the cake failed, we would buy one.', 'Als de taart zou mislukken, zouden wij er een kopen.', ['Als de taart mislukte, zouden wij er een kopen.', 'Als de taart zou mislukken, zouden we er een kopen.']),
+      say('telkens', 'Every time I call, she is not at home.', 'Telkens als ik bel, is zij niet thuis.', ['Telkens als ik bel, is ze niet thuis.']),
+      say('sommige', 'Some children like vegetables.', 'Sommige kinderen houden van groenten.'),
+      say('onveilig', 'You shouldn\'t cycle on an unsafe road.', 'Je zou niet op een onveilige weg moeten fietsen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-vogels': [
+    [
+      rewrite('vogelhuisje', 'Opa heeft het vogelhuisje gemaakt.', 'Make it passive in the perfect: begin with Het vogelhuisje.', 'Het vogelhuisje is gemaakt.', ['Het vogelhuisje is door opa gemaakt.']),
+      rewrite('kooi', 'Dat is de kooi. De papegaai woont erin.', 'Make one sentence with waarin.', 'Dat is de kooi waarin de papegaai woont.'),
+      rewrite('ooievaar', 'Opa zegt: “De ooievaar is terug.”', 'Report it with dat: begin with Opa zegt dat.', 'Opa zegt dat de ooievaar terug is.'),
+      rewrite('verrekijker', 'Noor zag de adelaar. Zij had een verrekijker.', 'Join with omdat: begin with Noor zag de adelaar.', 'Noor zag de adelaar, omdat zij een verrekijker had.', ['Noor zag de adelaar omdat zij een verrekijker had.']),
+    ], [
+      say('vogeltrek', 'The bird migration is a long journey for small birds.', 'De vogeltrek is een lange reis voor kleine vogels.'),
+      say('specht', 'The woodpecker that lives in our garden makes a lot of noise.', 'De specht die in onze tuin woont, maakt veel lawaai.'),
+      say('fluiten', 'When it is spring, the birds sing the whole day.', 'Als het lente is, fluiten de vogels de hele dag.'),
+      say('papegaai', 'You shouldn\'t keep a parrot in a small cage.', 'Je zou een papegaai niet in een kleine kooi moeten houden.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-theater': [
+    [
+      rewrite('premiere', 'Veel bekende mensen bezochten de premiere.', 'Make it passive in the past: begin with De premiere.', 'De premiere werd door veel bekende mensen bezocht.', ['De premiere werd bezocht door veel bekende mensen.']),
+      rewrite('toneelschrijver', 'Dat is de toneelschrijver. Ik heb met hem gepraat.', 'Make one sentence with met wie.', 'Dat is de toneelschrijver met wie ik heb gepraat.', ['Dat is de toneelschrijver met wie ik gepraat heb.']),
+      rewrite('recensent', 'De recensent schrijft: “De tragedie is te lang.”', 'Report it with dat: begin with De recensent schrijft dat.', 'De recensent schrijft dat de tragedie te lang is.'),
+      rewrite('improviseren', 'De acteur vergat zijn woorden. Hij improviseerde.', 'Join with omdat: begin with De acteur improviseerde.', 'De acteur improviseerde, omdat hij zijn woorden vergat.', ['De acteur improviseerde omdat hij zijn woorden vergat.']),
+    ], [
+      say('applaudisseren', 'After the musical everyone applauded for ten minutes.', 'Na de musical applaudisseerde iedereen tien minuten.', ['Na de musical heeft iedereen tien minuten geapplaudisseerd.']),
+      say('scène', 'The scene I like best is very short.', 'De scène die ik het mooiste vind, is heel kort.'),
+      say('opera', 'If I had money, I would go to the opera every week.', 'Als ik geld had, zou ik elke week naar de opera gaan.', ['Als ik geld zou hebben, zou ik elke week naar de opera gaan.']),
+      say('schmink', 'Make-up is important for an actor.', 'Schmink is belangrijk voor een acteur.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-bakken': [
+    [
+      rewrite('gebak', 'De banketbakker heeft het gebak gemaakt.', 'Make it passive in the perfect: begin with Het gebak.', 'Het gebak is gemaakt.', ['Het gebak is door de banketbakker gemaakt.']),
+      rewrite('bakvorm', 'Dat is de bakvorm. Ik bak er brownies in.', 'Make one sentence with waarin.', 'Dat is de bakvorm waarin ik brownies bak.'),
+      rewrite('gist', 'Bram zegt: “Er zit te weinig gist in het deeg.”', 'Report it with dat: begin with Bram zegt dat er.', 'Bram zegt dat er te weinig gist in het deeg zit.'),
+      rewrite('kneden', 'Het brood is hard. Hij heeft het deeg niet gekneed.', 'Join with omdat: begin with Het brood is hard.', 'Het brood is hard, omdat hij het deeg niet heeft gekneed.', ['Het brood is hard omdat hij het deeg niet heeft gekneed.', 'Het brood is hard, omdat hij het deeg niet gekneed heeft.']),
+    ], [
+      say('slagroom', 'If I were a pastry chef, I would put cream on everything.', 'Als ik banketbakker was, zou ik overal slagroom op doen.', ['Als ik banketbakker zou zijn, zou ik overal slagroom op doen.']),
+      say('wafel', 'The waffles that grandma makes are the best.', 'De wafels die oma maakt, zijn de beste.'),
+      say('kaneel', 'You should put a little cinnamon on the apples.', 'Je zou een beetje kaneel op de appels moeten doen.'),
+      say('versiering', 'The decoration on the cake was made by the children.', 'De versiering op de taart werd door de kinderen gemaakt.', ['De versiering op de taart is door de kinderen gemaakt.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-slaap': [
+    [
+      rewrite('nachtlampje', 'Bram heeft het nachtlampje gekocht.', 'Make it passive in the perfect: begin with Het nachtlampje.', 'Het nachtlampje is gekocht.', ['Het nachtlampje is door Bram gekocht.']),
+      rewrite('donsdeken', 'Dat is de donsdeken. Ik slaap eronder.', 'Make one sentence with waaronder.', 'Dat is de donsdeken waaronder ik slaap.'),
+      rewrite('jetlag', 'Karim zegt: “Ik heb een jetlag.”', 'Report it with dat: begin with Karim zegt dat hij.', 'Karim zegt dat hij een jetlag heeft.'),
+      rewrite('woelen', 'Lotte woelt. Bram snurkt.', 'Join with omdat: begin with Lotte woelt.', 'Lotte woelt, omdat Bram snurkt.', ['Lotte woelt omdat Bram snurkt.']),
+    ], [
+      say('dutje', 'If I were tired, I would take a nap.', 'Als ik moe was, zou ik een dutje doen.', ['Als ik moe zou zijn, zou ik een dutje doen.']),
+      say('slaperig', 'You shouldn\'t drive when you are sleepy.', 'Je zou niet moeten rijden als je slaperig bent.'),
+      say('wekken', 'The alarm clock that woke me was too loud.', 'De wekker die mij wekte, was te hard.', ['De wekker die me wekte, was te hard.']),
+      say('geeuwen', 'Every time he yawns, I yawn too.', 'Telkens als hij geeuwt, geeuw ik ook.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-brandweer': [
+    [
+      rewrite('ziekenwagen', 'Dat is de ziekenwagen. De oude vrouw zit erin.', 'Make one sentence with waarin.', 'Dat is de ziekenwagen waarin de oude vrouw zit.'),
+      rewrite('blussen', 'De brandweer heeft de brand geblust.', 'Make it passive in the perfect: begin with De brand.', 'De brand is geblust.', ['De brand is door de brandweer geblust.']),
+      rewrite('rookmelder', 'De brandweerman zegt: “Uw rookmelder werkt niet.”', 'Report it to Tom with dat: begin with De brandweerman zegt dat zijn.', 'De brandweerman zegt dat zijn rookmelder niet werkt.'),
+      rewrite('ontsnappen', 'De nooduitgang was open. Iedereen kon ontsnappen.', 'Join with omdat: begin with Iedereen kon ontsnappen.', 'Iedereen kon ontsnappen, omdat de nooduitgang open was.', ['Iedereen kon ontsnappen omdat de nooduitgang open was.']),
+    ], [
+      say('brandkraan', 'If there were no hydrant, the fire brigade would have no water.', 'Als er geen brandkraan was, zou de brandweer geen water hebben.', ['Als er geen brandkraan zou zijn, zou de brandweer geen water hebben.']),
+      say('kortsluiting', 'The short circuit was in the lamp that hung in the kitchen.', 'De kortsluiting was in de lamp die in de keuken hing.'),
+      say('vlam', 'The flames that came out of the window were very high.', 'De vlammen die uit het raam kwamen, waren heel hoog.'),
+      say('hoogwerker', 'The old woman was rescued with the aerial platform.', 'De oude vrouw werd met de hoogwerker gered.', ['De oude vrouw is met de hoogwerker gered.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-spellen': [
+    [
+      rewrite('schaakbord', 'Opa heeft het schaakbord gemaakt.', 'Make it passive in the perfect: begin with Het schaakbord.', 'Het schaakbord is gemaakt.', ['Het schaakbord is door opa gemaakt.']),
+      rewrite('tegenstander', 'Dat is de tegenstander. Noor heeft tegen haar gespeeld.', 'Make one sentence with tegen wie.', 'Dat is de tegenstander tegen wie Noor heeft gespeeld.', ['Dat is de tegenstander tegen wie Noor gespeeld heeft.']),
+      rewrite('toernooi', 'Noor zegt: “Ik speel in een toernooi.”', 'Report it with dat: begin with Noor zegt dat zij.', 'Noor zegt dat zij in een toernooi speelt.'),
+      rewrite('loper', 'Opa won. Noor verloor haar loper.', 'Join with omdat: begin with Opa won.', 'Opa won, omdat Noor haar loper verloor.', ['Opa won omdat Noor haar loper verloor.']),
+    ], [
+      say('gokken', 'You shouldn\'t gamble, because it costs a lot of money.', 'Je zou niet moeten gokken, want het kost veel geld.'),
+      say('beurt', 'It\'s your turn, but you have to throw the die.', 'Het is jouw beurt, maar je moet de dobbelsteen gooien.'),
+      say('kaartspel', 'The card game that grandpa likes best is very old.', 'Het kaartspel dat opa het liefst speelt, is heel oud.'),
+      say('schudden', 'Before the game, the cards are shuffled.', 'Voor het spel worden de kaarten geschud.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-tandarts': [
+    [
+      rewrite('beugel', 'De tandarts heeft de beugel gemaakt.', 'Make it passive in the perfect: begin with De beugel.', 'De beugel is gemaakt.', ['De beugel is door de tandarts gemaakt.']),
+      rewrite('loep', 'Dat is de loep. Opa leest er de krant mee.', 'Make one sentence with waarmee.', 'Dat is de loep waarmee opa de krant leest.'),
+      rewrite('oogarts', 'De oogarts zegt: “U hebt oogdruppels nodig.”', 'Report it to grandpa with dat: begin with De oogarts zegt dat hij.', 'De oogarts zegt dat hij oogdruppels nodig heeft.'),
+      rewrite('gaatje', 'Tom heeft een gaatje. Hij eet te veel suiker.', 'Join with omdat: begin with Tom heeft een gaatje.', 'Tom heeft een gaatje, omdat hij te veel suiker eet.', ['Tom heeft een gaatje omdat hij te veel suiker eet.']),
+    ], [
+      say('contactlenzen', 'If I wore contact lenses, I wouldn\'t need glasses.', 'Als ik contactlenzen droeg, zou ik geen bril nodig hebben.', ['Als ik contactlenzen zou dragen, zou ik geen bril nodig hebben.']),
+      say('opticien', 'The optician\'s shop is next to the bank.', 'De winkel van de opticien is naast de bank.'),
+      say('brillenglas', 'The lens was broken by the ball.', 'Het brillenglas werd door de bal gebroken.', ['Het brillenglas is door de bal gebroken.']),
+      say('verdoving', 'After the anaesthetic you shouldn\'t eat for an hour.', 'Na de verdoving zou je een uur niet moeten eten.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-kapper': [
+    [
+      rewrite('kapster', 'De kapster heeft mijn haar geknipt.', 'Make it passive in the perfect: begin with Mijn haar.', 'Mijn haar is geknipt.', ['Mijn haar is door de kapster geknipt.']),
+      rewrite('kapsalon', 'Dat is de kapsalon. Ik heb er tien jaar gewerkt.', 'Make one sentence with waar.', 'Dat is de kapsalon waar ik tien jaar heb gewerkt.', ['Dat is de kapsalon waar ik tien jaar gewerkt heb.']),
+      rewrite('uitgroei', 'De kapster zegt: “Je uitgroei is grijs.”', 'Report it to Lotte with dat: begin with De kapster zegt dat haar.', 'De kapster zegt dat haar uitgroei grijs is.'),
+      rewrite('baard', 'Bram heeft geen baard meer. Lotte vond hem niet mooi.', 'Join with omdat: begin with Bram heeft geen baard meer.', 'Bram heeft geen baard meer, omdat Lotte hem niet mooi vond.', ['Bram heeft geen baard meer omdat Lotte hem niet mooi vond.']),
+    ], [
+      say('föhnen', 'If I had more time, I would blow-dry my hair every day.', 'Als ik meer tijd had, zou ik elke dag mijn haar föhnen.', ['Als ik meer tijd zou hebben, zou ik elke dag mijn haar föhnen.']),
+      say('roodharig', 'The red-haired girl who sits next to me is my sister.', 'Het roodharige meisje dat naast mij zit, is mijn zus.', ['Het roodharige meisje dat naast me zit, is mijn zus.']),
+      say('vlecht', 'You should make a plait when you do sport.', 'Je zou een vlecht moeten maken als je sport.'),
+      say('snor', 'Grandpa, who had a moustache, was a tailor.', 'Opa, die een snor had, was kleermaker.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-huisdieren': [
+    [
+      rewrite('chip', 'De dierenarts heeft de chip gevonden.', 'Make it passive in the perfect: begin with De chip.', 'De chip is gevonden.', ['De chip is door de dierenarts gevonden.']),
+      rewrite('aquarium', 'Dat is het aquarium. De goudvissen zwemmen erin.', 'Make one sentence with waarin.', 'Dat is het aquarium waarin de goudvissen zwemmen.'),
+      rewrite('castreren', 'De dierenarts zegt: “Uw kat moet gecastreerd worden.”', 'Report it to Lotte with dat: begin with De dierenarts zegt dat haar.', 'De dierenarts zegt dat haar kat gecastreerd moet worden.', ['De dierenarts zegt dat haar kat moet worden gecastreerd.']),
+      rewrite('blaffen', 'Max blaft. Er is iemand aan de deur.', 'Join with omdat: begin with Max blaft.', 'Max blaft, omdat er iemand aan de deur is.', ['Max blaft omdat er iemand aan de deur is.']),
+    ], [
+      say('kattenbak', 'You should clean the litter tray every day.', 'Je zou de kattenbak elke dag moeten schoonmaken.'),
+      say('konijnenhok', 'If we had a rabbit, Bram would make a hutch.', 'Als wij een konijn hadden, zou Bram een konijnenhok maken.', ['Als we een konijn hadden, zou Bram een konijnenhok maken.', 'Als wij een konijn zouden hebben, zou Bram een konijnenhok maken.']),
+      say('miauwen', 'The cat that miaows at the door wants to go outside.', 'De kat die bij de deur miauwt, wil naar buiten.'),
+      say('aaien', 'Every time I stroke Mimi, she is happy.', 'Telkens als ik Mimi aai, is zij blij.', ['Telkens als ik Mimi aai, is ze blij.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-beweging': [
+    [
+      rewrite('botsen', 'De auto\'s botsten. Het was glad.', 'Join with omdat: begin with De auto\'s botsten.', 'De auto\'s botsten, omdat het glad was.', ['De auto\'s botsten omdat het glad was.']),
+      rewrite('katrol', 'Dat is de katrol. Bram trekt de emmer ermee naar boven.', 'Make one sentence with waarmee.', 'Dat is de katrol waarmee Bram de emmer naar boven trekt.'),
+      rewrite('luchtweerstand', 'De leerkracht zegt: “Een veer heeft veel luchtweerstand.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat een veer veel luchtweerstand heeft.'),
+      rewrite('vertragen', 'Iemand heeft de trein vertraagd.', 'Make it passive in the perfect: begin with De trein.', 'De trein is vertraagd.'),
+    ], [
+      say('evenwicht', 'You should keep your balance on the bike.', 'Je zou op de fiets je evenwicht moeten houden.', ['Je zou je evenwicht op de fiets moeten houden.']),
+      say('versnellen', 'If the car sped up, we would be in Ghent faster.', 'Als de auto versnelde, zouden wij sneller in Gent zijn.', ['Als de auto versnelde, zouden we sneller in Gent zijn.', 'Als de auto zou versnellen, zouden wij sneller in Gent zijn.']),
+      say('traagheid', 'The ball that keeps moving because of inertia is heavy.', 'De bal die door de traagheid blijft bewegen, is zwaar.'),
+      say('richting', 'Every time the wind changes direction, the boat moves.', 'Telkens als de wind van richting verandert, beweegt de boot.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-elektriciteit': [
+    [
+      rewrite('aantrekken', 'De magneet heeft de spijkers aangetrokken.', 'Make it passive in the perfect: begin with De spijkers.', 'De spijkers zijn door de magneet aangetrokken.', ['De spijkers zijn aangetrokken.']),
+      rewrite('isolator', 'Dat is het rubber. Het werkt als isolator.', 'Make one sentence with dat.', 'Dat is het rubber dat als isolator werkt.'),
+      rewrite('noordpool', 'De leerkracht zegt: “De noordpool van de magneet is rood.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat de noordpool van de magneet rood is.'),
+      rewrite('lading', 'De ballon heeft een lading. Hij blijft aan de muur hangen.', 'Join with omdat: begin with De ballon blijft.', 'De ballon blijft aan de muur hangen, omdat hij een lading heeft.', ['De ballon blijft aan de muur hangen omdat hij een lading heeft.']),
+    ], [
+      say('geleiden', 'You should know that water conducts electricity.', 'Je zou moeten weten dat water stroom geleidt.'),
+      say('weerstand', 'If the resistance were smaller, more current would go through the wire.', 'Als de weerstand kleiner was, zou er meer stroom door de draad gaan.', ['Als de weerstand kleiner zou zijn, zou er meer stroom door de draad gaan.']),
+      say('statisch', 'The balloon that sticks to the wall has static electricity.', 'De ballon die aan de muur plakt, heeft statische elektriciteit.'),
+      say('afstoten', 'Every time Noor brings the two north poles together, they repel each other.', 'Telkens als Noor de twee noordpolen bij elkaar brengt, stoten zij elkaar af.', ['Telkens als Noor de twee noordpolen bij elkaar brengt, stoten ze elkaar af.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-golven': [
+    [
+      rewrite('weerkaatsen', 'De muur heeft het geluid weerkaatst.', 'Make it passive in the perfect: begin with Het geluid.', 'Het geluid is door de muur weerkaatst.', ['Het geluid is weerkaatst.']),
+      rewrite('prisma', 'Dat is het prisma. Het licht gaat erdoor.', 'Make one sentence with waardoor.', 'Dat is het prisma waardoor het licht gaat.'),
+      rewrite('toonhoogte', 'De leerkracht zegt: “Een dunne snaar heeft een hogere toonhoogte.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat een dunne snaar een hogere toonhoogte heeft.'),
+      rewrite('echo', 'Wij hoorden een echo. Wij waren in de bergen.', 'Join with omdat: begin with Wij hoorden een echo.', 'Wij hoorden een echo, omdat wij in de bergen waren.', ['Wij hoorden een echo omdat wij in de bergen waren.', 'We hoorden een echo, omdat we in de bergen waren.']),
+    ], [
+      say('lichtsnelheid', 'You should know that nothing is faster than the speed of light.', 'Je zou moeten weten dat niets sneller is dan de lichtsnelheid.'),
+      say('golflengte', 'If the wavelength were longer, the light would be red.', 'Als de golflengte langer was, zou het licht rood zijn.', ['Als de golflengte langer zou zijn, zou het licht rood zijn.']),
+      say('hertz', 'The string that vibrates at 440 hertz is new.', 'De snaar die met 440 hertz trilt, is nieuw.'),
+      say('breking', 'Every time light goes through water, it changes direction because of refraction.', 'Telkens als licht door water gaat, verandert het door breking van richting.', ['Telkens als licht door water gaat, verandert het van richting door breking.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-warmte': [
+    [
+      rewrite('verdampen', 'De zon heeft de plassen verdampt.', 'Make it passive in the perfect: begin with De plassen.', 'De plassen zijn door de zon verdampt.', ['De plassen zijn verdampt.']),
+      rewrite('kookpunt', 'Dat is het kookpunt. Water verandert daarbij in stoom.', 'Make one sentence with waarbij.', 'Dat is het kookpunt waarbij water in stoom verandert.'),
+      rewrite('kelvin', 'De leerkracht zegt: “Nul kelvin is het koudste.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat nul kelvin het koudste is.'),
+      rewrite('nulpunt', 'Noor draagt een dikke jas. De thermometer staat onder het nulpunt.', 'Join with omdat: begin with Noor draagt een dikke jas.', 'Noor draagt een dikke jas, omdat de thermometer onder het nulpunt staat.', ['Noor draagt een dikke jas omdat de thermometer onder het nulpunt staat.']),
+    ], [
+      say('afkoelen', 'You should wait until the soup has cooled down.', 'Je zou moeten wachten tot de soep afgekoeld is.', ['Je zou moeten wachten tot de soep is afgekoeld.']),
+      say('uitzetten', 'If the bridge could not expand, it would break.', 'Als de brug niet kon uitzetten, zou hij kapot gaan.', ['Als de brug niet zou kunnen uitzetten, zou hij kapot gaan.']),
+      say('vloeibaar', 'The chocolate that has become liquid is in the pan.', 'De chocolade die vloeibaar is geworden, staat in de pan.', ['De chocolade die vloeibaar geworden is, staat in de pan.']),
+      say('condenseren', 'Every time warm water vapour comes against the cold window, it condenses.', 'Telkens als warme waterdamp tegen het koude raam komt, condenseert hij.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-meetkunde': [
+    [
+      rewrite('passer', 'Noor heeft de cirkel met de passer getekend.', 'Make it passive in the perfect: begin with De cirkel.', 'De cirkel is door Noor met de passer getekend.', ['De cirkel is met de passer getekend.', 'De cirkel is getekend.']),
+      rewrite('middelpunt', 'Dat is het middelpunt. Je zet de passer erin.', 'Make one sentence with waarin.', 'Dat is het middelpunt waarin je de passer zet.'),
+      rewrite('bol', 'De leerkracht zegt: “Een bol heeft geen hoekpunten.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat een bol geen hoekpunten heeft.'),
+      rewrite('loodrecht', 'De lijnen maken een rechte hoek. Ze staan loodrecht op elkaar.', 'Join with omdat: begin with De lijnen maken een rechte hoek.', 'De lijnen maken een rechte hoek, omdat ze loodrecht op elkaar staan.', ['De lijnen maken een rechte hoek omdat ze loodrecht op elkaar staan.', 'De lijnen maken een rechte hoek, omdat zij loodrecht op elkaar staan.']),
+    ], [
+      say('kubus', 'You should know that a cube has six squares.', 'Je zou moeten weten dat een kubus zes vierkanten heeft.'),
+      say('straal', 'If the radius were bigger, the circle would be bigger.', 'Als de straal groter was, zou de cirkel groter zijn.', ['Als de straal groter zou zijn, zou de cirkel groter zijn.']),
+      say('diagonaal', 'The diagonal that Noor draws makes two triangles.', 'De diagonaal die Noor tekent, maakt twee driehoeken.'),
+      say('zeshoek', 'Six triangles together make a hexagon.', 'Zes driehoeken samen maken een zeshoek.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-algebra': [
+    [
+      rewrite('optellen', 'Noor heeft alle getallen opgeteld.', 'Make it passive in the perfect: begin with Alle getallen.', 'Alle getallen zijn door Noor opgeteld.', ['Alle getallen zijn opgeteld.']),
+      rewrite('teller', 'Dat is de breuk. De teller ervan is drie.', 'Make one sentence with waarvan.', 'Dat is de breuk waarvan de teller drie is.'),
+      rewrite('vierkantswortel', 'De leerkracht zegt: “De vierkantswortel van negen is drie.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat de vierkantswortel van negen drie is.'),
+      rewrite('afronden', 'Bram rondt het getal af. Het is te lang.', 'Join with omdat: begin with Bram rondt het getal af.', 'Bram rondt het getal af, omdat het te lang is.', ['Bram rondt het getal af omdat het te lang is.']),
+    ], [
+      say('haakje', 'You should calculate what is between the brackets first.', 'Je zou eerst moeten berekenen wat tussen de haakjes staat.'),
+      say('macht', 'If you calculated two to the fourth power, you would get sixteen.', 'Als je twee tot de vierde macht berekende, zou je zestien krijgen.', ['Als je twee tot de vierde macht zou berekenen, zou je zestien krijgen.']),
+      say('variabele', 'The variable that is in the formula is a letter.', 'De variabele die in de formule staat, is een letter.'),
+      say('priemgetal', 'Every time Noor finds a prime number, she writes it on the board.', 'Telkens als Noor een priemgetal vindt, schrijft zij het op het bord.', ['Telkens als Noor een priemgetal vindt, schrijft ze het op het bord.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-kansen': [
+    [
+      rewrite('voorspellen', 'De weerman heeft de regen voorspeld.', 'Make it passive in the perfect: begin with De regen.', 'De regen is door de weerman voorspeld.', ['De regen is voorspeld.']),
+      rewrite('rij', 'Dat is de rij. Wij stonden erin.', 'Make one sentence with waarin.', 'Dat is de rij waarin wij stonden.'),
+      rewrite('oneindig', 'De leerkracht zegt: “Het heelal is misschien oneindig.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat het heelal misschien oneindig is.'),
+      rewrite('afwijking', 'De meting is goed. De afwijking is klein.', 'Join with omdat: begin with De meting is goed.', 'De meting is goed, omdat de afwijking klein is.', ['De meting is goed omdat de afwijking klein is.']),
+    ], [
+      say('schatten', 'You should estimate how many people are in the room.', 'Je zou moeten schatten hoeveel mensen er in de kamer zijn.'),
+      say('waarschijnlijkheid', 'If the probability were bigger, Noor would win more.', 'Als de waarschijnlijkheid groter was, zou Noor meer winnen.', ['Als de waarschijnlijkheid groter zou zijn, zou Noor meer winnen.']),
+      say('kolom', 'The column that is on the left has the names.', 'De kolom die links staat, heeft de namen.'),
+      say('maximum', 'As soon as you know the maximum, you can calculate the difference.', 'Zodra je het maximum kent, kan je het verschil berekenen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-lesgeven': [
+    [
+      rewrite('toepassen', 'Tom heeft de formule toegepast.', 'Make it passive in the perfect: begin with De formule.', 'De formule is door Tom toegepast.', ['De formule is toegepast.']),
+      rewrite('niveau', 'Dat is het niveau. Tom werkt erop.', 'Make one sentence with waarop.', 'Dat is het niveau waarop Tom werkt.'),
+      rewrite('tarief', 'Lotte zegt: “Mijn tarief is twintig euro.”', 'Report it with dat: begin with Lotte zegt dat haar.', 'Lotte zegt dat haar tarief twintig euro is.'),
+      rewrite('inzicht', 'Tom snapt de som. Hij heeft veel inzicht.', 'Join with omdat: begin with Tom snapt de som.', 'Tom snapt de som, omdat hij veel inzicht heeft.', ['Tom snapt de som omdat hij veel inzicht heeft.']),
+    ], [
+      say('lesgeven', 'You should teach slowly.', 'Je zou langzaam moeten lesgeven.'),
+      say('uurloon', 'If her hourly wage were higher, Lotte would give more lessons.', 'Als haar uurloon hoger was, zou Lotte meer lessen geven.', ['Als haar uurloon hoger zou zijn, zou Lotte meer lessen geven.']),
+      say('moeilijkheid', 'The difficulty Tom talks about is big.', 'De moeilijkheid waarover Tom praat, is groot.'),
+      say('verbetering', 'Every time Lotte sees an improvement, she tells Tom.', 'Telkens als Lotte een verbetering ziet, zegt zij het tegen Tom.', ['Telkens als Lotte een verbetering ziet, zegt ze het tegen Tom.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-atoom': [
+    [
+      rewrite('splitsen', 'De reactor heeft de kern gesplitst.', 'Make it passive in the perfect: begin with De kern.', 'De kern is door de reactor gesplitst.', ['De kern is gesplitst.']),
+      rewrite('reactor', 'Dat is de reactor. Het uraan zit erin.', 'Make one sentence with waarin.', 'Dat is de reactor waarin het uraan zit.'),
+      rewrite('isotoop', 'De leerkracht zegt: “Deze isotoop is radioactief.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat deze isotoop radioactief is.'),
+      rewrite('verval', 'De kern geeft straling. Er is verval.', 'Join with omdat: begin with De kern geeft straling.', 'De kern geeft straling, omdat er verval is.', ['De kern geeft straling omdat er verval is.']),
+    ], [
+      say('materie', 'You should know that all matter is made of atoms.', 'Je zou moeten weten dat alle materie van atomen gemaakt is.', ['Je zou moeten weten dat alle materie van atomen is gemaakt.']),
+      say('kernfusie', 'If we could use nuclear fusion, we would have a lot of electricity.', 'Als wij kernfusie konden gebruiken, zouden wij veel stroom hebben.', ['Als we kernfusie konden gebruiken, zouden we veel stroom hebben.', 'Als wij kernfusie zouden kunnen gebruiken, zouden wij veel stroom hebben.']),
+      say('foton', 'The photon that the lamp gives off moves at the speed of light.', 'Het foton dat de lamp geeft, beweegt met de lichtsnelheid.'),
+      say('geigerteller', 'Every time the Geiger counter measures radiation, it makes a sound.', 'Telkens als de geigerteller straling meet, maakt hij geluid.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-techniek': [
+    [
+      rewrite('monteren', 'De technici hebben de robot gemonteerd.', 'Make it passive in the perfect: begin with De robot.', 'De robot is door de technici gemonteerd.', ['De robot is gemonteerd.']),
+      rewrite('schema', 'Dat is het schema. Bram werkt ermee.', 'Make one sentence with waarmee.', 'Dat is het schema waarmee Bram werkt.'),
+      rewrite('norm', 'De projectleider zegt: “De robot haalt elke norm.”', 'Report it with dat: begin with De projectleider zegt dat.', 'De projectleider zegt dat de robot elke norm haalt.'),
+      rewrite('controle', 'De robot stopt. Er is een controle.', 'Join with omdat: begin with De robot stopt.', 'De robot stopt, omdat er een controle is.', ['De robot stopt omdat er een controle is.']),
+    ], [
+      say('sensor', 'You should calibrate the sensor every month.', 'Je zou de sensor elke maand moeten kalibreren.'),
+      say('patent', 'If we had a patent, nobody could copy our robot.', 'Als wij een patent hadden, zou niemand onze robot kunnen kopiëren.', ['Als we een patent hadden, zou niemand onze robot kunnen kopiëren.', 'Als wij een patent zouden hebben, zou niemand onze robot kunnen kopiëren.']),
+      say('afmeting', 'The dimension that is on the diagram is wrong.', 'De afmeting die op het schema staat, is niet juist.'),
+      say('productie', 'As soon as the inspection is finished, production starts.', 'Zodra de controle klaar is, begint de productie.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-loon': [
+    [
+      rewrite('aanslag', 'Iemand heeft de aanslag betaald.', 'Make it passive in the perfect: begin with De aanslag.', 'De aanslag is betaald.'),
+      rewrite('arbeidsovereenkomst', 'Dat is de arbeidsovereenkomst. De opzegtermijn staat erin.', 'Make one sentence with waarin.', 'Dat is de arbeidsovereenkomst waarin de opzegtermijn staat.'),
+      rewrite('maaltijdcheques', 'Bram zegt: “Ik krijg maaltijdcheques.”', 'Report it with dat: begin with Bram zegt dat hij.', 'Bram zegt dat hij maaltijdcheques krijgt.'),
+      rewrite('inkomen', 'Lotte spaart veel. Haar inkomen is goed.', 'Join with omdat: begin with Lotte spaart veel.', 'Lotte spaart veel, omdat haar inkomen goed is.', ['Lotte spaart veel omdat haar inkomen goed is.']),
+    ], [
+      say('btw', 'You should calculate the VAT.', 'Je zou de btw moeten berekenen.'),
+      say('bedrijfswagen', 'If Bram didn\'t have a company car, he would cycle more.', 'Als Bram geen bedrijfswagen had, zou hij meer fietsen.', ['Als Bram geen bedrijfswagen zou hebben, zou hij meer fietsen.']),
+      say('toelage', 'The allowance that students get is small.', 'De toelage die studenten krijgen, is klein.'),
+      say('vakantiegeld', 'As soon as the holiday pay arrives, we book a trip.', 'Zodra het vakantiegeld er is, boeken wij een reis.', ['Zodra het vakantiegeld er is, boeken we een reis.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-buren': [
+    [
+      rewrite('bemiddelen', 'De wijkagent heeft bemiddeld. De ruzie is over.', 'Join with omdat: begin with De ruzie is over.', 'De ruzie is over, omdat de wijkagent heeft bemiddeld.', ['De ruzie is over omdat de wijkagent heeft bemiddeld.', 'De ruzie is over, omdat de wijkagent bemiddeld heeft.']),
+      rewrite('tuinmuur', 'Dat is de tuinmuur. De buurman zit erachter.', 'Make one sentence with waarachter.', 'Dat is de tuinmuur waarachter de buurman zit.'),
+      rewrite('vredesrechter', 'Lotte zegt: “De vredesrechter helpt ons.”', 'Report it with dat: begin with Lotte zegt dat.', 'Lotte zegt dat de vredesrechter ons helpt.'),
+      rewrite('geur', 'De buurman maakt een barbecue. De geur is sterk.', 'Join with omdat: begin with De geur is sterk.', 'De geur is sterk, omdat de buurman een barbecue maakt.', ['De geur is sterk omdat de buurman een barbecue maakt.']),
+    ], [
+      say('storen', 'You should never disturb the neighbours after ten o\'clock.', 'Je zou de buren na tien uur nooit moeten storen.'),
+      say('overlast', 'If the dog didn\'t bark, there would be no nuisance.', 'Als de hond niet blafte, zou er geen overlast zijn.', ['Als de hond niet zou blaffen, zou er geen overlast zijn.']),
+      say('stilte', 'The silence that comes after the party is beautiful.', 'De stilte die na het feest komt, is mooi.'),
+      say('hinder', 'Every time there are roadworks, there is a lot of inconvenience.', 'Telkens als er werken zijn, is er veel hinder.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-analyse': [
+    [
+      rewrite('afgeleide', 'Noor heeft de afgeleide berekend.', 'Make it passive in the perfect: begin with De afgeleide.', 'De afgeleide is door Noor berekend.', ['De afgeleide is berekend.']),
+      rewrite('assenstelsel', 'Dat is het assenstelsel. De grafiek staat erin.', 'Make one sentence with waarin.', 'Dat is het assenstelsel waarin de grafiek staat.'),
+      rewrite('logaritme', 'De leerkracht zegt: “De logaritme geeft de macht.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat de logaritme de macht geeft.'),
+      rewrite('continu', 'Je kan de grafiek in één lijn tekenen. De functie is continu.', 'Join with omdat: begin with Je kan de grafiek in één lijn tekenen.', 'Je kan de grafiek in één lijn tekenen, omdat de functie continu is.', ['Je kan de grafiek in één lijn tekenen omdat de functie continu is.']),
+    ], [
+      say('richtingscoëfficiënt', 'You should calculate the slope first.', 'Je zou eerst de richtingscoëfficiënt moeten berekenen.'),
+      say('limiet', 'If the function had no limit, it would go to infinity.', 'Als de functie geen limiet had, zou zij naar oneindig gaan.', ['Als de functie geen limiet had, zou ze naar oneindig gaan.', 'Als de functie geen limiet zou hebben, zou zij naar oneindig gaan.']),
+      say('periode', 'The wave that has a long period is slow.', 'De golf die een lange periode heeft, is langzaam.'),
+      say('snijpunt', 'As soon as you find the intersection, the sum is done.', 'Zodra je het snijpunt vindt, is de som klaar.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-programmeren': [
+    [
+      rewrite('debuggen', 'Bram heeft het programma gedebugd.', 'Make it passive in the perfect: begin with Het programma.', 'Het programma is door Bram gedebugd.', ['Het programma is gedebugd.']),
+      rewrite('dataset', 'Dat is de dataset. Het model is ermee getraind.', 'Make one sentence with waarmee.', 'Dat is de dataset waarmee het model getraind is.', ['Dat is de dataset waarmee het model is getraind.']),
+      rewrite('invoer', 'De leerkracht zegt: “De invoer is niet juist.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat de invoer niet juist is.'),
+      rewrite('versleuteling', 'De hacker kan niets lezen. Er is versleuteling.', 'Join with omdat: begin with De hacker kan niets lezen.', 'De hacker kan niets lezen, omdat er versleuteling is.', ['De hacker kan niets lezen omdat er versleuteling is.']),
+    ], [
+      say('compileren', 'You should compile the code before you start the robot.', 'Je zou de code moeten compileren, voordat je de robot start.', ['Je zou de code moeten compileren voordat je de robot start.']),
+      say('chatbot', 'If the chatbot were better, the clients would be happier.', 'Als de chatbot beter was, zouden de klanten blijer zijn.', ['Als de chatbot beter zou zijn, zouden de klanten blijer zijn.']),
+      say('interface', 'The interface that Lotte made is simple.', 'De interface die Lotte maakte, is eenvoudig.'),
+      say('transistor', 'Every time a transistor changes, a bit changes.', 'Telkens als een transistor verandert, verandert een bit.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-chemie': [
+    [
+      rewrite('destilleren', 'De leerkracht heeft het water gedestilleerd.', 'Make it passive in the perfect: begin with Het water.', 'Het water is door de leerkracht gedestilleerd.', ['Het water is gedestilleerd.']),
+      rewrite('labo', 'Dat is het labo. Noor werkt erin.', 'Make one sentence with waarin.', 'Dat is het labo waarin Noor werkt.'),
+      rewrite('katalysator', 'De leerkracht zegt: “Een katalysator maakt het sneller.”', 'Report it with dat: begin with De leerkracht zegt dat.', 'De leerkracht zegt dat een katalysator het sneller maakt.'),
+      rewrite('neerslag', 'Er valt een neerslag. De twee vloeistoffen zijn gemengd.', 'Join with omdat: begin with Er valt een neerslag.', 'Er valt een neerslag, omdat de twee vloeistoffen gemengd zijn.', ['Er valt een neerslag omdat de twee vloeistoffen gemengd zijn.', 'Er valt een neerslag, omdat de twee vloeistoffen zijn gemengd.']),
+    ], [
+      say('pipet', 'You should use a pipette.', 'Je zou een pipet moeten gebruiken.'),
+      say('verbranding', 'If there were no oxygen, there would be no combustion.', 'Als er geen zuurstof was, zou er geen verbranding zijn.', ['Als er geen zuurstof zou zijn, zou er geen verbranding zijn.']),
+      say('kristal', 'The crystal that Noor found is very beautiful.', 'Het kristal dat Noor vond, is heel mooi.'),
+      say('oxidatie', 'Every time iron gets wet, oxidation starts.', 'Telkens als ijzer nat wordt, begint de oxidatie.', ['Telkens als ijzer nat wordt, begint er een oxidatie.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-vereniging': [
+    [
+      rewrite('inzameling', 'Iemand heeft de inzameling georganiseerd.', 'Make it passive in the perfect: begin with De inzameling.', 'De inzameling is georganiseerd.'),
+      rewrite('buurthuis', 'Dat is het buurthuis. Lotte werkt erin.', 'Make one sentence with waarin.', 'Dat is het buurthuis waarin Lotte werkt.'),
+      rewrite('voorzitter', 'Bram zegt: “De voorzitter stopt.”', 'Report it with dat: begin with Bram zegt dat.', 'Bram zegt dat de voorzitter stopt.'),
+      rewrite('tombola', 'Bram is blij. Hij wint de tombola.', 'Join with omdat: begin with Bram is blij.', 'Bram is blij, omdat hij de tombola wint.', ['Bram is blij omdat hij de tombola wint.']),
+    ], [
+      say('lid', 'You should become a member of the club.', 'Je zou lid van de vereniging moeten worden.', ['Je zou lid moeten worden van de vereniging.']),
+      say('vrijwilliger', 'If there were more volunteers, we would organise more events.', 'Als er meer vrijwilligers waren, zouden wij meer evenementen organiseren.', ['Als er meer vrijwilligers waren, zouden we meer evenementen organiseren.', 'Als er meer vrijwilligers zouden zijn, zouden wij meer evenementen organiseren.']),
+      say('actie', 'The campaign that the school runs is for the hospital.', 'De actie die de school doet, is voor het ziekenhuis.'),
+      say('wafelverkoop', 'Every time there is a waffle sale, the neighbours eat waffles.', 'Telkens als er een wafelverkoop is, eten de buren wafels.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-spoed': [
+    [
+      rewrite('echografie', 'De dokter heeft een echografie gemaakt.', 'Make it passive in the perfect: begin with Een echografie.', 'Een echografie is door de dokter gemaakt.', ['Een echografie is gemaakt.']),
+      rewrite('ziekenhuisbed', 'Dat is het ziekenhuisbed. Bram sliep erin.', 'Make one sentence with waarin.', 'Dat is het ziekenhuisbed waarin Bram sliep.'),
+      rewrite('narcose', 'De chirurg zegt: “Bram krijgt narcose.”', 'Report it with dat: begin with De chirurg zegt dat.', 'De chirurg zegt dat Bram narcose krijgt.'),
+      rewrite('kinesist', 'Bram gaat naar de kinesist. Zijn spier is nog zwak.', 'Join with omdat: begin with Bram gaat naar de kinesist.', 'Bram gaat naar de kinesist, omdat zijn spier nog zwak is.', ['Bram gaat naar de kinesist omdat zijn spier nog zwak is.']),
+    ], [
+      say('zwachtel', 'You should wear the bandage for a week.', 'Je zou de zwachtel een week moeten dragen.'),
+      say('bloedafname', 'If there were no blood test, the doctor wouldn\'t know what is wrong.', 'Als er geen bloedafname was, zou de dokter niet weten wat er is.', ['Als er geen bloedafname zou zijn, zou de dokter niet weten wat er is.']),
+      say('spoedafdeling', 'The A&E department where Bram waited was very busy.', 'De spoedafdeling waar Bram wachtte, was heel druk.'),
+      say('sportarts', 'As soon as the sports doctor says yes, Bram does sport again.', 'Zodra de sportarts ja zegt, sport Bram weer.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-fabriek': [
+    [
+      rewrite('automatiseren', 'Het bedrijf heeft de productielijn geautomatiseerd.', 'Make it passive in the perfect: begin with De productielijn.', 'De productielijn is door het bedrijf geautomatiseerd.', ['De productielijn is geautomatiseerd.']),
+      rewrite('magazijn', 'Dat is het magazijn. De pallets staan erin.', 'Make one sentence with waarin.', 'Dat is het magazijn waarin de pallets staan.'),
+      rewrite('lasser', 'De projectleider zegt: “De lasser draagt een masker.”', 'Report it with dat: begin with De projectleider zegt dat.', 'De projectleider zegt dat de lasser een masker draagt.'),
+      rewrite('oorbescherming', 'Bram draagt oorbescherming. De machines maken veel lawaai.', 'Join with omdat: begin with Bram draagt oorbescherming.', 'Bram draagt oorbescherming, omdat de machines veel lawaai maken.', ['Bram draagt oorbescherming omdat de machines veel lawaai maken.']),
+    ], [
+      say('veiligheidsschoenen', 'You should always wear safety shoes in the workshop.', 'Je zou in de werkplaats altijd veiligheidsschoenen moeten dragen.', ['Je zou altijd veiligheidsschoenen moeten dragen in de werkplaats.']),
+      say('voorraad', 'If the stock were bigger, we could help the clients faster.', 'Als de voorraad groter was, zouden wij de klanten sneller kunnen helpen.', ['Als de voorraad groter was, zouden we de klanten sneller kunnen helpen.', 'Als de voorraad groter zou zijn, zouden wij de klanten sneller kunnen helpen.']),
+      say('reparatie', 'The repair that the technician did took an hour.', 'De reparatie die de technicus deed, duurde een uur.'),
+      say('heftruck', 'Every time the forklift drives, you have to be careful.', 'Telkens als de heftruck rijdt, moet je voorzichtig zijn.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-spoor': [
+    [
+      rewrite('vervangbus', 'Het station stuurde een vervangbus.', 'Make it passive in the past: begin with Er werd.', 'Er werd een vervangbus gestuurd.', ['Er werd door het station een vervangbus gestuurd.']),
+      rewrite('rijtuig', 'Dat is het rijtuig. Lotte zit erin.', 'Make one sentence with waarin.', 'Dat is het rijtuig waarin Lotte zit.'),
+      rewrite('conducteur', 'De conducteur zegt: “De sneltrein is afgeschaft.”', 'Report it with dat: begin with De conducteur zegt dat.', 'De conducteur zegt dat de sneltrein afgeschaft is.', ['De conducteur zegt dat de sneltrein is afgeschaft.']),
+      rewrite('drukte', 'Lotte neemt de vroege trein. Ze houdt niet van de drukte.', 'Join with omdat: begin with Lotte neemt de vroege trein.', 'Lotte neemt de vroege trein, omdat ze niet van de drukte houdt.', ['Lotte neemt de vroege trein omdat ze niet van de drukte houdt.']),
+    ], [
+      say('spitsuur', 'You should leave before rush hour.', 'Je zou voor het spitsuur moeten vertrekken.'),
+      say('stiptheid', 'If punctuality were better, Lotte wouldn\'t miss her connection.', 'Als de stiptheid beter was, zou Lotte haar aansluiting niet missen.', ['Als de stiptheid beter zou zijn, zou Lotte haar aansluiting niet missen.']),
+      say('locomotief', 'The locomotive that used to run here is now in a museum.', 'De locomotief die hier vroeger reed, staat nu in een museum.', ['De locomotief die vroeger hier reed, staat nu in een museum.']),
+      say('slagboom', 'As soon as the barrier goes down, the cars stop.', 'Zodra de slagboom naar beneden gaat, stoppen de auto\'s.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-consument': [
+    [
+      rewrite('terugbetalen', 'De winkel heeft het geld terugbetaald.', 'Make it passive in the perfect: begin with Het geld.', 'Het geld is door de winkel terugbetaald.', ['Het geld is terugbetaald.']),
+      rewrite('winkelkar', 'Dat is de winkelkar. Bram doet er boodschappen mee.', 'Make one sentence with waarmee.', 'Dat is de winkelkar waarmee Bram boodschappen doet.'),
+      rewrite('herroepingsrecht', 'De verkoper zegt: “Online heb je een herroepingsrecht.”', 'Report it with dat: begin with De verkoper zegt dat.', 'De verkoper zegt dat je online een herroepingsrecht hebt.'),
+      rewrite('vervallen', 'Lotte gooit de melk weg. Ze is vervallen.', 'Join with omdat: begin with Lotte gooit de melk weg.', 'Lotte gooit de melk weg, omdat ze vervallen is.', ['Lotte gooit de melk weg omdat ze vervallen is.']),
+    ], [
+      say('domiciliëring', 'You should stop the direct debit at the bank.', 'Je zou de domiciliëring bij de bank moeten stoppen.'),
+      say('oplichting', 'If Bram had read the reviews, he would have seen that it was a scam.', 'Als Bram de recensies had gelezen, zou hij gezien hebben dat het oplichting was.', ['Als Bram de recensies gelezen had, zou hij gezien hebben dat het oplichting was.', 'Als Bram de recensies had gelezen, had hij gezien dat het oplichting was.']),
+      say('leveren', 'The cupboard that was delivered yesterday is damaged.', 'De kast die gisteren geleverd werd, is beschadigd.', ['De kast die gisteren werd geleverd, is beschadigd.']),
+      say('stilzwijgend', 'As soon as the year ends, the subscription is renewed automatically.', 'Zodra het jaar eindigt, wordt het abonnement stilzwijgend verlengd.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-vectoren': [
+    [
+      rewrite('eigenvector', 'De leerling heeft de eigenvectoren gevonden.', 'Make it passive in the perfect: begin with De eigenvectoren.', 'De eigenvectoren zijn door de leerling gevonden.', ['De eigenvectoren zijn gevonden.']),
+      rewrite('oorsprong', 'Dat is de oorsprong. De assen snijden elkaar daar.', 'Make one sentence with waar.', 'Dat is de oorsprong waar de assen elkaar snijden.'),
+      rewrite('inverse', 'Bram zegt: “Deze matrix heeft geen inverse.”', 'Report it with dat: begin with Bram zegt dat.', 'Bram zegt dat deze matrix geen inverse heeft.'),
+      rewrite('rotatie', 'De lengte blijft hetzelfde. Het is een rotatie.', 'Join with omdat: begin with De lengte blijft hetzelfde.', 'De lengte blijft hetzelfde, omdat het een rotatie is.', ['De lengte blijft hetzelfde omdat het een rotatie is.']),
+    ], [
+      say('projectie', 'You should draw the projection first.', 'Je zou eerst de projectie moeten tekenen.', ['Je zou de projectie eerst moeten tekenen.']),
+      say('determinant', 'If the determinant were zero, the matrix would have no inverse.', 'Als de determinant nul was, zou de matrix geen inverse hebben.', ['Als de determinant nul zou zijn, zou de matrix geen inverse hebben.']),
+      say('spiegeling', 'The reflection that the pupil drew is correct.', 'De spiegeling die de leerling tekende, is juist.', ['De spiegeling die de leerling getekend heeft, is juist.', 'De spiegeling die de leerling heeft getekend, is juist.']),
+      say('lineair', 'As soon as the graph is a straight line, the relationship is linear.', 'Zodra de grafiek een rechte lijn is, is het verband lineair.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-conditie': [
+    [
+      rewrite('trainingsschema', 'De trainer heeft het trainingsschema gemaakt.', 'Make it passive in the perfect: begin with Het trainingsschema.', 'Het trainingsschema is door de trainer gemaakt.', ['Het trainingsschema is gemaakt.']),
+      rewrite('hometrainer', 'Dat is de hometrainer. Lotte fietst erop.', 'Make one sentence with waarop.', 'Dat is de hometrainer waarop Lotte fietst.'),
+      rewrite('marathon', 'Lotte zegt: “Ik loop in april een marathon.”', 'Report it with dat: begin with Lotte zegt dat ze.', 'Lotte zegt dat ze in april een marathon loopt.'),
+      rewrite('hijgen', 'Bram hijgt. Hij heeft gesprint.', 'Join with omdat: begin with Bram hijgt.', 'Bram hijgt, omdat hij gesprint heeft.', ['Bram hijgt omdat hij gesprint heeft.', 'Bram hijgt, omdat hij heeft gesprint.']),
+    ], [
+      say('stretchen', 'You should stretch after running.', 'Je zou na het lopen moeten stretchen.'),
+      say('conditie', 'If Bram were fitter, he would run the marathon too.', 'Als Bram een betere conditie had, zou hij ook de marathon lopen.', ['Als Bram een betere conditie zou hebben, zou hij ook de marathon lopen.']),
+      say('halter', 'The dumbbell that Bram uses is twenty kilos.', 'De halter die Bram gebruikt, is twintig kilo.'),
+      say('rustdag', 'After Lotte had run the marathon, she took two rest days.', 'Nadat Lotte de marathon gelopen had, nam ze twee rustdagen.', ['Nadat Lotte de marathon had gelopen, nam ze twee rustdagen.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-licht': [
+    [
+      rewrite('verblinden', 'De felle lampen hebben de chauffeur verblind.', 'Make it passive in the perfect: begin with De chauffeur.', 'De chauffeur is door de felle lampen verblind.', ['De chauffeur is verblind.', 'De chauffeur is verblind door de felle lampen.']),
+      rewrite('vergrootglas', 'Dat is het vergrootglas. Bram zoekt er het brandpunt mee.', 'Make one sentence with waarmee.', 'Dat is het vergrootglas waarmee Bram het brandpunt zoekt.'),
+      rewrite('kernschaduw', 'De leraar zegt: “In de kernschaduw komt geen licht.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat er in de kernschaduw geen licht komt.', ['De leraar zegt dat in de kernschaduw geen licht komt.']),
+      rewrite('pupil', 'De pupil wordt kleiner. Het licht is fel.', 'Join with omdat: begin with De pupil wordt kleiner.', 'De pupil wordt kleiner, omdat het licht fel is.', ['De pupil wordt kleiner omdat het licht fel is.']),
+    ], [
+      say('fel', 'You should never look into the bright sun.', 'Je zou nooit in de felle zon moeten kijken.'),
+      say('glasvezel', 'If we had glass fibre, the internet would be faster.', 'Als wij glasvezel hadden, zou het internet sneller zijn.', ['Als we glasvezel hadden, zou het internet sneller zijn.', 'Als wij glasvezel zouden hebben, zou het internet sneller zijn.']),
+      say('spiegelbeeld', 'The reflection that Lotte sees in the window is unclear.', 'Het spiegelbeeld dat Lotte in het raam ziet, is wazig.'),
+      say('terugkaatsen', 'As soon as the beam hits the mirror, it is reflected.', 'Zodra de lichtbundel op de spiegel valt, wordt hij teruggekaatst.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-meten': [
+    [
+      rewrite('ijken', 'De leraar heeft de weegschaal geijkt.', 'Make it passive in the perfect: begin with De weegschaal.', 'De weegschaal is door de leraar geijkt.', ['De weegschaal is geijkt.']),
+      rewrite('schuifmaat', 'Dat is de schuifmaat. Bram meet er de munt mee.', 'Make one sentence with waarmee.', 'Dat is de schuifmaat waarmee Bram de munt meet.'),
+      rewrite('eenheid', 'De leraar zegt: “Zonder eenheid is het antwoord niet juist.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat het antwoord zonder eenheid niet juist is.'),
+      rewrite('meetfout', 'Lotte meet drie keer. Elke meting heeft een meetfout.', 'Join with omdat: begin with Lotte meet drie keer.', 'Lotte meet drie keer, omdat elke meting een meetfout heeft.', ['Lotte meet drie keer omdat elke meting een meetfout heeft.']),
+    ], [
+      say('aflezen', 'You should not read off the measuring cylinder from above.', 'Je zou de maatcilinder niet van boven moeten aflezen.'),
+      say('nauwkeurigheid', 'If the ruler had a smaller scale division, the precision would be higher.', 'Als de liniaal een kleinere schaalverdeling had, zou de nauwkeurigheid groter zijn.', ['Als de liniaal een kleinere schaalverdeling zou hebben, zou de nauwkeurigheid groter zijn.']),
+      say('dichtheid', 'The density that Lotte calculated is correct.', 'De dichtheid die Lotte berekende, is juist.', ['De dichtheid die Lotte berekend heeft, is juist.', 'De dichtheid die Lotte heeft berekend, is juist.']),
+      say('omrekenen', 'Before you calculate the density, you have to convert the units.', 'Voordat je de dichtheid berekent, moet je de eenheden omrekenen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-onderneming': [
+    [
+      rewrite('voorstel', 'Iedereen heeft het voorstel gelezen.', 'Make it passive in the perfect: begin with Het voorstel.', 'Het voorstel is door iedereen gelezen.', ['Het voorstel is gelezen.']),
+      rewrite('doelgroep', 'Dat is de doelgroep. De app is ervoor gemaakt.', 'Make one sentence with waarvoor.', 'Dat is de doelgroep waarvoor de app gemaakt is.', ['Dat is de doelgroep waarvoor de app is gemaakt.']),
+      rewrite('boekhouder', 'Lotte zegt: “De boekhouder is heel goed.”', 'Report it with dat: begin with Lotte zegt dat.', 'Lotte zegt dat de boekhouder heel goed is.'),
+      rewrite('concurrent', 'Lotte zoekt nieuwe klanten. De concurrent is goedkoper.', 'Join with omdat: begin with Lotte zoekt nieuwe klanten.', 'Lotte zoekt nieuwe klanten, omdat de concurrent goedkoper is.', ['Lotte zoekt nieuwe klanten omdat de concurrent goedkoper is.']),
+    ], [
+      say('investeren', 'You shouldn\'t invest money that you need.', 'Je zou geen geld moeten investeren dat je nodig hebt.'),
+      say('rendabel', 'If the machine were cost-effective, Lotte would buy it.', 'Als de machine rendabel was, zou Lotte haar kopen.', ['Als de machine rendabel zou zijn, zou Lotte haar kopen.', 'Als de machine rendabel was, zou Lotte ze kopen.']),
+      say('slogan', 'The slogan that Bram wrote is on every invoice.', 'De slogan die Bram schreef, staat op elke factuur.', ['De slogan die Bram geschreven heeft, staat op elke factuur.', 'De slogan die Bram heeft geschreven, staat op elke factuur.']),
+      say('kwartaal', 'As soon as the quarter is over, Lotte pays the VAT.', 'Zodra het kwartaal om is, betaalt Lotte de btw.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-geologie': [
+    [
+      rewrite('lava', 'De lava heeft drie dorpen verwoest.', 'Make it passive in the perfect: begin with Drie dorpen.', 'Drie dorpen zijn door de lava verwoest.', ['Drie dorpen zijn verwoest.']),
+      rewrite('krater', 'Dat is de krater. Er ligt nu een meer in.', 'Make one sentence with waarin.', 'Dat is de krater waarin nu een meer ligt.'),
+      rewrite('epicentrum', 'De leraar zegt: “Het epicentrum lag in de zee.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat het epicentrum in de zee lag.'),
+      rewrite('graniet', 'Mensen gebruiken graniet voor trappen. Het is heel hard.', 'Join with omdat: begin with Mensen gebruiken graniet voor trappen.', 'Mensen gebruiken graniet voor trappen, omdat het heel hard is.', ['Mensen gebruiken graniet voor trappen omdat het heel hard is.']),
+    ], [
+      say('zandsteen', 'You shouldn\'t clean a sandstone wall with a hard brush.', 'Je zou een muur van zandsteen niet met een harde borstel moeten poetsen.'),
+      say('uitbarsten', 'If the volcano erupted, the people would have to leave.', 'Als de vulkaan uitbarstte, zouden de mensen moeten vertrekken.', ['Als de vulkaan zou uitbarsten, zouden de mensen moeten vertrekken.']),
+      say('sediment', 'The sediment that the river carries to the sea becomes sandstone.', 'Het sediment dat de rivier naar zee brengt, wordt zandsteen.'),
+      say('ijstijd', 'As soon as the ice age was over, the ice melted.', 'Zodra de ijstijd gedaan was, smolt het ijs.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-weerkunde': [
+    [
+      rewrite('voorspelling', 'Lotte heeft de voorspelling gemaakt.', 'Make it passive in the perfect: begin with De voorspelling.', 'De voorspelling is door Lotte gemaakt.', ['De voorspelling is gemaakt.']),
+      rewrite('neerslagradar', 'Dat is de neerslagradar. Bram kijkt er elke dag naar.', 'Make one sentence with waarnaar.', 'Dat is de neerslagradar waarnaar Bram elke dag kijkt.'),
+      rewrite('westenwind', 'De weerman zegt: “De westenwind brengt regen.”', 'Report it with dat: begin with De weerman zegt dat.', 'De weerman zegt dat de westenwind regen brengt.'),
+      rewrite('zichtbaarheid', 'De auto\'s rijden langzaam. De zichtbaarheid is slecht.', 'Join with omdat: begin with De auto\'s rijden langzaam.', 'De auto\'s rijden langzaam, omdat de zichtbaarheid slecht is.', ['De auto\'s rijden langzaam omdat de zichtbaarheid slecht is.']),
+    ], [
+      say('barometer', 'If the barometer shows low pressure, you should take an umbrella.', 'Als de barometer een lage druk toont, zou je een paraplu moeten meenemen.'),
+      say('hogedrukgebied', 'If a high stayed over us, it would stay dry.', 'Als er een hogedrukgebied boven ons bleef, zou het droog blijven.', ['Als er een hogedrukgebied boven ons zou blijven, zou het droog blijven.']),
+      say('stortbui', 'The downpour that fell yesterday flooded the cellar.', 'De stortbui die gisteren viel, zette de kelder onder water.'),
+      say('sneeuwval', 'As soon as the snowfall stops, the buses run again.', 'Zodra de sneeuwval stopt, rijden de bussen weer.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-zorg': [
+    [
+      rewrite('doktersbriefje', 'De dokter heeft het doktersbriefje geschreven.', 'Make it passive in the perfect: begin with Het doktersbriefje.', 'Het doktersbriefje is door de dokter geschreven.', ['Het doktersbriefje is geschreven.']),
+      rewrite('wachtapotheek', 'Dat is de wachtapotheek. Lotte kocht er de siroop.', 'Make one sentence with waar.', 'Dat is de wachtapotheek waar Lotte de siroop kocht.'),
+      rewrite('generiek', 'De apotheker zegt: “Het generieke geneesmiddel is goedkoper.”', 'Report it with dat: begin with De apotheker zegt dat.', 'De apotheker zegt dat het generieke geneesmiddel goedkoper is.'),
+      rewrite('slikken', 'Bram eet niets. Hij kan niet slikken.', 'Join with omdat: begin with Bram eet niets.', 'Bram eet niets, omdat hij niet kan slikken.', ['Bram eet niets omdat hij niet kan slikken.']),
+    ], [
+      say('kuur', 'You should always take the course to the end.', 'Je zou de kuur altijd tot het einde moeten nemen.'),
+      say('hospitalisatieverzekering', 'If Bram had no hospital insurance, the hospital would be very expensive.', 'Als Bram geen hospitalisatieverzekering had, zou het ziekenhuis heel duur zijn.', ['Als Bram geen hospitalisatieverzekering zou hebben, zou het ziekenhuis heel duur zijn.']),
+      say('bijsluiter', 'The leaflet that comes with the pills shows the side effects.', 'De bijsluiter die bij de pillen zit, toont de bijwerkingen.', ['In de bijsluiter die bij de pillen zit, staan de bijwerkingen.']),
+      say('inenting', 'As soon as autumn begins, grandma gets her jab.', 'Zodra de herfst begint, krijgt oma haar inenting.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-krachten': [
+    [
+      rewrite('krachtmoment', 'Bram heeft het krachtmoment berekend.', 'Make it passive in the perfect: begin with Het krachtmoment.', 'Het krachtmoment is door Bram berekend.', ['Het krachtmoment is berekend.']),
+      rewrite('kogellager', 'Dat is de fiets. Er zitten kogellagers in.', 'Make one sentence with waarin.', 'Dat is de fiets waarin kogellagers zitten.'),
+      rewrite('valversnelling', 'De leraar zegt: “Op de maan is de valversnelling kleiner.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat de valversnelling op de maan kleiner is.'),
+      rewrite('rendement', 'Het rendement is kleiner dan één. Er is altijd wrijving.', 'Join with omdat: begin with Het rendement is kleiner dan één.', 'Het rendement is kleiner dan één, omdat er altijd wrijving is.', ['Het rendement is kleiner dan één omdat er altijd wrijving is.']),
+    ], [
+      say('verwaarlozen', 'You should only neglect friction if it is very small.', 'Je zou de wrijving pas moeten verwaarlozen als ze heel klein is.'),
+      say('hellend', 'If the inclined plane were higher, you would need more force.', 'Als het hellend vlak hoger was, zou je meer kracht nodig hebben.', ['Als het hellende vlak hoger was, zou je meer kracht nodig hebben.']),
+      say('tandwiel', 'The gearwheel that turns fastest is the smallest.', 'Het tandwiel dat het snelst draait, is het kleinste.'),
+      say('trillingstijd', 'As soon as the pendulum is longer, the period gets bigger.', 'Zodra de slinger langer is, wordt de trillingstijd groter.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-buitenland': [
+    [
+      rewrite('rondreis', 'Het reisbureau heeft de rondreis gemaakt.', 'Make it passive in the perfect: begin with De rondreis.', 'De rondreis is door het reisbureau gemaakt.', ['De rondreis is gemaakt.']),
+      rewrite('huurauto', 'Dat is de huurauto. Ze rijden ermee door Zwitserland.', 'Make one sentence with waarmee.', 'Dat is de huurauto waarmee ze door Zwitserland rijden.'),
+      rewrite('valuta', 'Bram zegt: “Zwitserland heeft een andere valuta.”', 'Report it with dat: begin with Bram zegt dat.', 'Bram zegt dat Zwitserland een andere valuta heeft.'),
+      rewrite('omweg', 'Ze maken een omweg. Er is een file.', 'Join with omdat: begin with Ze maken een omweg.', 'Ze maken een omweg, omdat er een file is.', ['Ze maken een omweg omdat er een file is.']),
+    ], [
+      say('reisverzekering', 'You should take out travel insurance before you leave.', 'Je zou een reisverzekering moeten afsluiten voordat je vertrekt.'),
+      say('wisselkoers', 'If the exchange rate were better, the trip would be cheaper.', 'Als de wisselkoers beter was, zou de reis goedkoper zijn.', ['Als de wisselkoers beter zou zijn, zou de reis goedkoper zijn.']),
+      say('instapkaart', 'The boarding pass that is on my phone doesn\'t work.', 'De instapkaart die op mijn telefoon staat, werkt niet.'),
+      say('douanier', 'As soon as the customs officer has seen the passport, they may go on.', 'Zodra de douanier het paspoort gezien heeft, mogen ze verder.', ['Zodra de douanier het paspoort heeft gezien, mogen ze verder.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-mobiliteit': [
+    [
+      rewrite('fietsstraat', 'De stad heeft de straat een fietsstraat gemaakt.', 'Make it passive in the perfect: begin with De straat.', 'De straat is door de stad een fietsstraat gemaakt.', ['De straat is een fietsstraat gemaakt.']),
+      rewrite('rijschool', 'Dat is de rijschool. Bram neemt er les.', 'Make one sentence with waar.', 'Dat is de rijschool waar Bram les neemt.'),
+      rewrite('voorrang', 'De leraar zegt: “Een auto van rechts heeft voorrang.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat een auto van rechts voorrang heeft.'),
+      rewrite('afrit', 'Bram moest verder rijden. Hij had de afrit gemist.', 'Join with omdat: begin with Bram moest verder rijden.', 'Bram moest verder rijden, omdat hij de afrit gemist had.', ['Bram moest verder rijden omdat hij de afrit gemist had.', 'Bram moest verder rijden, omdat hij de afrit had gemist.']),
+    ], [
+      say('ochtendspits', 'You should leave before the morning rush.', 'Je zou voor de ochtendspits moeten vertrekken.'),
+      say('carpoolen', 'If more people carpooled, there would be fewer traffic jams.', 'Als meer mensen zouden carpoolen, zouden er minder files zijn.', ['Als meer mensen carpoolden, zouden er minder files zijn.']),
+      say('snelheidscamera', 'The speed camera that stands by the school flashes many cars.', 'De snelheidscamera die aan de school staat, flitst veel auto\'s.'),
+      say('rijexamen', 'As soon as Lotte has passed her driving test, she buys a car.', 'Zodra Lotte voor haar rijexamen geslaagd is, koopt ze een auto.', ['Zodra Lotte voor haar rijexamen is geslaagd, koopt ze een auto.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-biologie': [
+    [
+      rewrite('chromosoom', 'De leerling heeft de chromosomen getekend.', 'Make it passive in the perfect: begin with De chromosomen.', 'De chromosomen zijn door de leerling getekend.', ['De chromosomen zijn getekend.']),
+      rewrite('celkern', 'Dat is de celkern. Het DNA zit erin.', 'Make one sentence with waarin.', 'Dat is de celkern waarin het DNA zit.'),
+      rewrite('fotosynthese', 'De leraar zegt: “Voor fotosynthese is licht nodig.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat voor fotosynthese licht nodig is.', ['De leraar zegt dat er voor fotosynthese licht nodig is.']),
+      rewrite('aanpassing', 'Je ziet de ijsbeer in de sneeuw bijna niet. Zijn witte kleur is een aanpassing.', 'Join with omdat: begin with Je ziet de ijsbeer in de sneeuw bijna niet.', 'Je ziet de ijsbeer in de sneeuw bijna niet, omdat zijn witte kleur een aanpassing is.', ['Je ziet de ijsbeer in de sneeuw bijna niet omdat zijn witte kleur een aanpassing is.']),
+    ], [
+      say('membraan', 'You should draw the membrane around the whole cell.', 'Je zou het membraan om de hele cel moeten tekenen.'),
+      say('enzym', 'If there were no enzymes, the stomach would work much more slowly.', 'Als er geen enzymen waren, zou de maag veel langzamer werken.', ['Als er geen enzymen zouden zijn, zou de maag veel langzamer werken.']),
+      say('parasiet', 'The parasite that sits on the dog is a flea.', 'De parasiet die op de hond zit, is een vlo.'),
+      say('celdeling', 'As soon as the cell has divided, there are two cells.', 'Zodra de celdeling klaar is, zijn er twee cellen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-logica': [
+    [
+      rewrite('axioma', 'Euclides heeft de axioma\'s beschreven.', 'Make it passive in the perfect: begin with De axioma\'s.', 'De axioma\'s zijn door Euclides beschreven.', ['De axioma\'s zijn beschreven.']),
+      rewrite('domein', 'Dat is het domein. Je mag die getallen erin invullen.', 'Make one sentence with waarin.', 'Dat is het domein waarin je die getallen mag invullen.'),
+      rewrite('implicatie', 'De leraar zegt: “Een implicatie werkt in één richting.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat een implicatie in één richting werkt.'),
+      rewrite('unie', 'De unie is groot. Alle getallen uit de twee verzamelingen zitten erin.', 'Join with omdat: begin with De unie is groot.', 'De unie is groot, omdat alle getallen uit de twee verzamelingen erin zitten.', ['De unie is groot omdat alle getallen uit de twee verzamelingen erin zitten.']),
+    ], [
+      say('afleiden', 'You should derive the second formula from the first.', 'Je zou de tweede formule uit de eerste moeten afleiden.'),
+      say('aanname', 'If the assumption were correct, there would be no contradiction.', 'Als de aanname juist was, zou er geen tegenspraak zijn.', ['Als de aanname juist zou zijn, zou er geen tegenspraak zijn.']),
+      say('deelverzameling', 'The set that lies inside the other is a subset.', 'De verzameling die in de andere zit, is een deelverzameling.'),
+      say('ongelijkheid', 'As soon as you multiply by a negative number, the sign of the inequality flips.', 'Zodra je met een negatief getal vermenigvuldigt, draait het teken van de ongelijkheid om.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-vloeistoffen': [
+    [
+      rewrite('onderzeeër', 'De fabriek heeft de onderzeeër gebouwd.', 'Make it passive in the perfect: begin with De onderzeeër.', 'De onderzeeër is door de fabriek gebouwd.', ['De onderzeeër is gebouwd.']),
+      rewrite('buis', 'Dat is de buis. Het gas gaat erdoor.', 'Make one sentence with waardoor.', 'Dat is de buis waardoor het gas gaat.'),
+      rewrite('oppervlaktespanning', 'De leraar zegt: “Zeep maakt de oppervlaktespanning kleiner.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat zeep de oppervlaktespanning kleiner maakt.'),
+      rewrite('stroming', 'Je mag hier niet zwemmen. De stroming is te sterk.', 'Join with omdat: begin with Je mag hier niet zwemmen.', 'Je mag hier niet zwemmen, omdat de stroming te sterk is.', ['Je mag hier niet zwemmen omdat de stroming te sterk is.']),
+    ], [
+      say('pomp', 'You should start the pump before it rains.', 'Je zou de pomp moeten starten voordat het regent.'),
+      say('vacuüm', 'If there were a vacuum in the bottle, you would hear nothing.', 'Als er een vacuüm in de fles was, zou je niets horen.', ['Als er een vacuüm in de fles zou zijn, zou je niets horen.']),
+      say('zuiger', 'The piston that moves in the cylinder is made of steel.', 'De zuiger die in de cilinder beweegt, is van staal.'),
+      say('waterdruk', 'As soon as you go further under water, the water pressure becomes greater.', 'Zodra je verder onder water gaat, wordt de waterdruk groter.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-ethiek': [
+    [
+      rewrite('leugen', 'Iedereen heeft de leugen gehoord.', 'Make it passive in the perfect: begin with De leugen.', 'De leugen is door iedereen gehoord.', ['De leugen is gehoord.']),
+      rewrite('principe', 'Dat is het principe. Hij gelooft erin.', 'Make one sentence with waarin.', 'Dat is het principe waarin hij gelooft.'),
+      rewrite('integriteit', 'De burgemeester zegt: “Integriteit is het belangrijkste.”', 'Report it with dat: begin with De burgemeester zegt dat.', 'De burgemeester zegt dat integriteit het belangrijkste is.'),
+      rewrite('egoïstisch', 'Niemand wil met hem werken. Hij is egoïstisch.', 'Join with omdat: begin with Niemand wil met hem werken.', 'Niemand wil met hem werken, omdat hij egoïstisch is.', ['Niemand wil met hem werken omdat hij egoïstisch is.']),
+    ], [
+      say('empathie', 'You should show more empathy.', 'Je zou meer empathie moeten tonen.'),
+      say('onrecht', 'If there were no injustice, we would not need judges.', 'Als er geen onrecht was, zouden we geen rechters nodig hebben.', ['Als er geen onrecht zou zijn, zouden we geen rechters nodig hebben.']),
+      say('verraad', 'The friend who is guilty of the betrayal asks for forgiveness.', 'De vriend die schuldig is aan het verraad, vraagt om vergeving.'),
+      say('menselijkheid', 'As soon as the war stopped, humanity returned.', 'Zodra de oorlog stopte, kwam de menselijkheid terug.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-elektronica': [
+    [
+      rewrite('printplaat', 'De fabriek heeft de printplaat gemaakt.', 'Make it passive in the perfect: begin with De printplaat.', 'De printplaat is door de fabriek gemaakt.', ['De printplaat is gemaakt.']),
+      rewrite('spanningsbron', 'Dat is de spanningsbron. De draden hangen eraan.', 'Make one sentence with waaraan.', 'Dat is de spanningsbron waaraan de draden hangen.'),
+      rewrite('aarding', 'De elektricien zegt: “De aarding is goed.”', 'Report it with dat: begin with De elektricien zegt dat.', 'De elektricien zegt dat de aarding goed is.'),
+      rewrite('versterker', 'We horen niets. De versterker staat uit.', 'Join with omdat: begin with We horen niets.', 'We horen niets, omdat de versterker uit staat.', ['We horen niets omdat de versterker uit staat.']),
+    ], [
+      say('soldeerbout', 'You should always put the soldering iron back.', 'Je zou de soldeerbout altijd terug moeten leggen.'),
+      say('condensator', 'If the capacitor were full, the lamp would light up.', 'Als de condensator vol was, zou het lampje branden.', ['Als de condensator vol zou zijn, zou het lampje branden.']),
+      say('oscilloscoop', 'The oscilloscope that is on the table is new.', 'De oscilloscoop die op de tafel staat, is nieuw.'),
+      say('parallel', 'As soon as the lamps are in parallel, each lamp gets the same voltage.', 'Zodra de lampen parallel staan, krijgt elke lamp dezelfde spanning.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-gebaren': [
+    [
+      rewrite('gebaar', 'Iedereen heeft het gebaar gezien.', 'Make it passive in the perfect: begin with Het gebaar.', 'Het gebaar is door iedereen gezien.', ['Het gebaar is gezien.']),
+      rewrite('kraken', 'Dat is de vloer. Iedereen loopt erover.', 'Make one sentence with waarover.', 'Dat is de vloer waarover iedereen loopt.'),
+      rewrite('stamelen', 'De leraar zegt: “Hij stamelt van de stress.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat hij van de stress stamelt.'),
+      rewrite('snikken', 'Het kind snikt. Het is zijn bal kwijt.', 'Join with omdat: begin with Het kind snikt.', 'Het kind snikt, omdat het zijn bal kwijt is.', ['Het kind snikt omdat het zijn bal kwijt is.']),
+    ], [
+      say('tikken', 'You should not tap your fingers on the table.', 'Je zou niet met je vingers op de tafel moeten tikken.'),
+      say('zwaaien', 'If you saw her, would you wave?', 'Als je haar zag, zou je dan zwaaien?', ['Als je haar zou zien, zou je dan zwaaien?']),
+      say('sissen', 'The meat that sizzles in the pan is almost ready.', 'Het vlees dat in de pan sist, is bijna klaar.'),
+      say('gillen', 'As soon as she saw the mouse, she screamed.', 'Zodra ze de muis zag, gilde ze.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-reeksen': [
+    [
+      rewrite('permutatie', 'De leerling heeft alle permutaties geschreven.', 'Make it passive in the perfect: begin with Alle permutaties.', 'Alle permutaties zijn door de leerling geschreven.', ['Alle permutaties zijn geschreven.']),
+      rewrite('eenheidscirkel', 'Dat is de eenheidscirkel. Het punt ligt erop.', 'Make one sentence with waarop.', 'Dat is de eenheidscirkel waarop het punt ligt.'),
+      rewrite('recursief', 'De leraar zegt: “Deze formule is recursief.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat deze formule recursief is.'),
+      rewrite('modulus', 'De modulus is vijf. De afstand tot nul is vijf.', 'Join with omdat: begin with De modulus is vijf.', 'De modulus is vijf, omdat de afstand tot nul vijf is.', ['De modulus is vijf omdat de afstand tot nul vijf is.']),
+    ], [
+      say('combinatie', 'You should first check whether the order matters.', 'Je zou eerst moeten kijken of de volgorde belangrijk is.'),
+      say('groeifactor', 'If the growth factor were smaller than one, the terms would get smaller.', 'Als de groeifactor kleiner dan één was, zouden de termen kleiner worden.', ['Als de groeifactor kleiner dan één zou zijn, zouden de termen kleiner worden.']),
+      say('quotiënt', 'The quotient that you calculate is always the same.', 'Het quotiënt dat je berekent, is altijd hetzelfde.'),
+      say('imaginair', 'As soon as you take the root of a negative number, you get an imaginary number.', 'Zodra je de wortel van een negatief getal neemt, krijg je een imaginair getal.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-koken': [
+    [
+      rewrite('pureren', 'De kok heeft de soep gepureerd.', 'Make it passive in the perfect: begin with De soep.', 'De soep is door de kok gepureerd.', ['De soep is gepureerd.']),
+      rewrite('kruiden', 'Dat is de pot. De kruiden zitten erin.', 'Make one sentence with waarin.', 'Dat is de pot waarin de kruiden zitten.'),
+      rewrite('sudderen', 'De kok zegt: “De saus moet een uur sudderen.”', 'Report it with dat: begin with De kok zegt dat.', 'De kok zegt dat de saus een uur moet sudderen.', ['De kok zegt dat de saus een uur sudderen moet.']),
+      rewrite('rauw', 'Je mag de kip nog niet eten. Ze is nog rauw.', 'Join with omdat: begin with Je mag de kip nog niet eten.', 'Je mag de kip nog niet eten, omdat ze nog rauw is.', ['Je mag de kip nog niet eten omdat ze nog rauw is.']),
+    ], [
+      say('afgieten', 'You should drain the pasta first.', 'Je zou eerst de pasta moeten afgieten.', ['Je zou de pasta eerst moeten afgieten.']),
+      say('invriezen', 'If you froze the soup, you could eat it next month.', 'Als je de soep invroor, zou je ze volgende maand kunnen eten.', ['Als je de soep zou invriezen, zou je ze volgende maand kunnen eten.']),
+      say('pocheren', 'The egg that you poach must be very fresh.', 'Het ei dat je pocheert, moet heel vers zijn.'),
+      say('gratineren', 'As soon as the cheese is brown, the gratin is ready.', 'Zodra de kaas bruin is, is het gegratineerde gerecht klaar.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-was': [
+    [
+      rewrite('wasverzachter', 'Lotte heeft de wasverzachter gekocht.', 'Make it passive in the perfect: begin with De wasverzachter.', 'De wasverzachter is door Lotte gekocht.', ['De wasverzachter is gekocht.']),
+      rewrite('waslijn', 'Dat is de waslijn. De lakens hangen eraan.', 'Make one sentence with waaraan.', 'Dat is de waslijn waaraan de lakens hangen.'),
+      rewrite('droogkast', 'Mijn moeder zegt: “Wol mag niet in de droogkast.”', 'Report it with dat: begin with Mijn moeder zegt dat.', 'Mijn moeder zegt dat wol niet in de droogkast mag.'),
+      rewrite('slijten', 'Ik koop een nieuwe broek. Mijn oude broek is gesleten.', 'Join with omdat: begin with Ik koop een nieuwe broek.', 'Ik koop een nieuwe broek, omdat mijn oude broek gesleten is.', ['Ik koop een nieuwe broek omdat mijn oude broek gesleten is.', 'Ik koop een nieuwe broek, omdat mijn oude broek is gesleten.']),
+    ], [
+      say('handwas', 'You should wash this jumper by hand.', 'Je zou deze trui met de handwas moeten wassen.'),
+      say('kleurecht', 'If the jumper were colourfast, the towels would still be white.', 'Als de trui kleurecht was, zouden de handdoeken nog wit zijn.', ['Als de trui kleurecht zou zijn, zouden de handdoeken nog wit zijn.']),
+      say('vlek', 'The stain that is on my shirt is coffee.', 'De vlek die op mijn hemd zit, is koffie.'),
+      say('opvouwen', 'As soon as the laundry is dry, I fold it up.', 'Zodra de was droog is, ga ik ze opvouwen.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-materiaal': [
+    [
+      rewrite('keramiek', 'De kunstenaar heeft het bord van keramiek gemaakt.', 'Make it passive in the perfect: begin with Het bord.', 'Het bord is door de kunstenaar van keramiek gemaakt.', ['Het bord is van keramiek gemaakt.']),
+      rewrite('composiet', 'Dat is het composiet. De vleugel is ervan gemaakt.', 'Make one sentence with waarvan.', 'Dat is het composiet waarvan de vleugel gemaakt is.', ['Dat is het composiet waarvan de vleugel is gemaakt.']),
+      rewrite('torsie', 'De ingenieur zegt: “De as staat onder torsie.”', 'Report it with dat: begin with De ingenieur zegt dat.', 'De ingenieur zegt dat de as onder torsie staat.'),
+      rewrite('doorbuigen', 'Ik leg minder boeken op de plank. Ze gaat doorbuigen.', 'Join with omdat: begin with Ik leg minder boeken op de plank.', 'Ik leg minder boeken op de plank, omdat ze gaat doorbuigen.', ['Ik leg minder boeken op de plank omdat ze gaat doorbuigen.']),
+    ], [
+      say('brons', 'You should clean the bronze statue carefully.', 'Je zou het beeld van brons voorzichtig moeten schoonmaken.'),
+      say('taai', 'If the metal were tough, it would not break so quickly.', 'Als het metaal taai was, zou het niet zo snel breken.', ['Als het metaal taai zou zijn, zou het niet zo snel breken.']),
+      say('kunststof', 'The plastic that lies in the sea stays there for a long time.', 'De kunststof die in de zee ligt, blijft daar lang.'),
+      say('vervormen', 'As soon as the force is too great, the metal deforms.', 'Zodra de kracht te groot is, vervormt het metaal.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-moestuin': [
+    [
+      rewrite('composthoop', 'Bram heeft de composthoop gemaakt.', 'Make it passive in the perfect: begin with De composthoop.', 'De composthoop is door Bram gemaakt.', ['De composthoop is gemaakt.']),
+      rewrite('potgrond', 'Dat is de zak. De potgrond zit erin.', 'Make one sentence with waarin.', 'Dat is de zak waarin de potgrond zit.'),
+      rewrite('bladluis', 'De buurvrouw zegt: “Er zitten bladluizen op de rozen.”', 'Report it with dat: begin with De buurvrouw zegt dat.', 'De buurvrouw zegt dat er bladluizen op de rozen zitten.'),
+      rewrite('knop', 'De roos bloeit nog niet. De knoppen zijn nog niet open.', 'Join with omdat: begin with De roos bloeit nog niet.', 'De roos bloeit nog niet, omdat de knoppen nog niet open zijn.', ['De roos bloeit nog niet omdat de knoppen nog niet open zijn.']),
+    ], [
+      say('spade', 'You should use a spade.', 'Je zou een spade moeten gebruiken.'),
+      say('moestuin', 'If we had a vegetable garden, we would eat more vegetables.', 'Als we een moestuin hadden, zouden we meer groenten eten.', ['Als we een moestuin zouden hebben, zouden we meer groenten eten.']),
+      say('kweken', 'The herbs that she grows are on the balcony.', 'De kruiden die ze kweekt, staan op het balkon.'),
+      say('schoffel', 'As soon as I see weeds, I take the hoe.', 'Zodra ik onkruid zie, neem ik de schoffel.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-trends': [
+    [
+      rewrite('dieptepunt', 'Iedereen heeft het dieptepunt gezien.', 'Make it passive in the perfect: begin with Het dieptepunt.', 'Het dieptepunt is door iedereen gezien.', ['Het dieptepunt is gezien.']),
+      rewrite('verloop', 'Dat is het verloop. De dokter is er blij mee.', 'Make one sentence with waarmee.', 'Dat is het verloop waarmee de dokter blij is.'),
+      rewrite('horizontaal', 'De bouwvakker zegt: “De vloer is horizontaal.”', 'Report it with dat: begin with De bouwvakker zegt dat.', 'De bouwvakker zegt dat de vloer horizontaal is.'),
+      rewrite('verlaging', 'Meer mensen kopen een auto. Er is een verlaging van de prijs.', 'Join with omdat: begin with Meer mensen kopen een auto.', 'Meer mensen kopen een auto, omdat er een verlaging van de prijs is.', ['Meer mensen kopen een auto omdat er een verlaging van de prijs is.']),
+    ], [
+      say('schommelen', 'You should not look at one day, because the price fluctuates.', 'Je zou niet naar één dag moeten kijken, omdat de prijs schommelt.'),
+      say('halveren', 'If we halved the price, we would sell more.', 'Als we de prijs halveerden, zouden we meer verkopen.', ['Als we de prijs zouden halveren, zouden we meer verkopen.']),
+      say('daling', 'The fall that we see in the graph is small.', 'De daling die we in de grafiek zien, is klein.'),
+      say('verticaal', 'As soon as the wall is vertical, you may continue.', 'Zodra de muur verticaal staat, mag je verder werken.', ['Zodra de muur verticaal is, mag je verder werken.']),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-toetsen': [
+    [
+      rewrite('puntentabel', 'De leraar heeft de puntentabel gemaakt.', 'Make it passive in the perfect: begin with De puntentabel.', 'De puntentabel is door de leraar gemaakt.', ['De puntentabel is gemaakt.']),
+      rewrite('studiekeuze', 'Dat is de studiekeuze. Ze praat er elke dag over.', 'Make one sentence with waarover.', 'Dat is de studiekeuze waarover ze elke dag praat.'),
+      rewrite('slaagpercentage', 'De directeur zegt: “Het slaagpercentage is hoger.”', 'Report it with dat: begin with De directeur zegt dat.', 'De directeur zegt dat het slaagpercentage hoger is.'),
+      rewrite('voldoende', 'Ze is blij. Ze heeft een voldoende.', 'Join with omdat: begin with Ze is blij.', 'Ze is blij, omdat ze een voldoende heeft.', ['Ze is blij omdat ze een voldoende heeft.']),
+    ], [
+      say('instuderen', 'You should not study everything the evening before.', 'Je zou niet alles de avond ervoor moeten instuderen.'),
+      say('spieken', 'If you cheated, you would learn nothing.', 'Als je spiekte, zou je niets leren.', ['Als je zou spieken, zou je niets leren.']),
+      say('rapportcijfer', 'The report mark that she got is good.', 'Het rapportcijfer dat ze kreeg, is goed.', ['Het rapportcijfer dat ze gekregen heeft, is goed.']),
+      say('herkansing', 'As soon as the resit is over, he goes on holiday.', 'Zodra de herkansing gedaan is, gaat hij op vakantie.'),
+    ],
+  ],
+});
+
+Object.assign(finalChallenges, {
+  'b2-moderne': [
+    [
+      rewrite('golffunctie', 'Schrödinger heeft de formule voor de golffunctie gevonden.', 'Make it passive in the perfect: begin with De formule voor de golffunctie.', 'De formule voor de golffunctie is door Schrödinger gevonden.', ['De formule voor de golffunctie is gevonden.']),
+      rewrite('ruimtetijd', 'Dat is de ruimtetijd. De golf beweegt erdoor.', 'Make one sentence with waardoor.', 'Dat is de ruimtetijd waardoor de golf beweegt.'),
+      rewrite('waarnemer', 'De leraar zegt: “Elke waarnemer meet dezelfde lichtsnelheid.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat elke waarnemer dezelfde lichtsnelheid meet.'),
+      rewrite('antimaterie', 'Je ziet bijna geen antimaterie. Ze wordt meteen licht als ze met materie botst.', 'Join with omdat: begin with Je ziet bijna geen antimaterie.', 'Je ziet bijna geen antimaterie, omdat ze meteen licht wordt als ze met materie botst.', ['Je ziet bijna geen antimaterie omdat ze meteen licht wordt als ze met materie botst.']),
+    ], [
+      say('interferentie', 'You should send the light through two narrow slits.', 'Je zou het licht door twee smalle gaten moeten sturen.'),
+      say('superpositie', 'If you did not measure, the superposition would remain.', 'Als je niet mat, zou de superpositie blijven.', ['Als je niet zou meten, zou de superpositie blijven.']),
+      say('verstrengeling', 'The particles that belong together through entanglement are far apart.', 'De deeltjes die door verstrengeling bij elkaar horen, zijn ver uit elkaar.'),
+      say('tunneleffect', 'As soon as the wall is less thick, the tunnel effect becomes stronger.', 'Zodra de muur minder dik is, wordt het tunneleffect groter.'),
     ],
   ],
 });

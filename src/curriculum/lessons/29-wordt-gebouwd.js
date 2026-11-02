@@ -497,6 +497,13 @@ export default [
 
   // ——— Read ———
   {
+    id: 'wordt-gebouwd-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['passive-present', 'passive-past', 'impersonal-passive', 'participle-no-ge', 'imperfect-strong', 'pluperfect', 'relative-preposition', 'relative-wat-waar', 'formal-u', 'polite-zou', 'hypothetical-zou', 'wishes', 'indefinite-pronouns', 'niet-meer', 'om-te', 'verb-final'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { en: 'Lotte has no bike any more; everything she does now, she does on foot.', answer: 'Lotte heeft geen fiets meer; alles wat zij nu doet, doet zij te voet.', accept: ['Lotte heeft geen fiets meer; alles wat ze nu doet, doet ze te voet.'] },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Waar is mijn fiets?', image: 'bike-stolen', grammar: ['passive-present', 'passive-past', 'impersonal-passive', 'pluperfect', 'formal-u'],
     instruction: 'A spring day in Leuven. Read and listen to every line, then read it again without the English. Find every wordt and werd.',
     lines: [
@@ -584,25 +591,9 @@ export default [
     nl: 'De fiets van Lotte werd door een dief gestolen.', en: 'Lotte’s bike was stolen by a thief.', image: 'bike-stolen', distractors: ['wordt', 'stal'],
   },
   {
-    type: 'drill', title: 'The whole course in one round', grammar: ['passive-present', 'passive-past', 'impersonal-passive', 'participle-no-ge', 'imperfect-strong', 'pluperfect', 'relative-preposition', 'relative-wat-waar', 'formal-u', 'polite-zou', 'hypothetical-zou', 'wishes', 'indefinite-pronouns', 'niet-meer', 'om-te', 'verb-final'],
-    instruction: 'A final, demanding round: this lesson and everything before it, mixed. Type every answer — most of them are whole sentences.',
+    type: 'drill', title: 'The whole course in one round — dictation', grammar: ['passive-present', 'passive-past', 'impersonal-passive', 'participle-no-ge', 'imperfect-strong', 'pluperfect', 'relative-preposition', 'relative-wat-waar', 'formal-u', 'polite-zou', 'hypothetical-zou', 'wishes', 'indefinite-pronouns', 'niet-meer', 'om-te', 'verb-final'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'Jij ___ elke ochtend wakker.', cue: 'worden', answer: 'wordt' },
-      { nl: 'De dief ___ gisteren drie fietsen.', cue: 'stelen', answer: 'stal' },
-      { nl: 'Het station wordt ___.', cue: 'vernieuwen', answer: 'vernieuwd' },
-      { nl: 'De brug wordt ___ een groot bedrijf gebouwd.', answer: 'door' },
-      { image: 'bike-stolen', nl: 'Wat gebeurde er met de fiets van Lotte?', answer: 'De fiets van Lotte werd gestolen.', accept: ['Hij werd gestolen.', 'Haar fiets werd gestolen.', 'De fiets werd gestolen.'] },
-      { nl: 'De gemeente vernieuwt het plein.', task: 'Make it passive, with door', answer: 'Het plein wordt door de gemeente vernieuwd.' },
-      { nl: 'Een dief stal de fiets.', task: 'Make it passive, in the past', answer: 'De fiets werd gestolen.', accept: ['De fiets werd door een dief gestolen.'] },
-      { nl: 'Mensen werken op de werf.', task: 'Use er + passive', answer: 'Er wordt op de werf gewerkt.' },
-      { nl: 'De fiets wordt gerepareerd.', task: 'Start with “Bram zegt dat”', answer: 'Bram zegt dat de fiets gerepareerd wordt.', accept: ['Bram zegt dat de fiets wordt gerepareerd.'] },
-      { nl: 'Wordt mijn fiets gevonden?', task: 'Make it a wish: “Werd mijn fiets maar …!”', answer: 'Werd mijn fiets maar gevonden!' },
-      { nl: 'Lotte gaat naar de politie. Zij doet aangifte.', task: 'Join with om … te', answer: 'Lotte gaat naar de politie om aangifte te doen.' },
-      { en: 'Nobody had seen the thief, but he was filmed by the camera.', answer: 'Niemand had de dief gezien, maar hij werd door de camera gefilmd.' },
-      { en: 'Could you fill in this form? Your bike will not be found today. (formal)', answer: 'Zou u dit formulier kunnen invullen? Uw fiets wordt vandaag niet gevonden.', accept: ['Zou u dit formulier even kunnen invullen? Uw fiets wordt vandaag niet gevonden.'] },
-      { en: 'The library where Lotte studies is being renewed too.', answer: 'De bibliotheek waar Lotte studeert, wordt ook vernieuwd.' },
-      { en: 'If I had a strong lock, my bike would not be stolen.', answer: 'Als ik een sterk slot had, zou mijn fiets niet gestolen worden.' },
-      { en: 'Lotte has no bike any more; everything she does now, she does on foot.', answer: 'Lotte heeft geen fiets meer; alles wat zij nu doet, doet zij te voet.', accept: ['Lotte heeft geen fiets meer; alles wat ze nu doet, doet ze te voet.'] },
       { listen: 'Het plein voor het station wordt vernieuwd, en de fiets van Lotte werd voor de bibliotheek gestolen.' },
     ],
   },

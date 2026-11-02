@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { courseLevels, levelForVolume, practiceGoals } from '../src/curriculum/levels.js';
+import { courseLevels, levelForVolume, practiceGoals, publishedCoreLessons } from '../src/curriculum/levels.js';
 import { lessons, publishedLessons, levelCoverage } from '../src/content.js';
 
 test('all existing volumes belong to one of the four course levels', () => {
@@ -13,7 +13,7 @@ test('level goals are cumulative and published coverage excludes drafts and repe
   assert.deepEqual(courseLevels.map(({ minWords, maxWords }) => [minWords, maxWords]), [[500, 1000], [1000, 1500], [2000, 2500], [4000, 5000]]);
   const seen = new Set();
   for (const coverage of levelCoverage) {
-    const atLevel = publishedLessons.filter(lesson => lesson.level === coverage.id);
+    const atLevel = publishedLessons.filter(lesson => lesson.level === coverage.id && !['studio', 'sounds'].includes(lesson.track));
     atLevel.flatMap(lesson => lesson.newWordIds).forEach(id => seen.add(id));
     assert.equal(coverage.cumulative, seen.size);
     assert.equal(coverage.lessons, atLevel.length);
@@ -21,12 +21,13 @@ test('level goals are cumulative and published coverage excludes drafts and repe
   }
   assert.equal(levelCoverage[0].cumulative, 510);
   assert.ok(levelCoverage[1].cumulative >= 1000, 'A2 reaches its minimum cumulative goal');
-  // B1 has reached its minimum; B2 has begun with vocabulary practice while its grammar lessons are drafts.
+  // B1 and B2 have reached their minimums; B2 grammar lessons (31–42) are published in order between the practice.
   assert.ok(levelCoverage[2].cumulative >= 2000, 'B1 reaches its minimum cumulative goal');
-  assert.ok(levelCoverage[3].lessons >= 1);
-  const b2 = publishedLessons.filter(lesson => lesson.level === 'B2');
-  assert.ok(b2.every(lesson => lesson.track === 'practice'), 'B2 grammar lessons are still drafts');
-  assert.equal(practiceGoals.minAnswers, 245);
+  assert.ok(levelCoverage[3].cumulative >= 4000, 'B2 reaches its minimum cumulative goal');
+  const b2 = publishedLessons.filter(lesson => lesson.level === 'B2' && !['studio', 'sounds'].includes(lesson.track));
+  const b2Core = b2.filter(lesson => lesson.track === 'core').map(lesson => lesson.coreIndex);
+  assert.deepEqual(b2Core, Array.from({ length: publishedCoreLessons - 30 }, (_, i) => 30 + i), 'B2 grammar lessons are published in order');
+  assert.equal(practiceGoals.minAnswers, 215);
   assert.equal(practiceGoals.maxAnswers, 300);
 });
 
@@ -35,11 +36,11 @@ test('transport extends the published A2 sequence without moving earlier practic
   assert.equal(lesson.available, true);
   assert.equal(lesson.level, 'A2');
   assert.equal(lesson.targets.length, 20);
-  assert.equal(lesson.answers, 258);
+  assert.equal(lesson.answers, 224);
   assert.equal(lessons[lessons.indexOf(lesson) - 1].id, 'a2-digitaal');
 });
 
-test('the eight later A2 topics follow transport in order, each with twenty new words and 258 answers', () => {
+test('the eight later A2 topics follow transport in order, each with twenty new words and 224 answers', () => {
   const ids = ['a2-onderweg', 'a2-dieren', 'a2-beroepen', 'a2-karakter', 'a2-koken', 'a2-verzorging', 'a2-tuin', 'a2-onweer', 'a2-sport'];
   const start = lessons.findIndex(lesson => lesson.id === ids[0]);
   assert.deepEqual(lessons.slice(start, start + ids.length).map(lesson => lesson.id), ids);
@@ -48,6 +49,6 @@ test('the eight later A2 topics follow transport in order, each with twenty new 
     assert.equal(lesson.level, 'A2');
     assert.equal(lesson.targets.length, 20);
     assert.equal(lesson.newWordIds.length, 20);
-    assert.equal(lesson.answers, 258);
+    assert.equal(lesson.answers, 224);
   }
 });

@@ -12,4 +12,6 @@ export default {
     { id: 'steun', dutch: 'steun', article: 'de', english: 'support', forms: ['steunen', 'gesteund'] },
     { id: 'zelfstandig', dutch: 'zelfstandig', english: 'independent(ly)', forms: ['zelfstandige'] },
   ],
+  // hier + preposition, to refer back in a text (text cohesion)
+  forms: { hier: ['hierdoor', 'hiermee', 'hiervan', 'hierover'] },
 };

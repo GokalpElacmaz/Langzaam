@@ -723,6 +723,15 @@ export default [
 
   // ——— Read ———
   {
+    id: 'ik-sta-op-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['separable', 'separable-together', 'separable-perfect', 'present-regular', 'plural', 'verb-final', 'als-inversion', 'want-omdat', 'inversion'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { nl: 'Lotte staat vrijdag vroeg op. Zij heeft om negen uur een examen.', task: 'Join with omdat', answer: 'Lotte staat vrijdag vroeg op, omdat zij om negen uur een examen heeft.' },
+      { nl: 'Lotte gaat zondag niet uit. Zij moet maandag vroeg opstaan.', task: 'Join with omdat', answer: 'Lotte gaat zondag niet uit, omdat zij maandag vroeg moet opstaan.', accept: ['Lotte gaat zondag niet uit, omdat zij maandag vroeg op moet staan.', 'Lotte gaat zondag niet uit, omdat zij maandag vroeg opstaan moet.'] },
+      { en: 'I speak a bit of Dutch, but I understand a lot.', answer: 'Ik spreek een beetje Nederlands, maar ik begrijp veel.' },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Donderdag en vrijdag', image: 'man-waking', grammar: ['separable', 'separable-together', 'want-omdat', 'verb-final', 'dat-clause', 'clock-time', 'modals', 'v2-inversion', 'possessives', 'time-place'],
     instruction: 'A Thursday morning and a Friday night. Read and listen to every line, then read it again without the English. Find every particle at the end — and every separable verb that is back together.',
     lines: [
@@ -827,25 +836,9 @@ export default [
     ],
   },
   {
-    type: 'drill', title: 'Volume two begins: one final round', grammar: ['separable', 'separable-together', 'separable-perfect', 'present-regular', 'plural', 'verb-final', 'als-inversion', 'want-omdat', 'inversion'],
-    instruction: 'A final, demanding round: the whole lesson, and a good part of the two volumes before it. Type every answer.',
+    type: 'drill', title: 'Volume two begins: one final round — dictation', grammar: ['separable', 'separable-together', 'separable-perfect', 'present-regular', 'plural', 'verb-final', 'als-inversion', 'want-omdat', 'inversion'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'Ik ___ om zeven uur op.', cue: 'opstaan', answer: 'sta' },
-      { nl: '___ jij je jas mee?', cue: 'meenemen', answer: 'Neem' },
-      { nl: 'Ik weet dat de trein laat ___.', cue: 'aankomen', answer: 'aankomt' },
-      { en: 'On Friday we go out with our friends, and we come home late.', answer: 'Vrijdag gaan wij met onze vrienden uit, en wij komen laat thuis.', accept: ['Op vrijdag gaan wij met onze vrienden uit, en wij komen laat thuis.', 'Vrijdag gaan we met onze vrienden uit, en we komen laat thuis.'] },
-      { nl: 'Bram heeft zijn moeder ___.', cue: 'opbellen', answer: 'opgebeld' },
-      { nl: 'De trein is om negen uur ___.', cue: 'aankomen', answer: 'aangekomen' },
-      { image: 'man-waking', nl: 'Hoe laat staat Bram op? (om zeven uur)', answer: 'Bram staat om zeven uur op.', accept: ['Hij staat om zeven uur op.', 'Om zeven uur staat Bram op.', 'Om zeven uur staat hij op.'] },
-      { en: 'Tomorrow I have to get up early, because my train arrives in Brussels at eight.', answer: 'Morgen moet ik vroeg opstaan, omdat mijn trein om acht uur in Brussel aankomt.', accept: ['Ik moet morgen vroeg opstaan, omdat mijn trein om acht uur in Brussel aankomt.'] },
-      { nl: 'Ik sta vroeg op.', task: 'Add “moeten”', answer: 'Ik moet vroeg opstaan.' },
-      { nl: 'Wij gaan vrijdag uit.', task: 'Change to the perfect', answer: 'Wij zijn vrijdag uitgegaan.' },
-      { nl: 'Hoe laat sta jij op?', task: 'Start with “Ik vraag”', answer: 'Ik vraag hoe laat jij opstaat.' },
-      { nl: 'Lotte staat vrijdag vroeg op. Zij heeft om negen uur een examen.', task: 'Join with omdat', answer: 'Lotte staat vrijdag vroeg op, omdat zij om negen uur een examen heeft.' },
-      { nl: 'Lotte gaat zondag niet uit. Zij moet maandag vroeg opstaan.', task: 'Join with omdat', answer: 'Lotte gaat zondag niet uit, omdat zij maandag vroeg moet opstaan.', accept: ['Lotte gaat zondag niet uit, omdat zij maandag vroeg op moet staan.', 'Lotte gaat zondag niet uit, omdat zij maandag vroeg opstaan moet.'] },
-      { nl: 'Het regent. Bram neemt zijn jas mee.', task: 'Join with als — the als-clause first', answer: 'Als het regent, neemt Bram zijn jas mee.' },
-      { en: 'I speak a bit of Dutch, but I understand a lot.', answer: 'Ik spreek een beetje Nederlands, maar ik begrijp veel.' },
-      { en: 'We arrived at eleven.', answer: 'Wij zijn om elf uur aangekomen.', accept: ['Om elf uur zijn wij aangekomen.'] },
       { listen: 'Als wij vrijdag uitgaan, komen wij om twaalf uur ’s nachts thuis.' },
     ],
   },

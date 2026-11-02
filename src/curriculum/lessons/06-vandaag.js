@@ -617,6 +617,15 @@ export default [
 
   // ——— Read ———
   {
+    id: 'vandaag-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['dit-is', 'de-het', 'geen', 'yes-no-question', 'subject-pronouns', 'zijn', 'inversion', 'niet', 'hij-het-things', 'present-regular', 'spelling-stem', 'question-word', 'hebben', 'geen-niet', 'adjective-e', 'spelling-z-s', 'adverb-position', 'gaan', 'v2-inversion', 'time-place'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { image: 'window', nl: 'Wat is dit?', answer: 'Dit is een raam.', accept: ['Dit is het raam.'] },
+      { nl: 'Nu ___ Lotte een appel.', cue: 'eten', answer: 'eet' },
+      { nl: 'Het kind heeft een telefoon.', task: 'Make it negative', answer: 'Het kind heeft geen telefoon.' },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Een dag in Leuven', image: 'park', grammar: ['v2-inversion', 'time-place', 'gaan', 'adjective-e', 'geen-niet', 'hij-het-things', 'adverb-position'],
     instruction: 'A day with Bram and Lotte — everything from the whole book is in it. Read and listen to every line, then read it again without the English. Count how often the verb stands second behind a time or place.',
     lines: [
@@ -712,27 +721,9 @@ export default [
     nl: 'Morgen gaat Bram niet naar Brussel, maar naar de winkel.', en: 'Tomorrow Bram is going not to Brussels, but to the shop.', image: 'shop', distractors: ['geen', 'ga'],
   },
   {
-    type: 'drill', title: 'The whole book in one round', grammar: ['dit-is', 'de-het', 'geen', 'yes-no-question', 'subject-pronouns', 'zijn', 'inversion', 'niet', 'hij-het-things', 'present-regular', 'spelling-stem', 'question-word', 'hebben', 'geen-niet', 'adjective-e', 'spelling-z-s', 'adverb-position', 'gaan', 'v2-inversion', 'time-place'],
-    instruction: 'A final, demanding round: every grammar point of this volume, mixed. Type every answer. No hints beyond the task.',
+    type: 'drill', title: 'The whole book in one round — dictation', grammar: ['dit-is', 'de-het', 'geen', 'yes-no-question', 'subject-pronouns', 'zijn', 'inversion', 'niet', 'hij-het-things', 'present-regular', 'spelling-stem', 'question-word', 'hebben', 'geen-niet', 'adjective-e', 'spelling-z-s', 'adverb-position', 'gaan', 'v2-inversion', 'time-place'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: '___ station', cue: 'de / het', answer: 'het' },
-      { nl: '___ stad', cue: 'de / het', answer: 'de' },
-      { image: 'window', nl: 'Wat is dit?', answer: 'Dit is een raam.', accept: ['Dit is het raam.'] },
-      { nl: 'De sleutel is in de tas.', task: 'Replace “de sleutel” with a pronoun', answer: 'Hij is in de tas.' },
-      { nl: 'Het kind is ziek.', task: 'Replace “het kind” with a pronoun', answer: 'Het is ziek.' },
-      { nl: 'Morgen ___ jij met de trein.', cue: 'komen', answer: 'kom' },
-      { nl: 'Nu ___ Lotte een appel.', cue: 'eten', answer: 'eet' },
-      { nl: 'Dan ___ Bram in het park.', cue: 'wachten', answer: 'wacht' },
-      { nl: 'Dit is een ___ auto.', cue: 'nieuw', answer: 'nieuwe' },
-      { nl: 'Bram drinkt thee.', task: 'Add “nooit”', answer: 'Bram drinkt nooit thee.' },
-      { nl: 'Ik ga naar de winkel.', task: 'Add “morgen” and start with it', answer: 'Morgen ga ik naar de winkel.' },
-      { nl: 'Jij woont in Leuven.', task: 'Ask with “waar”', answer: 'Waar woon jij?' },
-      { nl: 'Het kind heeft een telefoon.', task: 'Make it negative', answer: 'Het kind heeft geen telefoon.' },
-      { en: 'Then we eat bread.', answer: 'Dan eten wij brood.' },
-      { en: 'Lotte is talking with an old woman.', answer: 'Lotte praat met een oude vrouw.' },
-      { en: 'Today the old man is walking in the park.', answer: 'Vandaag loopt de oude man in het park.', accept: ['De oude man loopt vandaag in het park.'] },
-      { en: 'Tomorrow you are working at home. (one person, start with “tomorrow”)', answer: 'Morgen werk jij thuis.' },
-      { en: 'Lotte never writes on the train.', answer: 'Lotte schrijft nooit in de trein.', accept: ['Lotte schrijft nooit op de trein.'] },
       { listen: 'Morgen werkt Bram thuis, en dan gaat hij naar de winkel.' },
     ],
   },

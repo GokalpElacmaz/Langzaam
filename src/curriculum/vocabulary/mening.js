@@ -3,7 +3,7 @@ export default {
   words: [
     { id: 'autovrij', dutch: 'autovrij', english: 'car-free', forms: ['autovrije'] },
     { id: 'centrum', dutch: 'centrum', article: 'het', english: 'centre', forms: ['centra', 'stadscentrum'] },
-    { id: 'parkeren', dutch: 'parkeren', english: 'to park', forms: ['parkeer', 'parkeert', 'geparkeerd', 'parkeerde', 'parkeerplaats'] },
+    { id: 'parkeren', dutch: 'parkeren', english: 'to park', forms: ['parkeer', 'parkeert', 'geparkeerd', 'parkeerde', 'parkeerplaats', 'parkeerplaatsen'] },
     { id: 'veilig', dutch: 'veilig', english: 'safe', forms: ['veilige', 'veiliger', 'veiligheid'] },
     { id: 'gevaarlijk', dutch: 'gevaarlijk', english: 'dangerous', forms: ['gevaarlijke', 'gevaarlijker'] },
     { id: 'rustig', dutch: 'rustig', english: 'quiet / calm', forms: ['rustige', 'rustiger'] },

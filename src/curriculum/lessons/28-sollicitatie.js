@@ -510,6 +510,15 @@ export default [
 
   // ——— Read ———
   {
+    id: 'sollicitatie-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['relative-preposition', 'relative-wat-waar', 'formal-letter', 'formal-u', 'polite-zou', 'hypothetical-zou', 'advice-zou', 'wishes', 'pluperfect', 'indefinite-pronouns', 'niet-meer', 'participle-no-ge', 'imperfect-strong', 'relative-clause', 'om-te', 'hoeven-te', 'adjective-e'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { en: 'The only thing I would change is the first sentence of your letter.', answer: 'Het enige wat ik zou veranderen, is de eerste zin van jouw brief.', accept: ['Het enige wat ik zou veranderen, is de eerste zin van je brief.'] },
+      { en: 'Nobody in the team knows Bram yet, but everyone has read his CV.', answer: 'Niemand in het team kent Bram al, maar iedereen heeft zijn cv gelezen.', accept: ['Niemand in het team kent Bram nog, maar iedereen heeft zijn cv gelezen.'] },
+      { en: 'You don’t have to send a photo; your CV and your letter are enough. (formal)', answer: 'U hoeft geen foto te sturen; uw cv en uw brief zijn genoeg.' },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'De motivatiebrief', image: 'man-laptop', grammar: ['formal-letter', 'relative-preposition', 'relative-wat-waar', 'modal-particles', 'polite-zou'],
     instruction: 'Sunday evening: Bram writes his letter and Lotte helps. Read and listen to every line, then read it again without the English.',
     lines: [
@@ -610,25 +619,9 @@ export default [
     nl: 'Mevrouw Janssens is de vrouw aan wie Bram schrijft.', en: 'Mrs Janssens is the woman Bram is writing to.', image: 'woman-working', distractors: ['die', 'waaraan'],
   },
   {
-    type: 'drill', title: 'The whole course in one round', grammar: ['relative-preposition', 'relative-wat-waar', 'formal-letter', 'formal-u', 'polite-zou', 'hypothetical-zou', 'advice-zou', 'wishes', 'pluperfect', 'indefinite-pronouns', 'niet-meer', 'participle-no-ge', 'imperfect-strong', 'relative-clause', 'om-te', 'hoeven-te', 'adjective-e'],
-    instruction: 'A final, demanding round: this lesson and everything before it, mixed. Type every answer — most of them are whole sentences.',
+    type: 'drill', title: 'The whole course in one round — dictation', grammar: ['relative-preposition', 'relative-wat-waar', 'formal-letter', 'formal-u', 'polite-zou', 'hypothetical-zou', 'advice-zou', 'wishes', 'pluperfect', 'indefinite-pronouns', 'niet-meer', 'participle-no-ge', 'imperfect-strong', 'relative-clause', 'om-te', 'hoeven-te', 'adjective-e'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'Bram heeft bij een bedrijf in Leuven ___.', cue: 'solliciteren', answer: 'gesolliciteerd' },
-      { nl: 'Het bedrijf heeft een nieuwe fiets ___.', cue: 'ontwerpen', answer: 'ontworpen' },
-      { nl: 'De computer ___ Bram werkt, is oud.', answer: 'waarmee' },
-      { nl: 'In zijn cv staat alles ___ hij geleerd heeft.', answer: 'wat' },
-      { image: 'man-laptop', nl: 'Wat doet Bram aan zijn computer?', answer: 'Bram schrijft zijn motivatiebrief.', accept: ['Hij schrijft zijn motivatiebrief.', 'Bram schrijft een motivatiebrief.', 'Hij schrijft een motivatiebrief.', 'Bram schrijft zijn cv.'] },
-      { nl: 'Dit is de baan. Bram solliciteert voor de baan.', task: 'Join with waar + preposition', answer: 'Dit is de baan waarvoor Bram solliciteert.' },
-      { nl: 'Dit is de vrouw. Bram zal met de vrouw praten.', task: 'Join with preposition + wie', answer: 'Dit is de vrouw met wie Bram zal praten.' },
-      { nl: 'Kun je mij bellen?', task: 'Write it for a formal letter, politely with zou', answer: 'Zou u mij kunnen bellen?' },
-      { nl: 'Bram heeft geen fiets.', task: 'Make it a wish with maar', answer: 'Had Bram maar een fiets!' },
-      { nl: 'Bram stuurt de brief vandaag.', task: 'Give advice: “Je zou …”', answer: 'Je zou de brief vandaag moeten sturen.' },
-      { nl: 'Lotte vindt de vacature. Bram is thuis.', task: 'Tell it in the past: “Toen Bram thuis was, …” with the pluperfect', answer: 'Toen Bram thuis was, had Lotte de vacature gevonden.', accept: ['Toen Bram thuis was, had Lotte de vacature al gevonden.'] },
-      { en: 'The only thing I would change is the first sentence of your letter.', answer: 'Het enige wat ik zou veranderen, is de eerste zin van jouw brief.', accept: ['Het enige wat ik zou veranderen, is de eerste zin van je brief.'] },
-      { en: 'Leuven is the city where Bram lives and where he would like to work.', answer: 'Leuven is de stad waar Bram woont en waar hij graag zou werken.', accept: ['Leuven is de stad waar Bram woont en waar hij zou willen werken.'] },
-      { en: 'Nobody in the team knows Bram yet, but everyone has read his CV.', answer: 'Niemand in het team kent Bram al, maar iedereen heeft zijn cv gelezen.', accept: ['Niemand in het team kent Bram nog, maar iedereen heeft zijn cv gelezen.'] },
-      { en: 'You don’t have to send a photo; your CV and your letter are enough. (formal)', answer: 'U hoeft geen foto te sturen; uw cv en uw brief zijn genoeg.' },
-      { en: 'Bram is not suitable for every job, but he is suitable for this one.', answer: 'Bram is niet geschikt voor elke baan, maar hij is geschikt voor deze.', accept: ['Bram is niet voor elke baan geschikt, maar voor deze wel.', 'Bram is niet geschikt voor elke baan, maar hij is geschikt voor deze baan.'] },
       { listen: 'Geachte mevrouw Janssens, in de bijlage vindt u mijn cv; ik hoop van u te horen. Met vriendelijke groeten, Bram Claes.' },
     ],
   },

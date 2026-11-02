@@ -715,6 +715,16 @@ export default [
 
   // ——— Read ———
   {
+    id: 'gisteren-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['dit-is', 'hij-het-things', 'spelling-z-s', 'perfect-hebben', 'perfect-zijn', 'participle', 'present-regular', 'dt-rule', 'v2-inversion', 'inversion', 'geen-niet', 'adjective-e', 'question-word', 'modals', 'days-op-om'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { en: 'Did you (plural) sleep well?', answer: 'Hebben jullie goed geslapen?' },
+      { en: 'Noor wrote her name.', answer: 'Noor heeft haar naam geschreven.' },
+      { en: 'Bram swam with his friend Jonas.', answer: 'Bram heeft met zijn vriend Jonas gezwommen.' },
+      { en: 'On Wednesday Lotte helped the old man.', answer: 'Woensdag heeft Lotte de oude man geholpen.', accept: ['Op woensdag heeft Lotte de oude man geholpen.'] },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Wat hebben jullie gedaan?', image: 'old-man', grammar: ['perfect-hebben', 'perfect-zijn', 'participle', 'v2-inversion', 'clock-time', 'possessives', 'er-is-zijn', 'adjective-e'],
     instruction: 'Monday morning in the street. Read and listen to every line, then read it again without the English. Underline — in your head — every helper and every participle.',
     lines: [
@@ -776,7 +786,7 @@ export default [
       { listen: 'Zaterdag hebben wij een film gezien.' },
       { listen: 'Heb jij al gegeten? Nee, nog niet.' },
       { listen: 'Wij zijn met de trein naar Gent gegaan.' },
-      { listen: 'Lotte heeft een nieuwe jas gekocht.' },
+      { listen: 'Gisteren heeft Lotte een nieuwe jas gekocht.' },
       { listen: 'Wat heb jij vorig weekend gedaan?' },
       { listen: 'Het kind heeft op straat gespeeld.' },
       { listen: 'Wat heeft Lotte gezegd?' },
@@ -792,7 +802,7 @@ export default [
       { en: 'Have you eaten yet? (one person)', answer: 'Heb jij al gegeten?' },
       { en: 'We came by train.', answer: 'Wij zijn met de trein gekomen.' },
       { en: 'He was at home.', answer: 'Hij is thuis geweest.' },
-      { en: 'Lotte bought a new coat.', answer: 'Lotte heeft een nieuwe jas gekocht.' },
+      { en: 'Yesterday Lotte bought a new coat and Bram bought bread.', answer: 'Gisteren heeft Lotte een nieuwe jas gekocht en Bram heeft brood gekocht.', accept: ['Lotte heeft gisteren een nieuwe jas gekocht en Bram heeft brood gekocht.', 'Gisteren heeft Lotte een nieuwe jas gekocht en heeft Bram brood gekocht.'] },
       { en: 'What did you do last weekend? (one person)', answer: 'Wat heb jij vorig weekend gedaan?' },
       { en: 'What do you think of the film? (one person)', answer: 'Hoe vind jij de film?' },
       { en: 'I can’t find my key.', answer: 'Ik kan mijn sleutel niet vinden.', accept: ['Ik vind mijn sleutel niet.'] },
@@ -809,26 +819,9 @@ export default [
     nl: 'Zondag zijn wij om tien uur met de trein naar Gent gegaan.', en: 'On Sunday we went to Ghent by train at ten o’clock.', image: 'train', distractors: ['hebben', 'gaan'],
   },
   {
-    type: 'drill', title: 'The whole lesson in one round', grammar: ['dit-is', 'hij-het-things', 'spelling-z-s', 'perfect-hebben', 'perfect-zijn', 'participle', 'present-regular', 'dt-rule', 'v2-inversion', 'inversion', 'geen-niet', 'adjective-e', 'question-word', 'modals', 'days-op-om'],
-    instruction: 'A final, demanding round: every new form of this lesson, mixed with everything before it. Type every answer.',
+    type: 'drill', title: 'The whole lesson in one round — dictation', grammar: ['dit-is', 'hij-het-things', 'spelling-z-s', 'perfect-hebben', 'perfect-zijn', 'participle', 'present-regular', 'dt-rule', 'v2-inversion', 'inversion', 'geen-niet', 'adjective-e', 'question-word', 'modals', 'days-op-om'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'Hoe ___ jij de film?', cue: 'vinden', answer: 'vind' },
-      { nl: 'Lotte ___ de film mooi.', cue: 'vinden', answer: 'vindt' },
-      { nl: 'Bram heeft zaterdag een bank ___.', cue: 'maken', answer: 'gemaakt' },
-      { nl: 'Lotte heeft een jas ___.', cue: 'kopen', answer: 'gekocht' },
-      { nl: 'Wat heb jij ___?', cue: 'zeggen', answer: 'gezegd' },
-      { nl: 'Wij ___ naar Gent gegaan.', cue: 'hebben / zijn', answer: 'zijn' },
-      { nl: 'Bram leest een boek.', task: 'Put it in the perfect', answer: 'Bram heeft een boek gelezen.' },
-      { nl: 'Waar is de sleutel? ___ zit nog in de deur.', cue: 'hij / het', answer: 'Hij' },
-      { image: 'coat', nl: 'Is dit een tas?', answer: 'Nee, dit is een jas.', accept: ['Nee, dit is geen tas.', 'Nee, dit is geen tas. Dit is een jas.', 'Nee, dit is geen tas, maar een jas.'] },
-      { nl: 'Jij bent gisteren thuis geweest.', task: 'Start with “gisteren”', answer: 'Gisteren ben jij thuis geweest.' },
-      { nl: 'Ik heb de film gezien.', task: 'Make it negative', answer: 'Ik heb de film niet gezien.' },
-      { nl: 'Jij hebt al gegeten.', task: 'Make it a question', answer: 'Heb jij al gegeten?' },
-      { en: 'No, not yet.', answer: 'Nee, nog niet.' },
-      { en: 'Did you (plural) sleep well?', answer: 'Hebben jullie goed geslapen?' },
-      { en: 'Noor wrote her name.', answer: 'Noor heeft haar naam geschreven.' },
-      { en: 'Bram swam with his friend Jonas.', answer: 'Bram heeft met zijn vriend Jonas gezwommen.' },
-      { en: 'On Wednesday Lotte helped the old man.', answer: 'Woensdag heeft Lotte de oude man geholpen.', accept: ['Op woensdag heeft Lotte de oude man geholpen.'] },
       { listen: 'Vorige week heeft Bram elke dag in Brussel gewerkt.' },
     ],
   },

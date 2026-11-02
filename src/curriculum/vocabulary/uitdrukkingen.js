@@ -12,6 +12,11 @@ export default {
     { id: 'verhuren', dutch: 'verhuren', english: 'to rent out', forms: ['verhuur', 'verhuurt', 'verhuurd', 'verhuurde', 'verhuurder'] },
     { id: 'bekijken', dutch: 'bekijken', english: 'to look at / to examine', forms: ['bekijk', 'bekijkt', 'bekeken', 'bekeek'] },
     { id: 'herschrijven', dutch: 'herschrijven', english: 'to rewrite', forms: ['herschrijf', 'herschrijft', 'herschreven'] },
-    { id: 'Nederlander', dutch: 'Nederlander', english: 'a Dutch person (from the Netherlands)', forms: ['Nederlanders'] },
+    { id: 'Nederlander', dutch: 'Nederlander', english: 'a Dutch person (from the Netherlands)', forms: ['Nederlanders', 'Nederlandse'] },
+    { id: 'volgen', dutch: 'volgen', english: 'to follow (een opleiding volgen: to take a course)', forms: ['volg', 'volgt', 'gevolgd', 'volgde', 'volgden'] },
+    { id: 'herkennen', dutch: 'herkennen', english: 'to recognise', forms: ['herken', 'herkent', 'herkend', 'herkende'] },
+    { id: 'specialiseren', dutch: 'specialiseren', english: 'to specialise (zich specialiseren in)', forms: ['specialiseert', 'gespecialiseerd', 'specialiseerde', 'specialisatie'] },
   ],
+  // stellen on its own (een vraag stellen)
+  forms: { vaststellen: ['stellen', 'gesteld'] },
 };

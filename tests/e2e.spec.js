@@ -101,7 +101,7 @@ test('lesson 1 can be completed and published lessons remain available', async (
 });
 
 test('every later lesson renders and can be solved', async ({ page }) => {
-  test.setTimeout(600_000);
+  test.setTimeout(30_000 * publishedLessons.length); // the walk grows with every published lesson
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');

@@ -13,6 +13,8 @@
 import vocabulary from './vocabulary/index.js';
 import { practiceModules } from './practice/index.js';
 import { expandCurriculum } from './practice/integrate.js';
+import { studioLessons } from './studio.js';
+import { soundLessons } from './sounds.js';
 
 export const coreLessonPlan = [
   {
@@ -666,7 +668,7 @@ const coreWords = [
   // 17 — Volgende zomer gaan we naar zee
   { id: 'zullen', dutch: 'zullen', english: 'will / shall', kind: 'target', forms: ['zal', 'zult'] },
   { id: 'volgende', dutch: 'volgende', english: 'next', kind: 'target', forms: ['volgend'] },
-  { id: 'zomer', dutch: 'zomer', article: 'de', english: 'summer', kind: 'target', image: 'sun' },
+  { id: 'zomer', dutch: 'zomer', article: 'de', english: 'summer', kind: 'target', image: 'sun', forms: ['zomers'] },
   { id: 'winter', dutch: 'winter', article: 'de', english: 'winter', kind: 'target', image: 'snow' },
   { id: 'reis', dutch: 'reis', article: 'de', english: 'trip / journey', kind: 'target', image: 'suitcase' },
   { id: 'vliegen', dutch: 'vliegen', english: 'to fly', kind: 'target', image: 'plane', forms: ['vlieg', 'vliegt', 'gevlogen', 'vloog', 'vlogen'] },
@@ -891,7 +893,7 @@ const coreWords = [
   // 31 — Ik laat mijn fiets repareren
   { id: 'laten', dutch: 'laten', english: 'to let / to have (something done) · ik laat, hij laat — same spelling as laat (late)', kind: 'target', forms: ['gelaten', 'liet', 'lieten'] },
   { id: 'gesprek', dutch: 'gesprek', article: 'het', english: 'conversation / interview', kind: 'target', image: 'meeting', forms: ['gesprekken', 'sollicitatiegesprek'] },
-  { id: 'vergadering', dutch: 'vergadering', article: 'de', english: 'meeting', kind: 'target', image: 'meeting', forms: ['vergaderingen', 'vergaderen', 'vergadert', 'vergaderd'] },
+  { id: 'vergadering', dutch: 'vergadering', article: 'de', english: 'meeting', kind: 'target', image: 'meeting', forms: ['vergaderingen', 'vergaderen', 'vergadert', 'vergaderd', 'vergaderde', 'vergaderden'] },
   { id: 'baas', dutch: 'baas', article: 'de', english: 'boss', kind: 'target', forms: ['bazen'] },
   { id: 'team', dutch: 'team', article: 'het', english: 'team', kind: 'target', image: 'meeting', forms: ['teams'] },
   { id: 'taak', dutch: 'taak', article: 'de', english: 'task', kind: 'target', forms: ['taken'] },
@@ -1004,7 +1006,7 @@ const coreWords = [
   { id: 'analyse', dutch: 'analyse', article: 'de', english: 'analysis', kind: 'target', image: 'chart', forms: ['analyses', 'analyseren', 'analyseert', 'geanalyseerd'] },
   { id: 'methode', dutch: 'methode', article: 'de', english: 'method', kind: 'target', forms: ['methodes', 'methoden'] },
   { id: 'deelnemer', dutch: 'deelnemer', article: 'de', english: 'participant', kind: 'target', forms: ['deelnemers', 'deelnemen', 'deelgenomen'] },
-  { id: 'uitvoeren', dutch: 'uitvoeren', english: 'to carry out', kind: 'target', forms: ['voer', 'voert', 'uitvoert', 'uitgevoerd', 'voerde', 'voerden'] },
+  { id: 'uitvoeren', dutch: 'uitvoeren', english: 'to carry out', kind: 'target', forms: ['voer', 'voert', 'voeren', 'uitvoert', 'uitgevoerd', 'voerde', 'voerden'] },
   { id: 'verzamelen', dutch: 'verzamelen', english: 'to collect', kind: 'target', image: 'survey', forms: ['verzamel', 'verzamelt', 'verzameld', 'verzamelde', 'verzamelden'] },
   { id: 'vaststellen', dutch: 'vaststellen', english: 'to establish / to find', kind: 'target', forms: ['stel', 'stelt', 'vaststelt', 'vastgesteld', 'stelde', 'stelden'] },
   { id: 'blijken', dutch: 'blijken', english: 'to turn out / to appear (het blijkt dat)', kind: 'target', forms: ['blijkt', 'gebleken', 'bleek', 'bleken'] },
@@ -1016,7 +1018,7 @@ const coreWords = [
   { id: 'vermoeden', dutch: 'vermoeden', english: 'to suspect / to presume (het vermoeden: suspicion)', kind: 'target', forms: ['vermoed', 'vermoedt', 'vermoedde', 'vermoedens'] },
   { id: 'waarschijnlijk', dutch: 'waarschijnlijk', english: 'probably', kind: 'target' },
   { id: 'mogelijk', dutch: 'mogelijk', english: 'possible / possibly', kind: 'target', forms: ['mogelijke', 'mogelijkheid', 'mogelijkheden', 'onmogelijk'] },
-  { id: 'duidelijk', dutch: 'duidelijk', english: 'clear', kind: 'target', forms: ['duidelijke', 'duidelijker'] },
+  { id: 'duidelijk', dutch: 'duidelijk', english: 'clear', kind: 'target', forms: ['duidelijke', 'duidelijker', 'onduidelijk'] },
   { id: 'reageren', dutch: 'reageren', english: 'to react / to respond', kind: 'target', forms: ['reageer', 'reageert', 'gereageerd', 'reageerde', 'reactie', 'reacties'] },
   { id: 'verwachten', dutch: 'verwachten', english: 'to expect', kind: 'target', forms: ['verwacht', 'verwachtte', 'verwachtten', 'verwachting', 'verwachtingen'] },
   { id: 'benadrukken', dutch: 'benadrukken', english: 'to emphasise', kind: 'target', forms: ['benadruk', 'benadrukt', 'benadrukte'] },
@@ -1026,7 +1028,7 @@ const coreWords = [
   { id: 'betekenen', dutch: 'betekenen', english: 'to mean (de betekenis: meaning)', kind: 'target', forms: ['beteken', 'betekent', 'betekend', 'betekende', 'betekenis', 'betekenissen'] },
   { id: 'gewoonte', dutch: 'gewoonte', article: 'de', english: 'habit / custom', kind: 'target', forms: ['gewoontes', 'gewoonten'] },
   { id: 'besluit', dutch: 'besluit', article: 'het', english: 'decision (een besluit nemen) · besluiten: to decide', kind: 'target', forms: ['besluiten', 'besloten', 'besloot'] },
-  { id: 'voorkomen', dutch: 'voorkomen', english: 'to occur (komt voor) · voorkómen: to prevent', kind: 'target', forms: ['voorkomt', 'voorgekomen', 'voorkwam', 'voorkwamen'] },
+  { id: 'voorkomen', dutch: 'voorkomen', english: 'to occur (komt voor) · voorkómen: to prevent', kind: 'target', forms: ['voorkom', 'voorkomt', 'voorgekomen', 'voorkwam', 'voorkwamen'] },
   { id: 'overleggen', dutch: 'overleggen', english: 'to consult / to discuss (het overleg)', kind: 'target', forms: ['overleg', 'overlegt', 'overlegd', 'overlegde'] },
   { id: 'ondernemen', dutch: 'ondernemen', english: 'to undertake (de ondernemer: entrepreneur)', kind: 'target', forms: ['onderneem', 'onderneemt', 'ondernomen', 'ondernam', 'ondernemer', 'ondernemers'] },
   { id: 'onderscheid', dutch: 'onderscheid', article: 'het', english: 'distinction (onderscheid maken)', kind: 'target', forms: ['onderscheiden'] },
@@ -1040,7 +1042,7 @@ const coreWords = [
   { id: 'doel', dutch: 'doel', article: 'het', english: 'goal / aim', kind: 'target', forms: ['doelen'] },
   { id: 'bereiken', dutch: 'bereiken', english: 'to reach / to achieve', kind: 'target', forms: ['bereik', 'bereikt', 'bereikte', 'bereikten'] },
   { id: 'ontwikkelen', dutch: 'ontwikkelen', english: 'to develop', kind: 'target', forms: ['ontwikkel', 'ontwikkelt', 'ontwikkeld', 'ontwikkelde', 'ontwikkeling'] },
-  { id: 'dankbaar', dutch: 'dankbaar', english: 'grateful', kind: 'target', forms: ['dankbare'] },
+  { id: 'dankbaar', dutch: 'dankbaar', english: 'grateful', kind: 'target', forms: ['dankbare', 'dankbaarder'] },
   { id: 'herinnering', dutch: 'herinnering', article: 'de', english: 'memory', kind: 'target', image: 'photo', forms: ['herinneringen'] },
   { id: 'hoofdstuk', dutch: 'hoofdstuk', article: 'het', english: 'chapter', kind: 'target', forms: ['hoofdstukken'] },
   { id: 'afscheid', dutch: 'afscheid', article: 'het', english: 'farewell (afscheid nemen)', kind: 'target' },
@@ -1063,7 +1065,7 @@ const baseWords = [...coreWords, ...extraWords].map((word) => {
   return { ...word, laterForms };
 });
 
-export const { lessonPlan, words } = expandCurriculum(coreLessonPlan, baseWords, practiceModules);
+export const { lessonPlan, words } = expandCurriculum(coreLessonPlan, baseWords, practiceModules, [...studioLessons, ...soundLessons]);
 
 /** The first ten grammar lessons supply the A1 foundation; practice builds vocabulary breadth. */
 export const volumes = [
@@ -1077,7 +1079,7 @@ export const volumes = [
 ];
 
 /** Proper names may appear anywhere; they are never tracked as vocabulary. */
-export const names = ['Bram', 'Lotte', 'Max', 'Leuven', 'Gent', 'Brussel', 'Antwerpen', 'Sofie', 'Tom', 'Emma', 'Jonas', 'Noor', 'Mimi', 'België', 'Spanje', 'Oostende', 'Claes', 'Duitsland', 'Amerika', 'Europa', 'Nederland', 'Frankrijk', 'Vlaanderen', 'Wallonië', 'Karim', 'Sarah', 'Janssens', 'Ines', 'Pieter', 'Yasmine', 'Wouter'];
+export const names = ['Bram', 'Lotte', 'Max', 'Leuven', 'Gent', 'Brussel', 'Antwerpen', 'Sofie', 'Tom', 'Emma', 'Jonas', 'Noor', 'Mimi', 'België', 'Spanje', 'Oostende', 'Claes', 'Duitsland', 'Amerika', 'Europa', 'Nederland', 'Frankrijk', 'Vlaanderen', 'Wallonië', 'Karim', 'Sarah', 'Janssens', 'Ines', 'Pieter', 'Yasmine', 'Wouter', 'Zwitserland', 'Zürich', 'Toronto', 'Darwin', 'Euclides', 'Pi', 'Sanne', 'Socrates', 'Kant', 'Pythagoras', 'Gauss', 'Fibonacci', 'Einstein', 'Schrödinger', 'Julia', 'Canada', 'Eupen'];
 
 export const grammarPoints = [
   { id: 'dit-is', title: 'Dit is een …', summary: 'Naming what you see: “Dit is een huis.”' },
@@ -1260,7 +1262,7 @@ export const images = {
   fish: 'a fish on a plate', soup: 'a pot of soup with a ladle', 'man-cutting': 'Bram cutting vegetables on a board',
   'man-running': 'Bram running for a bus that is pulling away', wallet: 'a wallet lying on a pavement', bus: 'a city bus at a bus stop',
   'town-hall': 'the Gothic town hall of Leuven', form: 'a form on a counter with a pen', office: 'a modern office building',
-  'man-dreaming': 'Bram daydreaming at his desk, a thought bubble with a small house and a bike', 'man-laptop': 'Bram writing at a laptop',
+  'tom-spain': 'Tom daydreaming, a thought bubble with a sunny Spanish hospital by the sea', 'man-dreaming': 'Bram daydreaming at his desk, a thought bubble with a small house and a bike', 'man-laptop': 'Bram writing at a laptop',
   construction: 'a building site with a crane and scaffolding', 'bike-stolen': 'a cut bike lock at an empty bike rack',
   police: 'a police officer with a notebook', bridge: 'a new bridge for bikes over a canal',
   library: 'the University Library of Leuven with its tall tower', church: 'a large Gothic church',

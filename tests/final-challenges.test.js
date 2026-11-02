@@ -10,8 +10,10 @@ const practice = lessons.filter(lesson => lesson.track === 'practice');
 test('every practice lesson finishes with illustrated cumulative production using only introduced Dutch', () => {
   assert.equal(practice.length, practiceModules.length);
   for (const lesson of practice) {
-    const ending = lesson.steps.slice(-3, -1);
+    // Sequenced lessons follow the challenges with a whole-course round; both close the lesson.
+    const ending = lesson.steps.filter(step => /-challenge-\d$/.test(step.id));
     assert.deepEqual(ending.map(step => step.id), [0, 1].map(i => `${lesson.id}-challenge-${i}`));
+    assert.ok(lesson.steps.slice(lesson.steps.indexOf(ending[1]) + 1, -1).every(step => step.id.includes('-final-')), lesson.id);
     const known = allowedForms(lessons.indexOf(lesson));
     const module = practiceModules.find(module => module.id === lesson.id);
     const earlierSentences = new Set(module.entries.flatMap(entry => entry.examples.map(example => example.nl)));

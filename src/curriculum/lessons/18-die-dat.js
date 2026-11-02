@@ -785,6 +785,13 @@ export default [
 
   // ——— Read ———
   {
+    id: 'die-dat-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['relative-clause', 'kennen-weten', 'participle-no-ge', 'want-omdat', 'verb-final', 'plural', 'present-regular', 'inversion', 'v2-inversion', 'separable-together', 'perfect-hebben'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { en: 'The hotel that Bram has found is by the sea.', answer: 'Het hotel dat Bram gevonden heeft, is aan zee.', accept: ['Het hotel dat Bram heeft gevonden, is aan zee.'] },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'De buurman die altijd leest', image: 'neighbours', grammar: ['relative-clause', 'kennen-weten', 'imperfect-strong', 'perfect-hebben', 'modals', 'v2-inversion', 'dat-clause'],
     instruction: 'The last story of volume two. Read and listen to every line, then read it again without the English. Find every die and dat, and decide each time which noun it belongs to.',
     lines: [
@@ -877,26 +884,9 @@ export default [
     ],
   },
   {
-    type: 'drill', title: 'Volume two in one round', grammar: ['relative-clause', 'kennen-weten', 'participle-no-ge', 'want-omdat', 'verb-final', 'plural', 'present-regular', 'inversion', 'v2-inversion', 'separable-together', 'perfect-hebben'],
-    instruction: 'The final round of volume two: everything mixed. Type every answer. No hints beyond the task.',
+    type: 'drill', title: 'Volume two in one round — dictation', grammar: ['relative-clause', 'kennen-weten', 'participle-no-ge', 'want-omdat', 'verb-final', 'plural', 'present-regular', 'inversion', 'v2-inversion', 'separable-together', 'perfect-hebben'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'drie ___', cue: 'les', answer: 'lessen' },
-      { nl: 'de buurman ___ altijd leest', answer: 'die' },
-      { nl: 'het kind ___ met Max speelt', answer: 'dat' },
-      { nl: 'Ik ___ de buurvrouw niet.', cue: 'kennen / weten', answer: 'ken' },
-      { nl: 'Ik ___ niet waar zij woont.', cue: 'kennen / weten', answer: 'weet' },
-      { nl: 'Ik heb haar gisteren ___.', cue: 'ontmoeten', answer: 'ontmoet' },
-      { nl: 'Dit is het boek. De buurman leest het.', task: 'Join with die or dat', answer: 'Dit is het boek dat de buurman leest.' },
-      { nl: 'De man zit op de bank. Hij is onze buurman.', task: 'Make one sentence: start with “De man die …”', answer: 'De man die op de bank zit, is onze buurman.' },
-      { nl: 'Wij bezoeken de buren.', task: 'Use the perfect', answer: 'Wij hebben de buren bezocht.' },
-      { nl: 'Bram staat om zeven uur op.', task: 'Start with “Bram is de man die …”', answer: 'Bram is de man die om zeven uur opstaat.' },
-      { en: 'Do you know Tom? — Yes, I know him.', answer: 'Ken jij Tom? Ja, die ken ik.', accept: ['Ken jij Tom? Ja, ik ken hem.'] },
-      { en: 'Lotte is at home, because she is ill. (use omdat)', answer: 'Lotte is thuis, omdat zij ziek is.' },
-      { en: 'The hotel that Bram has found is by the sea.', answer: 'Het hotel dat Bram gevonden heeft, is aan zee.', accept: ['Het hotel dat Bram heeft gevonden, is aan zee.'] },
-      { image: 'neighbours', nl: 'Wie zijn dit? (de buren — zij wonen in onze straat)', answer: 'Dit zijn de buren die in onze straat wonen.' },
-      { nl: 'Wij ontmoeten de buren in het park.', task: 'Use the perfect and start with “gisteren”', answer: 'Gisteren hebben wij de buren in het park ontmoet.', accept: ['Gisteren hebben we de buren in het park ontmoet.'] },
-      { en: 'The woman who lives in our street knows where Bram works.', answer: 'De vrouw die in onze straat woont, weet waar Bram werkt.' },
-      { en: 'I don’t know the man who helped Lotte, but I know where he lives.', answer: 'Ik ken de man niet die Lotte geholpen heeft, maar ik weet waar hij woont.', accept: ['Ik ken de man niet die Lotte heeft geholpen, maar ik weet waar hij woont.', 'Ik ken de man die Lotte geholpen heeft niet, maar ik weet waar hij woont.', 'Ik ken de man die Lotte heeft geholpen niet, maar ik weet waar hij woont.'] },
       { listen: 'Ken jij de man die ik gisteren in het park ontmoet heb? Hij is onze nieuwe buurman.' },
     ],
   },

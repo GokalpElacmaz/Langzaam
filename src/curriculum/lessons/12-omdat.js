@@ -711,6 +711,17 @@ export default [
 
   // ——— Read ———
   {
+    id: 'omdat-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['want-omdat', 'verb-final', 'dat-clause', 'als-inversion', 'de-het', 'plural', 'present-regular', 'inversion', 'v2-inversion', 'question-word', 'perfect-hebben', 'er-is-zijn', 'numbers', 'dit-is', 'geen', 'hij-het-things'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { nl: 'twee ___', cue: 'examen', answer: 'examens' },
+      { en: 'Lotte is in her room, because it is raining and she is tired. (use omdat)', answer: 'Lotte is in haar kamer, omdat het regent en zij moe is.', accept: ['Lotte is in haar kamer, omdat het regent en ze moe is.'] },
+      { en: 'Do you know where Bram is? I think that he is working in the house. (one person)', answer: 'Weet jij waar Bram is? Ik denk dat hij in het huis werkt.', accept: ['Weet je waar Bram is? Ik denk dat hij in het huis werkt.', 'Weet jij waar Bram is? Ik denk dat hij in huis werkt.', 'Weet je waar Bram is? Ik denk dat hij in huis werkt.'] },
+      { nl: 'Waar is mijn telefoon?', task: 'Start with “Ik weet niet”', answer: 'Ik weet niet waar mijn telefoon is.' },
+      { image: 'bed', nl: 'Is dit een tafel?', task: 'Answer in full', answer: 'Nee, dit is geen tafel; dit is een bed.', accept: ['Nee, dit is geen tafel, maar een bed.', 'Nee, dit is een bed.', 'Nee, het is een bed.'] },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Het examen', image: 'rain', grammar: ['want-omdat', 'verb-final', 'dat-clause', 'als-inversion', 'v2-inversion', 'clock-time', 'modals', 'perfect-hebben', 'possessives', 'time-place'],
     instruction: 'The longest dialogue of the book, and everything from both volumes is in it. Read and listen to every line, then read it again without the English. Find every verb that stands at the end.',
     lines: [
@@ -802,28 +813,9 @@ export default [
     ],
   },
   {
-    type: 'drill', title: 'Volume one in one round', grammar: ['want-omdat', 'verb-final', 'dat-clause', 'als-inversion', 'de-het', 'plural', 'present-regular', 'inversion', 'v2-inversion', 'question-word', 'perfect-hebben', 'er-is-zijn', 'numbers', 'dit-is', 'geen', 'hij-het-things'],
-    instruction: 'A final, demanding round: everything from lesson 1 to lesson 12, mixed. Type every answer. No hints beyond the task.',
+    type: 'drill', title: 'Volume one in one round — dictation', grammar: ['want-omdat', 'verb-final', 'dat-clause', 'als-inversion', 'de-het', 'plural', 'present-regular', 'inversion', 'v2-inversion', 'question-word', 'perfect-hebben', 'er-is-zijn', 'numbers', 'dit-is', 'geen', 'hij-het-things'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'twee ___', cue: 'examen', answer: 'examens' },
-      { nl: 'Hij ___ het niet.', cue: 'weten', answer: 'weet' },
-      { en: 'Lotte is in her room, because it is raining and she is tired. (use omdat)', answer: 'Lotte is in haar kamer, omdat het regent en zij moe is.', accept: ['Lotte is in haar kamer, omdat het regent en ze moe is.'] },
-      { nl: 'Lotte is thuis, omdat zij vrijdag een examen ___.', cue: 'hebben', answer: 'heeft' },
-      { nl: 'Ik ga niet, want morgen ___ ik een examen.', cue: 'hebben', answer: 'heb' },
-      { nl: 'Als het regent, ___ Max niet naar het park.', cue: 'gaan', answer: 'gaat' },
-      { en: 'Do you know where Bram is? I think that he is working in the house. (one person)', answer: 'Weet jij waar Bram is? Ik denk dat hij in het huis werkt.', accept: ['Weet je waar Bram is? Ik denk dat hij in het huis werkt.', 'Weet jij waar Bram is? Ik denk dat hij in huis werkt.', 'Weet je waar Bram is? Ik denk dat hij in huis werkt.'] },
-      { nl: 'Bram is thuis.', task: 'Start with “Ik denk dat”', answer: 'Ik denk dat Bram thuis is.' },
-      { nl: 'Waar is mijn telefoon?', task: 'Start with “Ik weet niet”', answer: 'Ik weet niet waar mijn telefoon is.' },
-      { nl: 'Waar is mijn sleutel? Ik weet niet waar ___ is.', cue: 'hij / het', answer: 'hij' },
-      { nl: 'Waar is het boek? Weet jij waar ___ is?', cue: 'hij / het', answer: 'het' },
-      { image: 'bed', nl: 'Is dit een tafel?', task: 'Answer in full', answer: 'Nee, dit is geen tafel; dit is een bed.', accept: ['Nee, dit is geen tafel, maar een bed.', 'Nee, dit is een bed.', 'Nee, het is een bed.'] },
-      { nl: 'Wij gaan niet naar het park als het regent.', task: 'Start with the als-clause', answer: 'Als het regent, gaan wij niet naar het park.' },
-      { nl: 'Lotte leert. Zij heeft vrijdag een examen.', task: 'Join with omdat', answer: 'Lotte leert, omdat zij vrijdag een examen heeft.' },
-      { nl: 'Het examen is vrijdag.', task: 'Ask with “wanneer”', answer: 'Wanneer is het examen?' },
-      { nl: 'Het regent morgen.', task: 'Start with “misschien”', answer: 'Misschien regent het morgen.' },
-      { en: 'I think so.', answer: 'Ik denk het.' },
-      { en: 'Bram is tired, because he worked yesterday. (use omdat)', answer: 'Bram is moe, omdat hij gisteren gewerkt heeft.', accept: ['Bram is moe, omdat hij gisteren heeft gewerkt.'] },
-      { en: 'Do you (plural) know that Lotte has an exam on Friday?', answer: 'Weten jullie dat Lotte vrijdag een examen heeft?', accept: ['Weten jullie dat Lotte op vrijdag een examen heeft?'] },
       { listen: 'Als het examen goed gaat, gaan wij zaterdag naar de film.' },
     ],
   },

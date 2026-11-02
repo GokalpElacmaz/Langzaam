@@ -10,7 +10,8 @@ export default {
     { id: 'website', dutch: 'website', article: 'de', english: 'website', forms: ['websites'] },
     { id: 'blijkbaar', dutch: 'blijkbaar', english: 'apparently' },
     { id: 'bevestigen', dutch: 'bevestigen', english: 'to confirm', forms: ['bevestig', 'bevestigt', 'bevestigd', 'bevestigde'] },
+    { id: 'kloppen', dutch: 'kloppen', english: 'to be right, to add up (dat klopt)', forms: ['klopt', 'klopte', 'klopten', 'geklopt'] },
   ],
   // antwoorden (to answer) shares its spelling with the plural of het antwoord
-  forms: { antwoord: ['antwoordt', 'geantwoord', 'antwoordde'] },
+  forms: { antwoord: ['antwoordt', 'geantwoord', 'antwoordde', 'antwoordden'] },
 };

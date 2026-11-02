@@ -151,3 +151,37 @@ textarea.drill-input.block{resize:vertical;min-height:5.4em;line-height:1.6;whit
   .drill-messages .block-answer,.drill-messages .drill-task,.drill-messages .drill-done,.drill-messages .drill-reveal,.drill-messages .drill-gloss{grid-column:1 / -1}
   .drill-messages .drill-mark{position:absolute;right:4px;top:4px}
 }
+/* Speaking and writing lessons, and the notebook */
+.studio-task{max-width:680px}.studio-question{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;font:23px var(--serif);color:#4c6340;margin:0 0 26px}.studio-question small{flex-basis:100%;font:12px 'DM Sans',sans-serif;color:#8d9880}
+.studio-hints{border:1px solid var(--line);border-radius:5px;padding:16px 20px 8px;background:#fbfbf7;margin-bottom:26px}.studio-hint{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px solid #eef0e8}.studio-hints .small-caps{display:block;margin-bottom:6px}.studio-hint span{font:16px var(--serif);color:#3f5536}.studio-hint small{display:block;font-size:11px;color:#8d9880;margin-top:3px}
+.studio-timer{border:1px solid #d9e2cf;border-radius:8px;padding:26px 24px;background:var(--sage);text-align:center}.studio-timer.is-running{background:#f6efe1;border-color:#e6d6b5}.studio-clock{display:flex;flex-direction:column;align-items:center;gap:8px}.studio-time{font:54px var(--serif);color:var(--green-deep);font-variant-numeric:tabular-nums;line-height:1}.studio-timer.is-running .studio-time{color:#9a5b2f}
+.studio-bar{height:5px;border-radius:3px;background:#dfe6d6;margin:20px auto 22px;max-width:420px;overflow:hidden}.studio-bar span{display:block;height:100%;background:#9a5b2f;transition:width .2s linear}.studio-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.studio-note{display:flex;align-items:center;justify-content:center;gap:8px;font-size:11px;color:#7f8e72;margin-top:16px;line-height:1.7}.studio-tip{font-size:11px;color:#8d9880;line-height:1.9;margin:20px 0 0}
+.studio-editor textarea{width:100%;min-height:220px;resize:vertical;border:1px solid #d7dfce;border-radius:6px;padding:18px 20px;font:17px/1.8 var(--serif);color:var(--ink);background:#fffefb}.studio-editor textarea:focus-visible{outline:3px solid #8daa7b;outline-offset:2px}
+.studio-editor-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:12px;flex-wrap:wrap}.studio-count{font-size:11px;color:#8d9880}.studio-count.reached{color:var(--green)}
+.studio-checklist{margin-top:24px;display:flex;flex-direction:column;gap:10px;padding:16px 20px;border:1px dashed #d7dfce;border-radius:5px}.studio-checklist label{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:#5d6d55;line-height:1.6}.studio-checklist input{margin-top:3px;accent-color:var(--green)}
+.studio-entries{margin-top:34px;display:flex;flex-direction:column;gap:12px}.notebook-list{display:flex;flex-direction:column;gap:12px;margin-bottom:10px}
+.notebook-entry{border:1px solid var(--line);border-radius:6px;padding:14px 18px;background:#fffefb}.notebook-entry-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:11px;color:#8d9880}.notebook-entry-head strong{font-weight:500;color:#4c6340;margin-right:8px}.notebook-entry-tools{display:flex;gap:14px;align-items:center}.subtle-link.danger{color:#a5603b}
+.notebook-entry audio{width:100%;margin-top:10px}.notebook-text{white-space:pre-wrap;font:15px/1.8 var(--serif);color:var(--ink);margin-top:10px}
+.studio-complete-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}.notebook-page .collection-toolbar{flex-wrap:wrap;gap:12px}
+.lesson-row.studio-row{background:#f7f4ec}.studio-tasks{display:flex;align-items:center;gap:6px;color:#9a5b2f!important}
+@media(max-width:600px){.studio-time{font-size:44px}.studio-question{font-size:20px}.studio-actions .primary-button,.studio-actions .secondary-button{width:100%}}
+
+/* Wrong answers: which words to check, and the learner's right to disagree */
+.drill-diff{font:16px var(--serif);color:#5d5a52;line-height:1.7}.drill-diff-label{font:12px 'DM Sans',sans-serif;color:#9b7f4f;margin-right:4px}
+.diff-wrong{background:#f3dfc9;color:#7a4a1f;border-radius:3px;padding:0 3px;text-decoration:underline wavy #c08a4f 1px;text-underline-offset:3px}
+.diff-missing{color:#b0692c;font-weight:700;margin:0 2px}
+.dispute-link{justify-self:start;margin-top:2px;font-size:12px}
+.drill-messages .drill-diff,.drill-messages .dispute-link{grid-column:1 / -1}
+.disputes{margin-top:40px}.dispute-list{display:grid;gap:12px;margin:14px 0 18px}
+.dispute-entry{border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;gap:4px}.dispute-entry p{margin:0}.dispute-prompt small{color:#8a8578}
+
+/* Longer texts: English and glosses open paragraph by paragraph */
+.reading-text{display:grid;gap:22px;margin:18px 0 30px}
+.reading-nl{display:flex;gap:12px;align-items:flex-start}.reading-nl p{margin:0;font:18px/1.7 var(--serif);color:var(--ink)}
+.glossed{text-decoration:underline dotted #9b7f4f 1.5px;text-underline-offset:4px}
+.reading-help{margin-top:6px;padding-left:12px;border-left:2px solid var(--sage)}.reading-en{margin:0;font-size:14px;color:#7b876e}
+.reading-glossary{margin:6px 0 0;font-size:13px;color:#7a5f2f;display:flex;flex-wrap:wrap;gap:4px 16px}.reading-glossary b{font:15px var(--serif);font-weight:500}
+.reading-locked{margin:6px 0 0;font-size:12px;color:var(--muted);font-style:italic}
+.reading-questions{font:22px var(--serif);margin:10px 0 6px}
+.page-glossary{margin-top:22px;padding-top:14px;border-top:1px solid #e8ecdf}.page-glossary .small-caps{flex-basis:100%;color:var(--muted)}

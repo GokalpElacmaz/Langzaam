@@ -645,6 +645,16 @@ export default [
 
   // ——— Read ———
   {
+    id: 'toen-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['toen-past', 'imperfect-weak', 'imperfect-strong', 'verb-final', 'separable-together', 'dat-clause', 'comparative', 'plural', 'als-inversion', 'perfect-zijn', 'dt-rule', 'present-regular', 'hij-het-things'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { nl: 'Vandaag woont Bram in Leuven, maar vroeger ___ hij in Oostende.', cue: 'wonen', answer: 'woonde' },
+      { nl: 'Lotte heeft vrijdag een examen. Op school in Antwerpen ___ zij elk jaar examens.', cue: 'hebben', en: 'Lotte has an exam on Friday. At school in Antwerp she had exams every year.', answer: 'had' },
+      { en: 'We didn’t go to the beach, because it was raining. (use want)', answer: 'Wij gingen niet naar het strand, want het regende.', accept: ['Wij zijn niet naar het strand gegaan, want het regende.'] },
+      { en: 'The train was cheaper than the car.', answer: 'De trein was goedkoper dan de auto.' },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Een oude foto', image: 'photo', grammar: ['toen-past', 'imperfect-weak', 'imperfect-strong', 'perfect-hebben', 'verb-final', 'v2-inversion', 'possessives', 'days-op-om', 'modals'],
     instruction: 'A Sunday in Gent. Read and listen to every line, then read it again without the English. Underline — in your head — every simple past.',
     lines: [
@@ -813,27 +823,9 @@ export default [
     explanation: 'Had jij, Vond opa, Was de trein: the past has no -t, so nothing drops. Stond er een boom: er follows the verb, as in Is er …? Wie stond er op de foto: wie usually takes a singular verb, even when the answer is two people (wie stonden er … is also heard, and accepted). Hoe oud was Bram toen: toen (then) stays in its place in the middle.',
   },
   {
-    type: 'drill', title: 'The whole lesson in one round', grammar: ['toen-past', 'imperfect-weak', 'imperfect-strong', 'verb-final', 'separable-together', 'dat-clause', 'comparative', 'plural', 'als-inversion', 'perfect-zijn', 'dt-rule', 'present-regular', 'hij-het-things'],
-    instruction: 'A final, demanding round: everything from this lesson, mixed with the fourteen before it. Type every answer.',
+    type: 'drill', title: 'The whole lesson in one round — dictation', grammar: ['toen-past', 'imperfect-weak', 'imperfect-strong', 'verb-final', 'separable-together', 'dat-clause', 'comparative', 'plural', 'als-inversion', 'perfect-zijn', 'dt-rule', 'present-regular', 'hij-het-things'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'Vandaag woont Bram in Leuven, maar vroeger ___ hij in Oostende.', cue: 'wonen', answer: 'woonde' },
-      { nl: 'Wij ___ elke dag in de zee.', cue: 'zwemmen', answer: 'zwommen' },
-      { image: 'photo', nl: 'Wat deed oma op het strand?', answer: 'Oma maakte een foto.', accept: ['Zij maakte een foto.', 'Oma nam een foto.', 'Zij nam een foto.'] },
-      { nl: 'Lotte heeft vrijdag een examen. Op school in Antwerpen ___ zij elk jaar examens.', cue: 'hebben', en: 'Lotte has an exam on Friday. At school in Antwerp she had exams every year.', answer: 'had' },
-      { nl: 'Lotte ___ de oude foto heel mooi.', cue: 'vinden', en: 'Lotte thinks the old photo is very beautiful. (present!)', answer: 'vindt' },
-      { en: 'When we arrived at the sea, grandpa was already waiting at the station.', answer: 'Toen wij aan zee aankwamen, wachtte opa al op het station.', accept: ['Toen we aan zee aankwamen, wachtte opa al op het station.', 'Toen wij aan de zee aankwamen, wachtte opa al op het station.'] },
-      { nl: 'Toen de trein ___, stond oma op het station.', cue: 'aankomen', answer: 'aankwam' },
-      { nl: 'Hij ___ het niet.', cue: 'weten', en: 'He didn’t know.', answer: 'wist' },
-      { nl: 'Lotte ___: “Waar is Tom?”', cue: 'vragen', en: 'Lotte asked: “Where is Tom?”', answer: 'vroeg' },
-      { en: 'We didn’t go to the beach, because it was raining. (use want)', answer: 'Wij gingen niet naar het strand, want het regende.', accept: ['Wij zijn niet naar het strand gegaan, want het regende.'] },
-      { nl: 'Ik ben vorige week naar zee gegaan.', task: 'Put it in the simple past', answer: 'Ik ging vorige week naar zee.' },
-      { nl: 'Ik was klein. Ik speelde elke dag op het strand.', task: 'Join with toen — toen-clause first', answer: 'Toen ik klein was, speelde ik elke dag op het strand.' },
-      { nl: 'Lotte kocht een boek.', task: 'Start with “een week geleden”', answer: 'Een week geleden kocht Lotte een boek.' },
-      { nl: 'Bram stond vroeg op.', task: 'Start with “Ik weet dat”', answer: 'Ik weet dat Bram vroeg opstond.' },
-      { en: 'The sea was colder than the sand.', answer: 'De zee was kouder dan het zand.' },
-      { en: 'The train was cheaper than the car.', answer: 'De trein was goedkoper dan de auto.' },
-      { en: 'Whenever it rained, we read a book.', answer: 'Als het regende, lazen wij een boek.', accept: ['Wij lazen een boek, als het regende.', 'Wanneer het regende, lazen wij een boek.', 'Wij lazen een boek, wanneer het regende.'] },
-      { en: 'Then grandma took a photo.', answer: 'Toen maakte oma een foto.', accept: ['Toen heeft oma een foto gemaakt.', 'Toen nam oma een foto.', 'Toen heeft oma een foto genomen.'] },
       { listen: 'Toen Bram klein was, ging hij in de vakantie met oma en opa naar zee.' },
     ],
   },

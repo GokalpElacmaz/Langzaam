@@ -4,6 +4,7 @@ import { answerFormat, splitDrillPages } from '../src/curriculum/drill-pages.js'
 import { lessonById, publishedLessons } from '../src/content.js';
 import { createInitialState, lessonPosition, recordEncounter, setLessonPosition, isAnswerCorrect } from '../src/learning.js';
 import firstLesson from '../src/curriculum/lessons/01-wat-is-dit.js';
+import fifthLesson from '../src/curriculum/lessons/05-ik-lees.js';
 
 test('every published drill page has one answer format', () => {
   for (const lesson of publishedLessons) for (const step of lesson.steps.filter(s => s.type === 'drill')) {
@@ -24,9 +25,9 @@ test('splitting pages preserves every authored answer, page ID and recall event 
       for (const [key, value] of Object.entries(original)) assert.deepEqual(item[key], value);
     }
   });
-  const moved = steps.find(step => step.id === 'wat-is-dit-35-dictation').items[0];
-  const state = recordEncounter(createInitialState(), ['vrouw'], true, 1, `passed:${moved.progressId}`);
-  assert.equal(recordEncounter(state, ['vrouw'], true, 2, 'passed:wat-is-dit-35:17'), state);
+  const moved = splitDrillPages(fifthLesson, 'ik-lees').find(step => step.id === 'ik-lees-08-gaps').items[0];
+  const state = recordEncounter(createInitialState(), ['thee'], true, 1, `passed:${moved.progressId}`);
+  assert.equal(recordEncounter(state, ['thee'], true, 2, 'passed:ik-lees-08:6'), state);
 });
 
 test('legacy bookmarks after a split resolve to the same authored page', () => {
@@ -45,10 +46,10 @@ test('legacy bookmarks after a split resolve to the same authored page', () => {
 
 test('a child can be referred to with a personal pronoun as well as generic het', () => {
   const items = lessonById['ik-ben'].steps.flatMap(step => step.items || []);
-  for (const prompt of ['Het kind is ziek. ___ is moe.', 'Het kind is lief.']) {
-    const item = items.find(item => item.nl === prompt && ['Het', 'Het is lief.'].includes(item.answer));
+  for (const prompt of ['Het kind is ziek. ___ is moe.', 'Het kind is moe.']) {
+    const item = items.find(item => item.nl === prompt && ['Het', 'Het is moe.'].includes(item.answer));
     for (const pronoun of ['Hij', 'Zij', 'Ze']) {
-      assert.ok(isAnswerCorrect(prompt.includes('___') ? pronoun : `${pronoun} is lief.`, item.answer, item.accept), prompt);
+      assert.ok(isAnswerCorrect(prompt.includes('___') ? pronoun : `${pronoun} is moe.`, item.answer, item.accept), prompt);
     }
   }
 });

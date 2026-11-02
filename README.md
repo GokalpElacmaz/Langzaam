@@ -1,32 +1,63 @@
 # Langzaam — a little Dutch, often.
 
 An illustrated Dutch textbook with explicit grammar, typed practice, recorded audio and spaced review.
-The available course currently has **106 lessons: 30 core grammar lessons and 76 vocabulary-practice lessons**.
+The available course currently has **218 teaching lessons: 42 core grammar lessons and 176 vocabulary-practice lessons**,
+plus **47 speaking and writing lessons** placed between them.
 The existing lesson contents are preserved. The book and journey group lessons under **A1, A2, B1 and B2**,
 while keeping the seven volumes, lesson IDs and saved progress. Volumes three and four (core lessons 19–30) are
-published at B1; volumes five and six (lessons 31–42) remain drafts.
+published at B1; volumes five and six (core lessons 31–42) are published at B2, with the one hundred B2
+vocabulary-practice lessons placed between them, nine after each grammar lesson.
 
 | Level | Cumulative vocabulary goal | Available lessons | New entries at this level | Cumulative coverage |
 | --- | ---: | ---: | ---: | ---: |
 | A1 | 500–1,000 | 28 | 510 | 510 |
 | A2 | 1,000–1,500 | 28 | 494 | 1,004 |
 | B1 | 2,000–2,500 | 50 | 1,001 | 2,005 |
-| B2 | 4,000–5,000 | 0 | 0 | 2,005 |
+| B2 | 4,000–5,000 | 112 | 2,263 | 4,268 |
 
 Goals include earlier levels. Inflections and revisited entries count once; coverage is vocabulary taught,
 not a claim that a learner has mastered it. A2 has reached its **1,000-entry minimum**, and B1 its **2,000-entry
-minimum**: twelve grammar lessons plus thirty-eight vocabulary-practice lessons placed between them.
+minimum**: twelve grammar lessons plus thirty-eight vocabulary-practice lessons placed between them. B2 has
+reached its **4,000-entry minimum** with twelve grammar lessons (31–42) and one hundred practice lessons. Every B2
+practice lesson also practises the grammar of the lesson before it: a reminder, two grammar items and two final-round items.
 
-New practice lessons aim for **20 words and 250 answers**, with **15–25 words and 245–300 answers**
-allowed for topic size, repetition and difficulty. All seventy-six practice lessons use 20 entries, 38 pages
-and 258 answers, with 1,520 vocabulary illustrations; each ends with a final challenge of eight whole-sentence
-tasks that mixes the new words with the grammar of the lesson it follows. B1 practice topics range from relationships, the bank, the coast and the
-farm to work, technology, health, the city, crime, history, the environment and the economy. See
+New practice lessons aim for **20 words and 225 answers**, with **15–25 words and 215–300 answers**
+allowed for topic size, repetition and difficulty. All 176 practice lessons use 20 entries. A1/A2 lessons have
+38 pages and 224 answers; from B1 on there is no pointing by reading, no sentence choice and no word tiles (the
+first example sentences are typed instead), Combine and Write change their page order from lesson to lesson, and
+lessons have 33 pages and 219–221 answers, with 3,520 vocabulary illustrations. They follow the shape of core lesson 10 (*vandaag*):
+Words → Grammar → Combine → Read → Write, getting harder towards the end. Every word has three example
+sentences: a short one to meet it, a second for gaps and translation, and a longer third one that combines earlier
+grammar. Each lesson ends with a final challenge of eight whole-sentence tasks and one long dictation
+(the easier gaps, rewrites and translations that used to follow it were removed, as was the dictation of the story). No sentence is spoken more than
+four times in a practice lesson. B1 practice topics range from relationships, the bank, the coast and the
+farm to work, technology, health, the city, crime, history, the environment and the economy. B2 practice topics
+so far: space, personality, medicine, communication, architecture, traditions, social media, justice and rights,
+natural disasters, buying a house, the press, wildlife, mental health, religion, modern families, migration,
+the First World War, literature, science, anatomy, online fraud, energy, finer emotions, adventure travel,
+cycling, the climate, film-making, farming, Belgian paperwork, the mind, working life, insurance, art, university, raising children, growing old,
+language, the garage, photography, giving opinions, maths, insects, the building site, sewing, computers, missing
+everyday words, birds, the theatre, baking, sleep, fire and emergencies, games, the dentist and optician, the
+hairdresser, pets, the factory, the railway, consumer rights, travel abroad, mobility, weather, running a business,
+geology, care, neighbours, clubs, wages, fitness, teaching, the emergency room, ethics, gestures and sounds, cooking,
+laundry, the vegetable garden, tests and marking, and a long physics and maths series: forces and motion, electricity
+and magnetism, light and sound, heat, geometry, arithmetic and algebra, statistics and chance, chemistry, atoms,
+calculus, programming, engineering, vectors, optics, measuring, forces and machines, biology, logic and sets, liquids,
+electronics, sequences and complex numbers, modern physics, materials and describing graphs. See
 [the expansion checkpoint](docs/CURRICULUM-EXPANSION.md).
 
 Every core lesson ends with its hardest work, modelled on app lesson 10 (*Vandaag*): a dictation of real sentences,
 a translation round that mixes the lesson with earlier grammar, an arrange page with deliberate traps and a final
 round of whole-sentence tasks, a picture question and a long listening item. `tests/lesson-endings.test.js` enforces it.
+
+## Speaking and writing
+
+Every few lessons a short **speaking and writing lesson** asks you to use what you know: describe the objects
+around you, your day, a trip, a dilemma, a graph, or explain a physics idea to a pupil. Each one has a speaking
+task with a timer and an optional recording, and a writing task with a word target, a few example sentences and a
+checklist. Nothing is marked: recordings and texts are saved in **Your notebook** (in this browser, via
+IndexedDB `langzaam-notebook`), so you can listen back, rewrite, download and compare later versions. The lessons
+live in `src/curriculum/studio.js` and are placed after an anchor lesson; they never change vocabulary counts.
 
 ## Open locally
 
@@ -50,8 +81,11 @@ Each lesson moves through **Words → Grammar → Combine → Read → Write**:
 - **Write**: dictation, translation from English, and final review pages grouped by answer format.
 
 Most answers are typed, and the share rises from 60% in lesson 1 to 80–90% later. Capitals and punctuation
-never matter; spelling and word order always do. jij/je, zij/ze and wij/we are interchangeable. After a
-mistake you can reveal the answers, but you then type them in yourself.
+never matter; spelling does. jij/je, zij/ze and wij/we are interchangeable as the subject, two verbs at the end
+of a dependent clause may come in either order, and a translation may put its time phrase in front or after the
+verb. A wrong answer marks the words to check. After a mistake you can reveal the answers, but you then type them
+in yourself; if you are sure your answer is right, “I think my answer is correct” counts it and lists it in your
+notebook for review.
 
 All drill pages use one answer format at a time: missing words, complete sentences, word recall/translation, conjugation, or dictation.
 Vocabulary gaps include the missing noun's article: `___ is klein.` expects `Het balkon`. The prompt must

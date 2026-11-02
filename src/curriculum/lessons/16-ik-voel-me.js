@@ -736,6 +736,15 @@ export default [
 
   // ——— Read ———
   {
+    id: 'ik-voel-me-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['reflexive', 'dit-is', 'geen', 'als-inversion', 'want-omdat', 'er-is-zijn', 'hij-het-things', 'numbers', 'imperative', 'pijn-hebben', 'present-regular', 'inversion', 'verb-final', 'perfect-hebben', 'separable', 'imperfect-weak', 'comparative', 'plural', 'geen-niet'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { en: 'The exam was not easy, but Lotte feels better now.', answer: 'Het examen was niet makkelijk, maar Lotte voelt zich nu beter.', accept: ['Het examen was niet makkelijk, maar nu voelt Lotte zich beter.'] },
+      { nl: 'Bram voelt zich beter.', task: 'Start with “donderdag”', answer: 'Donderdag voelt Bram zich beter.' },
+      { en: 'I can’t go out, because I don’t feel well. (use omdat)', answer: 'Ik kan niet uitgaan, omdat ik me niet goed voel.' },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'Donderdag', image: 'doctor', grammar: ['reflexive', 'imperative', 'pijn-hebben', 'toen-past', 'imperfect-weak', 'imperfect-strong', 'want-omdat', 'verb-final', 'separable', 'clock-time'],
     instruction: 'The day before Lotte’s exam. Read and listen to every line, then read it again without the English. Find every reflexive pronoun and every imperative.',
     lines: [
@@ -829,30 +838,9 @@ export default [
     explanation: 'Hoe voel jij je — two you’s: the subject and the pronoun. Herinneren jullie je: jullie takes je. Ik heb me gehaast: hebben, never zijn.',
   },
   {
-    type: 'drill', title: 'Everything in one round', grammar: ['reflexive', 'dit-is', 'geen', 'als-inversion', 'want-omdat', 'er-is-zijn', 'hij-het-things', 'numbers', 'imperative', 'pijn-hebben', 'present-regular', 'inversion', 'verb-final', 'perfect-hebben', 'separable', 'imperfect-weak', 'comparative', 'plural', 'geen-niet'],
-    instruction: 'A final, demanding round: everything from lesson 1 to lesson 16, mixed. Type every answer. No hints beyond the task.',
+    type: 'drill', title: 'Everything in one round — dictation', grammar: ['reflexive', 'dit-is', 'geen', 'als-inversion', 'want-omdat', 'er-is-zijn', 'hij-het-things', 'numbers', 'imperative', 'pijn-hebben', 'present-regular', 'inversion', 'verb-final', 'perfect-hebben', 'separable', 'imperfect-weak', 'comparative', 'plural', 'geen-niet'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: 'Wij ___ ons niet goed.', cue: 'voelen', answer: 'voelen' },
-      { nl: 'Hij ___ zich.', cue: 'haasten', answer: 'haast' },
-      { nl: '___ jij je oma nog?', cue: 'herinneren', answer: 'Herinner' },
-      { nl: 'Jullie voelen ___ al beter.', answer: 'je' },
-      { en: 'When Bram was ill, he took a medicine and stayed in bed.', answer: 'Toen Bram ziek was, nam hij een medicijn en bleef hij in bed.', accept: ['Toen Bram ziek was, nam hij een medicijn en bleef in bed.'] },
-      { en: 'The exam was not easy, but Lotte feels better now.', answer: 'Het examen was niet makkelijk, maar Lotte voelt zich nu beter.', accept: ['Het examen was niet makkelijk, maar nu voelt Lotte zich beter.'] },
-      { nl: 'Ik heb ___ koorts meer.', answer: 'geen' },
-      { nl: 'Jij neemt dit medicijn.', task: 'Make it an order', answer: 'Neem dit medicijn.' },
-      { nl: 'Jij staat vroeg op.', task: 'Make it an order', answer: 'Sta vroeg op.' },
-      { nl: 'Jij haast je.', task: 'Make it a negative order', answer: 'Haast je niet.' },
-      { nl: 'Ik haast me.', task: 'Put it in the perfect', answer: 'Ik heb me gehaast.' },
-      { nl: 'Bram voelt zich ziek.', task: 'Put it in the simple past', answer: 'Bram voelde zich ziek.' },
-      { nl: 'Lotte voelt zich niet goed, want zij heeft lang geleerd.', task: 'Replace want with omdat', answer: 'Lotte voelt zich niet goed, omdat zij lang geleerd heeft.', accept: ['Lotte voelt zich niet goed, omdat zij lang heeft geleerd.'] },
-      { nl: 'Bram voelt zich beter.', task: 'Start with “donderdag”', answer: 'Donderdag voelt Bram zich beter.' },
-      { en: 'I have a headache.', answer: 'Ik heb hoofdpijn.' },
-      { en: 'I can’t go out, because I don’t feel well. (use omdat)', answer: 'Ik kan niet uitgaan, omdat ik me niet goed voel.' },
-      { en: 'Do you still remember your grandmother? Yes, I remember her very well. (one person)', answer: 'Herinner jij je je oma nog? Ja, ik herinner me mijn oma heel goed.', accept: ['Herinner je je je oma nog? Ja, ik herinner me mijn oma heel goed.', 'Herinner jij je jouw oma nog? Ja, ik herinner me mijn oma heel goed.'] },
-      { image: 'medicine', nl: 'Wat is dit?', answer: 'Dit is een medicijn.', accept: ['Dit is het medicijn.'] },
-      { en: 'Do you feel better?', answer: 'Voel jij je beter?' },
-      { nl: 'Er ___ twee dokters in onze straat.', cue: 'zijn', answer: 'zijn' },
-      { nl: 'Waar is mijn sleutel? ___ zit in mijn tas.', cue: 'hij / het', answer: 'Hij' },
       { listen: 'Als je koorts hebt, moet je thuisblijven en veel water drinken.', accept: ['Als je koorts hebt, moet je thuis blijven en veel water drinken.'] },
     ],
   },

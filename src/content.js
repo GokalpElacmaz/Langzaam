@@ -14,6 +14,9 @@ import { practiceModules } from './curriculum/practice/index.js';
 import { buildPracticeLesson } from './curriculum/practice/build-lesson.js';
 import { addCoreFinalChallenges } from './curriculum/final-challenges.js';
 import { splitDrillPages } from './curriculum/drill-pages.js';
+import { addFlemishPages, flemishPages } from './curriculum/flemish.js';
+import { addPilotPages } from './curriculum/pilot.js';
+import { buildStudioPages, studioMinutes } from './curriculum/studio.js';
 import lesson1 from './curriculum/lessons/01-wat-is-dit.js';
 import lesson2 from './curriculum/lessons/02-ik-ben.js';
 import lesson3 from './curriculum/lessons/03-ik-woon.js';
@@ -131,8 +134,10 @@ export function stepTexts(step) {
   if (step.nl) spoken.push(step.nl);
   for (const card of step.cards || []) { if (card.term) spoken.push(card.term); spoken.push(card.nl); }
   for (const line of step.lines || []) spoken.push(line.nl);
+  for (const paragraph of step.paragraphs || []) spoken.push(paragraph.nl);
   for (const row of (step.tables || []).flatMap((table) => table.rows)) spoken.push(row.nl);
   for (const example of step.examples || []) spoken.push(example.nl);
+  for (const hint of step.hints || []) spoken.push(hint.nl);
   for (const choice of step.type === 'picture' ? step.choices : []) spoken.push(choice.nl);
   checked.push(...(step.distractors || []), ...(step.type === 'arrange' ? step.accept || [] : []));
   for (const item of step.items || []) {
@@ -144,18 +149,24 @@ export function stepTexts(step) {
 
 export const lessons = lessonPlan.map((plan, lessonIndex) => {
   const module = practiceModules.find((item) => item.id === plan.id);
-  const pages = module ? buildPracticeLesson(module, plan.reviewWordIds.map((id) => wordById[id])) : addCoreFinalChallenges(authored[plan.id] || [], plan);
+  const studio = plan.track === 'studio';
+  const sounds = plan.track === 'sounds';
+  const pages = studio ? buildStudioPages(plan) : sounds ? plan.pages
+    : addPilotPages(module ? buildPracticeLesson(module, plan.reviewWordIds.map((id) => wordById[id])) : addFlemishPages(addCoreFinalChallenges(authored[plan.id] || [], plan), plan.id), plan.id);
   const steps = splitDrillPages(pages, plan.id).map((step) => {
     const texts = stepTexts(step);
     return { ...step, wordIds: wordsIn(...texts.spoken, ...texts.checked) };
   });
-  const answers = steps.reduce((sum, step) => sum + (step.type === 'drill' ? step.items.length : ['picture', 'arrange'].includes(step.type) ? 1 : 0), 0);
-  return { ...plan, level: levelForVolume(plan.volume), number: lessonIndex + 1, newWordIds: plan.introducedWordIds, steps, answers, available: plan.status === 'published' && steps.length >= 30 && steps.at(-1)?.type === 'complete', minutes: Math.round(answers * 0.3 + steps.length * 0.4) };
+  const answers = steps.reduce((sum, step) => sum + (['drill', 'reading'].includes(step.type) ? step.items.length : ['picture', 'arrange'].includes(step.type) ? 1 : 0), 0);
+  const complete = steps.at(-1)?.type === 'complete' && (studio || sounds || steps.length >= 30);
+  return { ...plan, level: levelForVolume(plan.volume), number: lessonIndex + 1, newWordIds: plan.introducedWordIds, steps, answers, available: plan.status === 'published' && complete, minutes: studio ? studioMinutes(plan) : Math.round(answers * 0.3 + steps.length * 0.4) };
 });
 export const lessonById = Object.fromEntries(lessons.map((lesson) => [lesson.id, lesson]));
 export const publishedLessons = lessons.filter((lesson) => lesson.available);
+/** Lessons that teach vocabulary and grammar; speaking and writing lessons are counted apart. */
+const teachingLessons = publishedLessons.filter((lesson) => !['studio', 'sounds'].includes(lesson.track));
 export const volumeCoverage = volumes.map((volume, index) => {
-  const available = publishedLessons.filter((lesson) => lesson.volume === index);
+  const available = teachingLessons.filter((lesson) => lesson.volume === index);
   const introduced = new Set(available.flatMap((lesson) => lesson.newWordIds));
   const cumulative = new Set(publishedLessons.filter((lesson) => lesson.volume <= index).flatMap((lesson) => lesson.newWordIds));
   return { lessons: available.length, words: introduced.size, cumulative: cumulative.size };
@@ -163,7 +174,7 @@ export const volumeCoverage = volumes.map((volume, index) => {
 
 /** Published coverage is separate from a learner's recall and from unfinished drafts. */
 export const levelCoverage = courseLevels.map((level, index) => {
-  const available = publishedLessons.filter(lesson => lesson.level === level.id);
+  const available = teachingLessons.filter(lesson => lesson.level === level.id);
   const earlierLevels = new Set(courseLevels.slice(0, index + 1).map(item => item.id));
   const cumulative = new Set(publishedLessons.filter(lesson => earlierLevels.has(lesson.level)).flatMap(lesson => lesson.newWordIds)).size;
   return { ...level, lessons: available.length, words: new Set(available.flatMap(lesson => lesson.newWordIds)).size,
@@ -184,9 +195,13 @@ export function allowedForms(lessonIndex) {
   return known;
 }
 
-/** The voice for a text: the speaker's own voice in a dialogue, otherwise a stable pick from the text. */
+// Spoken Flemish must sound Flemish: everything on those pages is read by the Belgian voice.
+const flemishTexts = new Set(Object.values(flemishPages).flat().flatMap((page) => stepTexts(page).spoken).map((text) => text.trim()));
+
+/** The voice for a text: the speaker's own voice in a dialogue, the Belgian voice for spoken Flemish, otherwise a stable pick from the text. */
 export function voiceFor(text, speaker) {
   if (speaker && speakerVoices[speaker]) return speakerVoices[speaker];
+  if (flemishTexts.has(stripMarkup(text).trim())) return 'ellen';
   const ids = Object.keys(voices);
   const hash = [...String(text)].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 11);
   return ids[hash % ids.length];

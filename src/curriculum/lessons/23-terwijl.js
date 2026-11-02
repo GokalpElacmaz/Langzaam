@@ -484,6 +484,13 @@ export default [
 
   // ——— Read ———
   {
+    id: 'terwijl-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['time-conjunctions', 'hoewel-zodat', 'of-whether', 'verb-final', 'als-inversion', 'perfect-zijn', 'separable', 'verb-preposition', 'er-preposition', 'waar-preposition', 'object-pronouns', 'position-verbs', 'numbers-big', 'dates', 'relative-clause'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { nl: 'Zij werken samen, ___ het sneller gaat.', en: 'so that', answer: 'zodat' },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'De deadline', image: 'students-group', grammar: ['time-conjunctions', 'hoewel-zodat', 'of-whether', 'separable', 'perfect-hebben', 'verb-preposition', 'er-preposition'],
     instruction: 'One busy week, from the first meeting to the party. Read and listen to every line, then read it again without the English. Find every word that joins two sentences.',
     lines: [
@@ -588,25 +595,9 @@ export default [
     nl: 'Hoewel het regent, loopt Bram naar het station.', en: 'Although it is raining, Bram walks to the station.', image: 'rain', distractors: ['maar', 'dus'],
   },
   {
-    type: 'drill', title: 'The whole course in one round', grammar: ['time-conjunctions', 'hoewel-zodat', 'of-whether', 'verb-final', 'als-inversion', 'perfect-zijn', 'separable', 'verb-preposition', 'er-preposition', 'waar-preposition', 'object-pronouns', 'position-verbs', 'numbers-big', 'dates', 'relative-clause'],
-    instruction: 'A final, demanding round: this lesson and everything before it, mixed. Type every answer — most of them are whole sentences.',
+    type: 'drill', title: 'The whole course in one round — dictation', grammar: ['time-conjunctions', 'hoewel-zodat', 'of-whether', 'verb-final', 'als-inversion', 'perfect-zijn', 'separable', 'verb-preposition', 'er-preposition', 'waar-preposition', 'object-pronouns', 'position-verbs', 'numbers-big', 'dates', 'relative-clause'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: '___ Lotte studeert, kookt Bram.', en: 'While', answer: 'Terwijl' },
-      { nl: 'Zij werken samen, ___ het sneller gaat.', en: 'so that', answer: 'zodat' },
-      { nl: 'Ik weet niet ___ hij komt.', en: 'whether', answer: 'of' },
-      { nl: 'De les is om vier uur ___.', cue: 'eindigen', answer: 'geëindigd' },
-      { image: 'students-group', nl: 'Wat doet Lotte met de groep?', answer: 'Lotte werkt met de groep aan een project.', accept: ['Zij werkt met de groep aan een project.', 'Lotte werkt aan een project.', 'Zij werkt aan een project.'] },
-      { nl: 'De les begint. Wij drinken koffie.', task: 'Join: start with “Voordat”', answer: 'Voordat de les begint, drinken wij koffie.' },
-      { nl: 'Het verslag is klaar. Wij vieren het.', task: 'Join: start with “Zodra”', answer: 'Zodra het verslag klaar is, vieren wij het.' },
-      { nl: 'Het regent. Bram loopt naar het station.', task: 'Join: start with “Hoewel”', answer: 'Hoewel het regent, loopt Bram naar het station.' },
-      { nl: 'Bram heeft geen fiets. Hij loopt.', task: 'Join with daarom', answer: 'Bram heeft geen fiets. Daarom loopt hij.', accept: ['Bram heeft geen fiets, daarom loopt hij.'] },
-      { nl: 'Heeft Pieter tijd?', task: 'Start with “Lotte vraagt of”', answer: 'Lotte vraagt of Pieter tijd heeft.' },
-      { nl: 'Zij hebben gegeten. Zij gaan uit.', task: 'Join: start with “Nadat”', answer: 'Nadat zij gegeten hebben, gaan zij uit.', accept: ['Nadat zij hebben gegeten, gaan zij uit.'] },
-      { en: 'Since Tom has lived in Leuven, he has more time for music.', answer: 'Sinds Tom in Leuven woont, heeft hij meer tijd voor muziek.' },
-      { en: 'While they work, Max is lying under the table and waiting for food.', answer: 'Terwijl zij werken, ligt Max onder de tafel en wacht hij op eten.', accept: ['Terwijl zij werken, ligt Max onder de tafel en wacht op eten.', 'Terwijl ze werken, ligt Max onder de tafel en wacht hij op eten.'] },
-      { en: 'The deadline is on the fifteenth of May, so we must hurry.', answer: 'De deadline is op vijftien mei, dus wij moeten ons haasten.', accept: ['De deadline is op vijftien mei, dus we moeten ons haasten.'] },
-      { en: 'Lotte gives him the report before she goes to sleep.', answer: 'Lotte geeft hem het verslag, voordat zij gaat slapen.', accept: ['Lotte geeft hem het verslag, voordat ze gaat slapen.'] },
-      { en: 'What are they talking about? About the report that Ines has written.', answer: 'Waar praten zij over? Over het verslag dat Ines geschreven heeft.', accept: ['Waarover praten zij? Over het verslag dat Ines geschreven heeft.', 'Waar praten ze over? Over het verslag dat Ines heeft geschreven.', 'Waar praten zij over? Over het verslag dat Ines heeft geschreven.'] },
       { listen: 'Hoewel het laat is, werken zij nog, zodat het verslag morgen voor de deadline klaar is.' },
     ],
   },

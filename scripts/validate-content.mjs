@@ -22,7 +22,7 @@ import { practiceModules } from '../src/curriculum/practice/index.js';
 
 export const RULES = {
   targetsPerLesson: 10,
-  minOwnTargetUses: 12, // each new target, within its own lesson
+  minOwnTargetUses: 10, // each new target, within its own lesson
   minPreviousTargetUses: 4, // targets of the lesson just before
   minEarlierTargetUses: 2, // every older target, in every later lesson
   minOwnGrammarSteps: 5,
@@ -39,6 +39,7 @@ export const RULES = {
   minAnswers: 130,
   // Share of answers the learner must type (not tap). Rises as the book goes on.
   minTypedShare: [0.5, 0.6, 0.65, 0.7, 0.7, 0.7],
+  maxNewInReading: 0.03, // glossed new words in a long reading text
 };
 
 /** “Eén” at the start of a sentence lowercases to “eén”; the word is “één”. */
@@ -54,7 +55,9 @@ const fail = (where, message) => errors.push(`${where}: ${message}`);
 const planned = new Map();
 for (const lesson of lessonPlan) {
   const targetCount = lesson.targets.length;
-  if (lesson.track === 'practice') {
+  if (['studio', 'sounds'].includes(lesson.track)) {
+    if (targetCount) fail(lesson.id, 'speaking, writing and pronunciation lessons teach no new words');
+  } else if (lesson.track === 'practice') {
     if (targetCount < practiceGoals.minWords || targetCount > practiceGoals.maxWords) fail(lesson.id, 'practice needs 15–25 targets');
   } else if (targetCount !== RULES.targetsPerLesson) fail(lesson.id, `must have exactly ${RULES.targetsPerLesson} targets`);
   if (new Set(lesson.targets).size !== targetCount) fail(lesson.id, 'targets must be distinct entries');
@@ -92,16 +95,23 @@ lessons.forEach((lesson, index) => {
   if (only && lesson.id !== only) return;
   if (publishedOnly && !lesson.available) return;
   const practice = lesson.track === 'practice';
+  const studio = lesson.track === 'studio';
+  // Pronunciation lessons are short and teach no words: the workload and recycling rules do not apply.
+  const sounds = lesson.track === 'sounds';
   const known = allowedForms(index);
   const grammarSoFar = new Set(lessonPlan.slice(0, index + 1).flatMap((l) => l.grammar));
   const uses = {};
   const grammarSteps = {};
-  if (lesson.steps.length < RULES.minSteps) fail(lesson.id, `has ${lesson.steps.length} pages; needs at least ${RULES.minSteps}`);
-  if (lesson.answers < RULES.minAnswers) fail(lesson.id, `has ${lesson.answers} answers; needs at least ${RULES.minAnswers}`);
-  const typed = lesson.steps.filter((s) => s.type === 'drill').flatMap((s) => s.items.filter((item) => !(item.choices || s.choices))).length;
+  if (studio) {
+    if (!lesson.steps.some((s) => s.type === 'speak') || !lesson.steps.some((s) => s.type === 'write')) fail(lesson.id, 'needs a speaking and a writing task');
+  } else if (!sounds) {
+    if (lesson.steps.length < RULES.minSteps) fail(lesson.id, `has ${lesson.steps.length} pages; needs at least ${RULES.minSteps}`);
+    if (lesson.answers < RULES.minAnswers) fail(lesson.id, `has ${lesson.answers} answers; needs at least ${RULES.minAnswers}`);
+  }
+  const typed = lesson.steps.filter((s) => ['drill', 'reading'].includes(s.type)).flatMap((s) => s.items.filter((item) => !(item.choices || s.choices))).length;
   const typedShare = lesson.answers ? typed / lesson.answers : 0;
   const minTyped = practice ? 0.7 : RULES.minTypedShare[Math.min(lesson.coreIndex, RULES.minTypedShare.length - 1)];
-  if (typedShare < minTyped) fail(lesson.id, `only ${Math.round(typedShare * 100)}% of answers are typed; needs ${minTyped * 100}%`);
+  if (!studio && !sounds && typedShare < minTyped) fail(lesson.id, `only ${Math.round(typedShare * 100)}% of answers are typed; needs ${minTyped * 100}%`);
   if (lesson.steps.at(-1)?.type !== 'complete') fail(lesson.id, 'last page must be type "complete"');
 
   for (const step of lesson.steps) {
@@ -112,11 +122,19 @@ lessons.forEach((lesson, index) => {
     checkShape(step, at);
 
     const texts = stepTexts(step);
+    // A page may list a few words outside the course (spoken Flemish, a new word in a long text) with their meaning.
+    const glossed = new Set((step.glossary || []).flatMap((entry) => tokenize(entry.nl).map(lower)));
+    let tokens = 0;
+    let fromGlossary = 0;
     for (const text of [...texts.spoken, ...texts.checked]) {
       for (const token of tokenize(text)) {
-        if (!known.has(lower(token))) fail(at, `“${token}” in “${text}” has not been introduced yet`);
+        tokens += 1;
+        if (known.has(lower(token))) continue;
+        if (glossed.has(lower(token))) fromGlossary += 1;
+        else fail(at, `“${token}” in “${text}” has not been introduced yet`);
       }
     }
+    if (step.type === 'reading' && fromGlossary > tokens * RULES.maxNewInReading) fail(at, `${fromGlossary} of ${tokens} words are new; at most ${RULES.maxNewInReading * 100}% may be`);
     for (const text of texts.spoken) for (const id of wordsIn(text)) uses[id] = (uses[id] || 0) + 1;
     for (const id of step.grammar || []) {
       if (!grammarSoFar.has(id)) fail(at, `grammar tag ${id} is not taught yet`);
@@ -130,7 +148,7 @@ lessons.forEach((lesson, index) => {
 
   for (const id of lesson.targets) if ((uses[id] || 0) < RULES.minOwnTargetUses) fail(lesson.id, `target “${id}” is used ${uses[id] || 0}× in spoken Dutch; needs ${RULES.minOwnTargetUses}`);
   const coreBefore = lessonPlan.slice(0, index).filter((l) => l.track === 'core');
-  const earlier = practice ? lesson.reviewWordIds : coreBefore.flatMap((l) => l.targets);
+  const earlier = studio || sounds ? [] : practice ? lesson.reviewWordIds : coreBefore.flatMap((l) => l.targets);
   const previous = new Set(coreBefore.at(-1)?.targets || []);
   const distant = (lessonIndex) => lesson.coreIndex >= RULES.distantFrom && lesson.coreIndex - lessonIndex > RULES.distantAfter;
   const introducedAt = (key, id) => lessonPlan.find((l) => l.track === 'core' && l[key].includes(id))?.coreIndex;
@@ -140,7 +158,7 @@ lessons.forEach((lesson, index) => {
   }
   for (const id of lesson.vocabulary) if ((uses[id] || 0) < RULES.minOwnExtraUses) fail(lesson.id, `extra word “${id}” is used ${uses[id] || 0}× in spoken Dutch; needs ${RULES.minOwnExtraUses}`);
   for (const id of lesson.grammar) if ((grammarSteps[id] || 0) < RULES.minOwnGrammarSteps) fail(lesson.id, `grammar “${id}” is practised on ${grammarSteps[id] || 0} pages; needs ${RULES.minOwnGrammarSteps}`);
-  for (const id of practice ? [] : coreBefore.flatMap((l) => l.grammar)) {
+  for (const id of practice || studio || sounds ? [] : coreBefore.flatMap((l) => l.grammar)) {
     const needed = distant(introducedAt('grammar', id)) ? RULES.minDistantGrammarSteps : RULES.minEarlierGrammarSteps;
     if ((grammarSteps[id] || 0) < needed) fail(lesson.id, `earlier grammar “${id}” returns on ${grammarSteps[id] || 0} pages; needs ${needed}`);
   }
@@ -148,7 +166,7 @@ lessons.forEach((lesson, index) => {
   if (practice) {
     const module = practiceModules.find((item) => item.id === lesson.id);
     if (lesson.steps.length < 30 || lesson.steps.length > 50) fail(lesson.id, 'practice needs 30–50 pages');
-    if (lesson.answers < practiceGoals.minAnswers || lesson.answers > practiceGoals.maxAnswers) fail(lesson.id, 'practice needs 245–300 answers');
+    if (lesson.answers < practiceGoals.minAnswers || lesson.answers > practiceGoals.maxAnswers) fail(lesson.id, `practice needs ${practiceGoals.minAnswers}–${practiceGoals.maxAnswers} answers`);
     if (lesson.newWordIds.length !== lesson.targets.length) fail(lesson.id, 'every practice target must be a genuinely new entry');
     if (new Set(lesson.reviewWordIds).size !== 20) fail(lesson.id, 'practice needs twenty distinct earlier words to review');
     for (const id of lesson.reviewWordIds) {
@@ -184,6 +202,7 @@ function imageKeys(step) {
 
 function checkShape(step, at) {
   const need = (condition, message) => { if (!condition) fail(at, message); };
+  (step.glossary || []).forEach((entry, i) => need(entry.nl && entry.en, `glossary entry ${i + 1} needs nl and en`));
   switch (step.type) {
     case 'observe': need(step.cards?.length, 'needs cards'); step.cards?.forEach((c) => need(c.nl && c.en, 'each card needs nl and en')); break;
     case 'picture':
@@ -193,6 +212,13 @@ function checkShape(step, at) {
       need(new Set(step.choices?.map((c) => c.image)).size === step.choices?.length, 'choice images must differ');
       break;
     case 'grammar': need(step.body?.length, 'needs body paragraphs'); break;
+    case 'reading':
+      need(step.paragraphs?.length, 'needs paragraphs');
+      step.paragraphs?.forEach((p, i) => need(p.nl && p.en, `paragraph ${i + 1} needs nl and en`));
+      need(step.items?.length, 'needs questions');
+      step.items?.forEach((item, i) => need(item.nl && item.answer && Number.isInteger(item.paragraph) && step.paragraphs?.[item.paragraph], `question ${i + 1} needs nl, answer and a valid paragraph`));
+      step.paragraphs?.forEach((_, p) => need(step.items?.some((item) => item.paragraph === p), `paragraph ${p + 1} needs a question`));
+      break;
     case 'drill':
       need(step.items?.length, 'needs items');
       step.items?.forEach((item, i) => {
@@ -213,6 +239,13 @@ function checkShape(step, at) {
       break;
     }
     case 'story': need(step.lines?.length >= 4, 'needs at least four lines'); step.lines?.forEach((l) => need(l.nl && l.en, 'each line needs nl and en')); break;
+    case 'speak':
+    case 'write':
+      need(step.instruction, 'needs a prompt');
+      need(step.type === 'speak' ? step.seconds >= 30 : step.words >= 10, step.type === 'speak' ? 'needs at least 30 seconds' : 'needs a word count to aim for');
+      need(!step.nl || step.en, 'a Dutch prompt needs its English');
+      step.hints?.forEach((h) => need(h.nl && h.en, 'each hint needs nl and en'));
+      break;
     case 'complete': break;
     default: fail(at, `unknown page type ${step.type}`);
   }

@@ -612,6 +612,18 @@ export default [
 
   // ——— Read ———
   {
+    id: 'op-maandag-earlier', type: 'drill', title: 'Earlier lessons, mixed', grammar: ['de-het', 'dit-is', 'hij-het-things', 'present-regular', 'dt-rule', 'v2-inversion', 'question-word', 'geen-niet', 'modals', 'infinitive-end', 'plural', 'possessives', 'wie-hoe', 'er-is-zijn', 'adverb-position', 'clock-time', 'days-op-om'],
+    instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
+    items: [
+      { nl: 'Op dinsdag drinkt Lotte om acht uur thee.', task: 'Make it negative', answer: 'Op dinsdag drinkt Lotte om acht uur geen thee.' },
+      { nl: 'De sleutel zit in de deur.', task: 'Replace “de sleutel” with a pronoun', answer: 'Hij zit in de deur.' },
+      { en: 'Where does your brother live, Lotte?', answer: 'Waar woont jouw broer, Lotte?', accept: ['Waar woont je broer, Lotte?'] },
+      { en: 'His name is Max, and he is a sweet dog.', answer: 'Zijn naam is Max, en hij is een lieve hond.', accept: ['Hij heet Max, en hij is een lieve hond.'] },
+      { en: 'There are four chairs in the kitchen.', answer: 'Er zijn vier stoelen in de keuken.', accept: ['In de keuken zijn er vier stoelen.', 'In de keuken zijn vier stoelen.'] },
+      { en: 'Can you (plural) speak Dutch well?', answer: 'Kunnen jullie goed Nederlands spreken?', accept: ['Spreken jullie goed Nederlands?'] },
+    ],
+  },
+  {
     part: 'Read', type: 'story', title: 'De week plannen', image: 'kitchen', grammar: ['days-op-om', 'clock-time', 'v2-inversion', 'modals', 'possessives', 'time-place'],
     instruction: 'Friday in the kitchen: Bram and Lotte plan the weekend and the week. Read and listen to every line, then read it again without the English. Note every time and every day — you will need them.',
     lines: [
@@ -701,24 +713,9 @@ export default [
     nl: 'Lotte leert elke dag vier uur.', en: 'Lotte studies four hours every day.', image: 'woman-studying', distractors: ['om', 'elk'],
   },
   {
-    type: 'drill', title: 'The whole course in one round', grammar: ['de-het', 'dit-is', 'hij-het-things', 'present-regular', 'dt-rule', 'v2-inversion', 'question-word', 'geen-niet', 'modals', 'infinitive-end', 'plural', 'possessives', 'wie-hoe', 'er-is-zijn', 'adverb-position', 'clock-time', 'days-op-om'],
-    instruction: 'A final, demanding round: everything from lesson 1 to this one, mixed. Type every answer.',
+    type: 'drill', title: 'The whole course in one round — dictation', grammar: ['de-het', 'dit-is', 'hij-het-things', 'present-regular', 'dt-rule', 'v2-inversion', 'question-word', 'geen-niet', 'modals', 'infinitive-end', 'plural', 'possessives', 'wie-hoe', 'er-is-zijn', 'adverb-position', 'clock-time', 'days-op-om'],
+    instruction: 'Listen and type exactly what you hear. Replay as often as you like.',
     items: [
-      { nl: '___ jaar', cue: 'elk / elke', answer: 'elk' },
-      { en: '12:30', answer: 'half één' },
-      { nl: 'Op vrijdag ___ jij thuis.', cue: 'werken', answer: 'werk' },
-      { nl: 'Op zaterdag ___ Lotte met de fiets.', cue: 'rijden', answer: 'rijdt' },
-      { nl: 'Bram gaat naar Gent.', task: 'Add “op zondag” and start with it', answer: 'Op zondag gaat Bram naar Gent.' },
-      { nl: 'Wij gaan om tien uur naar het station.', task: 'Ask with “hoe laat”', answer: 'Hoe laat gaan wij naar het station?' },
-      { nl: 'Op dinsdag drinkt Lotte om acht uur thee.', task: 'Make it negative', answer: 'Op dinsdag drinkt Lotte om acht uur geen thee.' },
-      { nl: 'Ik ga op zondag naar Gent.', task: 'Add “moeten”', answer: 'Ik moet op zondag naar Gent gaan.' },
-      { nl: 'De sleutel zit in de deur.', task: 'Replace “de sleutel” with a pronoun', answer: 'Hij zit in de deur.' },
-      { image: 'train', nl: 'Wat is dit?', answer: 'Dit is een trein.', accept: ['Dit is de trein.'] },
-      { en: 'Where does your brother live, Lotte?', answer: 'Waar woont jouw broer, Lotte?', accept: ['Waar woont je broer, Lotte?'] },
-      { en: 'His name is Max, and he is a sweet dog.', answer: 'Zijn naam is Max, en hij is een lieve hond.', accept: ['Hij heet Max, en hij is een lieve hond.'] },
-      { en: 'There are four chairs in the kitchen.', answer: 'Er zijn vier stoelen in de keuken.', accept: ['In de keuken zijn er vier stoelen.', 'In de keuken zijn vier stoelen.'] },
-      { en: 'On Saturday Lotte likes to read in the garden.', answer: 'Op zaterdag leest Lotte graag in de tuin.', accept: ['Lotte leest op zaterdag graag in de tuin.'] },
-      { en: 'Can you (plural) speak Dutch well?', answer: 'Kunnen jullie goed Nederlands spreken?', accept: ['Spreken jullie goed Nederlands?'] },
       { listen: 'Op maandag om acht uur gaat Bram met de trein naar Brussel.' },
     ],
   },

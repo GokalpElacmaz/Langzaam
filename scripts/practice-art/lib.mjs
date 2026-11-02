@@ -50,7 +50,7 @@ export const fence = (x1, x2, y, h = 40) => {
   return g('', p(`M${x1 - 8} ${y - h * 0.35}H${x2 + 8}M${x1 - 8} ${y - h * 0.75}H${x2 + 8}`, 'none', 5, { stroke: C.line }), p(`M${x1 - 8} ${y - h * 0.35}H${x2 + 8}M${x1 - 8} ${y - h * 0.75}H${x2 + 8}`, 'none', 2.5, { stroke: C.cream }), ...posts);
 };
 /** Little sparkle and movement marks. */
-export const marks = (d, color = C.line, sw = 1.6) => p(d, 'none', sw, { stroke: color });
+export const marks = (d, color = C.line, sw = 1.6, extra = {}) => p(d, 'none', sw, { stroke: color, ...extra });
 
 const figure = (file) => {
   const svg = readFileSync(join(root, 'public', 'images', file), 'utf8');
@@ -65,13 +65,26 @@ const recolour = (markup, map) => Object.entries(map).reduce((text, [from, to]) 
  * A standing man in man.svg's own coordinates (about x 85–180, y 25–285, feet at 280).
  * Options recolour the jacket, trousers, hair and skin so the same drawing can be another person.
  */
-export const man = ({ jacket, sleeve, trousers, hair, skin, shoes } = {}) => recolour(manBody, {
+export const man = ({ jacket, sleeve, trousers, hair, skin, shoes, hide } = {}) => dropArm(recolour(manBody, {
   '#c6aa70': jacket, '#c2a66e': sleeve || jacket, '#526653': trousers, '#695b43': hair, '#dba57c': skin, '#cf9671': skin, '#534d3e': shoes,
-});
+}), hide, manArms);
+/** Arm and hand sub-paths of the two figures, so one arm can be left out and redrawn reaching. */
+const manArms = { front: ['M152 111L174 174 162 180 142 130', 'M174 173Q181 187 174 193Q166 197 162 180'], back: ['M101 108L89 178 103 181 121 125', 'M89 178Q86 196 96 199Q105 198 103 181'] };
+const womanArms = { front: ['M158 103L178 160 175 187 162 186 163 164 146 123', 'M175 186Q179 201 172 205Q163 207 162 187'], back: ['M114 98L95 162 98 189 111 188 113 163 130 116', 'M98 188Q94 205 103 208Q112 208 111 188'] };
+function dropArm(markup, hide, arms) {
+  if (!hide) return markup;
+  const sides = hide === 'both' ? ['front', 'back'] : [hide];
+  return sides.reduce((text, side) => arms[side].reduce((acc, sub) => acc.split(sub).join(''), text), markup);
+}
+/** Shoulder of a standing figure placed with stand(x, y, s, …), in cell coordinates. */
+export const shoulder = (x, y, s, who = 'man', side = 'front') => {
+  const local = { man: { front: [150, 114], back: [103, 111] }, woman: { front: [156, 106], back: [116, 101] } }[who][side];
+  return [x - 130 * s + local[0] * s, y - 280 * s + local[1] * s];
+};
 /** A standing woman in woman.svg's own coordinates (feet at about 280). */
-export const woman = ({ top, skirt, hair, skin, shoes, legs } = {}) => recolour(womanBody, {
+export const woman = ({ top, skirt, hair, skin, shoes, legs, hide } = {}) => dropArm(recolour(womanBody, {
   '#7c947e': top, '#b97656': skirt, '#77533e': hair, '#dfa98b': skin, '#3f584a': shoes,
-}).replace(/(<path d="M115 214L115 268H131L137 215M143 214L147 268H163L161 213" fill=")[^"]+/u, `$1${legs || skin || '#dfa98b'}`);
+}).replace(/(<path d="M115 214L115 268H131L137 215M143 214L147 268H163L161 213" fill=")[^"]+/u, `$1${legs || skin || '#dfa98b'}`), hide, womanArms);
 /** Place a figure so that its feet stand at (x, y). */
 export const stand = (x, y, s, body) => g(`translate(${x - 130 * s} ${y - 280 * s}) scale(${s})`, body);
 export const bram = (x, y, s = 1) => stand(x, y, s, man());
@@ -133,6 +146,7 @@ export function bust({ skin = C.skin2, hair = C.brown2, style = 'short', shirt =
     grey: [p('M-46 -122Q-48 -150 -36 -160Q-20 -150 -6 -158Q-16 -168 4 -170Q34 -170 44 -150Q50 -136 46 -122Q42 -142 28 -146Z', C.grey2, 2.2), ''],
     greyBun: [p('M-47 -118Q-56 -174 0 -174Q56 -174 47 -118Q44 -150 22 -154Q0 -146 -26 -152Q-44 -146 -47 -118Z', C.grey2, 2.4), c(0, -182, 16, C.grey2, 2.2)],
     baby: [p('M-6 -168Q-2 -182 10 -178Q4 -172 8 -164', 'none', 2.4) + p('M-30 -158Q-20 -168 -10 -164M14 -166Q26 -168 32 -158', 'none', 2, { stroke: C.tan2 }), ''],
+    bald: ['', ''],
     long: [p('M-48 -110Q-58 -178 0 -178Q58 -178 48 -110L54 -56Q34 -50 34 -64Q44 -120 30 -146Q4 -136 -30 -146Q-44 -120 -34 -64Q-34 -50 -54 -56Z', hair, 2.4), ''],
   };
   const [hairTop, hairBack] = hairs[style];

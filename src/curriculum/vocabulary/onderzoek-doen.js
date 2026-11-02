@@ -10,8 +10,17 @@ export default {
     { id: 'aantal', dutch: 'aantal', article: 'het', english: 'number (amount)', forms: ['aantallen'] },
     { id: 'toename', dutch: 'toename', article: 'de', english: 'increase' },
     { id: 'afname', dutch: 'afname', article: 'de', english: 'decrease' },
-    { id: 'betrouwbaar', dutch: 'betrouwbaar', english: 'reliable', forms: ['betrouwbare'] },
+    { id: 'betrouwbaar', dutch: 'betrouwbaar', english: 'reliable', forms: ['betrouwbare', 'betrouwbaarder', 'onbetrouwbaar'] },
     { id: 'aannemelijk', dutch: 'aannemelijk', english: 'plausible' },
     { id: 'invloed', dutch: 'invloed', article: 'de', english: 'influence', forms: ['invloeden'] },
   ],
+  // participles used as adjectives before a noun (de door Lotte verzamelde gegevens)
+  forms: {
+    uitvoeren: ['uitgevoerde'],
+    vaststellen: ['vastgestelde'],
+    invullen: ['ingevulde'],
+    vragen: ['gevraagde'],
+    bouwen: ['gebouwde'],
+    huren: ['gehuurde'],
+  },
 };

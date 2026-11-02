@@ -1,6 +1,6 @@
 import { publishedCoreLessons } from '../levels.js';
 /** Insert practice without renaming a grammar lesson or its saved page IDs. */
-export function expandCurriculum(corePlan, catalog, modules) {
+export function expandCurriculum(corePlan, catalog, modules, studio = []) {
   const anchors = new Set(corePlan.map((lesson) => lesson.id));
   for (const module of modules) if (!anchors.has(module.after)) throw new Error('Unknown practice anchor: ' + module.after);
   // A word listed in several core lessons belongs to the first of them.
@@ -14,6 +14,18 @@ export function expandCurriculum(corePlan, catalog, modules) {
       structure: [], vocabulary: [], grammar: [], reviewGrammar: module.reviewGrammar,
     })),
   ]);
+  // Speaking and writing lessons, and pronunciation lessons (with pages), teach no new words; each sits right after the lesson it builds on.
+  for (const lesson of studio) {
+    const anchor = lessonPlan.findIndex((item) => item.id === lesson.after);
+    if (anchor < 0) throw new Error('Unknown studio anchor: ' + lesson.after);
+    let at = anchor + 1;
+    while (['studio', 'sounds'].includes(lessonPlan[at]?.track)) at += 1;
+    lessonPlan.splice(at, 0, {
+      id: lesson.id, title: lesson.title, subtitle: lesson.subtitle, image: lesson.image, tasks: lesson.tasks, pages: lesson.pages,
+      volume: lessonPlan[anchor].volume, track: lesson.pages ? 'sounds' : 'studio', status: lessonPlan[anchor].status,
+      targets: [], structure: [], vocabulary: [], grammar: [], reviewGrammar: [],
+    });
+  }
   const dictionary = new Map(catalog.map((word) => [word.id, { ...word }]));
   for (const module of modules) for (const { word } of module.entries) {
     const previous = dictionary.get(word.id);

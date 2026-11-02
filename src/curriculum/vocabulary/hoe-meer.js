@@ -14,5 +14,7 @@ export default {
     { id: 'wetenschapper', dutch: 'wetenschapper', article: 'de', english: 'scientist', forms: ['wetenschappers', 'wetenschap'] },
     { id: 'droog', dutch: 'droog', english: 'dry', forms: ['droge', 'droger', 'droogte'] },
     { id: 'nat', dutch: 'nat', english: 'wet', forms: ['natte', 'natter'] },
+    { id: 'eerder', dutch: 'eerder', english: 'earlier / sooner (hoe eerder, hoe beter)' },
+    { id: 'gezondheid', dutch: 'gezondheid', article: 'de', english: 'health' },
   ],
 };
