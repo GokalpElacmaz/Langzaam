@@ -337,7 +337,7 @@ ids are generated (`lessonId-01` …) before any regrouping. `drill-pages.js` se
 | `drill` | `items: [...]`, optional shared `choices: [...]` (buttons instead of typing), `layout: 'table'` (conjugation table), `task` (shown on every item), `image`, `explanation` |
 | `arrange` | `nl`, `en`, `image`, `distractors: [...]` — the word tiles are generated from `nl`; `accept: [...]` other correct orders of the same tiles |
 | `story` | `image`, `lines: [{ nl, en, image, speaker }]` |
-| `reading` | `paragraphs: [{ nl, en }]`, `glossary`, `items: [{ nl, answer, accept, paragraph }]` — a longer text with Dutch questions; a paragraph's English and glosses appear once its questions are answered or the answers are shown (pilot, `src/curriculum/pilot.js`) |
+| `reading` | `paragraphs: [{ nl, en }]`, `glossary`, `items: [{ nl, answer, accept, paragraph }]` or `{ nl, choices, answer, paragraph }` — a longer text with Dutch questions, typed or chosen; a paragraph's English and glosses appear once its questions are answered or the answers are shown. Every teaching lesson has one, in `src/curriculum/reading/<lessonId>.js` (the first ten in `src/curriculum/pilot.js`), followed by two Dutch-only drill pages; see `docs/agent-briefs/reading-author.md` |
 | `complete` | `title`, `instruction` |
 
 Drill items — the shape decides how the item is shown:

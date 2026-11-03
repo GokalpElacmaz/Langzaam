@@ -217,6 +217,7 @@ function checkShape(step, at) {
       step.paragraphs?.forEach((p, i) => need(p.nl && p.en, `paragraph ${i + 1} needs nl and en`));
       need(step.items?.length, 'needs questions');
       step.items?.forEach((item, i) => need(item.nl && item.answer && Number.isInteger(item.paragraph) && step.paragraphs?.[item.paragraph], `question ${i + 1} needs nl, answer and a valid paragraph`));
+      step.items?.forEach((item, i) => { if (item.choices) { need(item.choices.length >= 2, `question ${i + 1} needs at least 2 choices`); need(item.choices.includes(item.answer), `question ${i + 1}: answer “${item.answer}” is not among the choices`); need(!item.accept?.length, `question ${i + 1}: a choice question takes no accept list`); } });
       step.paragraphs?.forEach((_, p) => need(step.items?.some((item) => item.paragraph === p), `paragraph ${p + 1} needs a question`));
       break;
     case 'drill':
