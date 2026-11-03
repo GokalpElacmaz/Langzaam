@@ -19,6 +19,24 @@ check image meaning and cropping, and keep each exercise page’s answer format 
 42 stable page IDs, 247 answers (about 81% typed), twenty target entries, twenty earlier entries for review,
 a final challenge of eight whole-sentence tasks and a sixteen-item final round. The builder and validator also support variable topic sizes.
 
+### 2026-11-03: five more long texts with Dutch-only pages
+
+The B1/B2 reading pilot of 2026-10-29 (`src/curriculum/pilot.js`: one longer text with Dutch questions, then two
+pages that work in Dutch only, inserted before the Write part) now covers ten lessons. The second batch:
+
+| # | Lesson | Level | Text | Longer text | Dutch-only pages |
+| --- | --- | --- | --- | --- | --- |
+| 118 | wordt-gebouwd | B1 | a letter from the city about the station works, the diversion and bike theft (408 words) | page 51 of 58 | 52–53 |
+| 130 | b1-milieu | B1 | Lotte's eight tips for the neighbourhood paper (422 words) | page 24 of 36 | 25–26 |
+| 157 | hoe-meer | B2 | the local paper on the warmest summer and the climate plan (624 words) | page 54 of 61 | 55–56 |
+| 208 | b2-elektriciteit | B2 | Noor's lab report on a bulb, a wire and Ohm's law, with one deliberate error (619 words) | page 24 of 36 | 25–26 |
+| 251 | b2-vloeistoffen | B2 | Max's lab report on floating, water jets and a lock, with one deliberate error (640 words) | page 24 of 36 | 25–26 |
+
+Every text stays within the vocabulary published before its lesson; the few new words (at most 3%) are glossed on the
+page. The Dutch-only pages keep the pilot's two shapes: definitions to name with de or het, and sentences to say
+differently with the lesson's grammar. Audio for the new sentences still has to be generated with
+`node scripts/generate-audio.mjs`.
+
 ### 2026-10-29: no repeated story, no easy end round
 
 At the learner's request, two kinds of page were removed from every lesson, and nothing was added. Practice
