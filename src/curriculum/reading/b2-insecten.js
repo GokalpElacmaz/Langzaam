@@ -1,3 +1,85 @@
 // Lesson 189 · B2 · b2-insecten — Een wesp in de tuin
-// Reading part not written yet.
-export default null;
+// Reading part: a nature article in a Flemish weekly about wasps and bees in late summer, with Lotte's uncle the beekeeper (Flemish setting, Leuven).
+const reading = {
+  type: 'reading', title: 'Wespen en bijen: wie steekt, wie prikt, en wie is nuttig?',
+  instruction: 'After the wasp at the garden table, Lotte finds this piece in a Flemish weekly magazine: a nature article about wasps and bees at the end of the summer, with a word from her uncle, the beekeeper. Read it one paragraph at a time and answer the questions in Dutch: choose where there are buttons, type a full sentence where there is a box. Watch the numbers, the months, and who does what to whom.',
+  paragraphs: [
+    {
+      nl: 'Het is het einde van augustus, en wie buiten eet, kent het probleem: er zoemt een wesp rond het bord, en daarna nog een. In juli waren ze er bijna niet, in september zijn ze overal. Waarom? In de lente bouwt een koningin alleen een klein nest. De hele zomer groeit het nest: de wespen vangen rupsen, muggen en andere insecten en brengen die naar de larven. In augustus is het nest klaar en zijn er duizenden wespen. Zij hebben dan geen larven meer die eten nodig hebben, en zij zoeken iets met suiker: fruit, jam, bier en sap. Daarom zitten zij op onze tafel.',
+      en: 'It is the end of August, and anyone who eats outside knows the problem: a wasp buzzes round the plate, and then another one. In July they were hardly there, in September they are everywhere. Why? In spring a queen builds a small nest on her own. All summer the nest grows: the wasps catch caterpillars, mosquitoes and other insects and bring them to the larvae. In August the nest is finished and there are thousands of wasps. They then have no larvae left that need food, and they look for something with sugar: fruit, jam, beer and juice. That is why they sit on our table.',
+    },
+    {
+      nl: 'Veel mensen zeggen bij, maar bedoelen een wesp. Toch is het niet moeilijk om te zien wie wie is. Een wesp is geel en zwart, glad en dun, met een smal lichaam. Een bij is bruin en rond, met veel haar op het lichaam. Een wesp kan meer dan één keer steken, want haar angel blijft heel. Een bij steekt maar één keer: haar angel blijft in de huid zitten, en daarna kan de bij niet lang meer leven. Een bij steekt daarom alleen als het echt moet: als iemand op haar gaat zitten, of als iemand aan de bijenkorf komt. Een wesp steekt sneller, zeker in augustus, als zij honger heeft.',
+      en: 'Many people say bee but mean a wasp. Yet it is not hard to see which is which. A wasp is yellow and black, smooth and thin, with a narrow body. A bee is brown and round, with a lot of hair on its body. A wasp can sting more than once, because its sting stays whole. A bee stings only once: its sting stays in the skin, and after that the bee cannot live much longer. A bee therefore only stings when it really must: when someone sits on it, or when someone touches the beehive. A wasp stings more readily, certainly in August, when it is hungry.',
+    },
+    {
+      nl: 'Toch zijn wespen nuttig. Eén nest vangt in een zomer meer dan tien kilo insecten: rupsen die de groenten in de tuin eten, muggen, kevers en motten. Zonder wespen zouden er veel meer van die insecten zijn. Een nest van wespen is er maar één jaar. In de herfst wordt het koud, en dan is het nest leeg: alleen de jonge koninginnen blijven leven. Die slapen de hele winter ergens waar het rustig is, op zolder of in een schuur, en in de lente begint alles weer. Een oud nest wordt nooit meer gebruikt.',
+      en: 'Still, wasps are useful. One nest catches more than ten kilos of insects in a summer: caterpillars that eat the vegetables in the garden, mosquitoes, beetles and moths. Without wasps there would be many more of those insects. A wasp nest lasts only one year. In autumn it gets cold, and then the nest is empty: only the young queens stay alive. They sleep all winter somewhere quiet, in the attic or in a shed, and in spring everything starts again. An old nest is never used again.',
+    },
+    {
+      nl: 'De bijen hebben een ander jaar. Wij vroegen het aan de oom van Lotte, die imker is en drie bijenkorven heeft in zijn tuin bij Leuven. In elke bijenkorf leven in de zomer 30.000 tot 50.000 bijen, met één koningin. De bijen vliegen van bloem naar bloem en halen daar wat zij nodig hebben voor de honing. Terwijl zij dat doen, dragen zij op hun lichaam wat de bloemen nodig hebben om fruit te maken. Zonder bijen geen appels, zegt de imker. De fruittelers in de streek huren daarom in april zijn bijenkorven voor hun boomgaarden. In mei of juni, als de bijenkorf te vol is, vliegt de oude koningin met de helft van de bijen weg: dat is een zwerm. Als u een zwerm aan een tak ziet hangen, hoeft u niet bang te zijn. Bel een imker: hij komt de zwerm halen en is er blij mee.',
+      en: 'The bees have a different year. We asked Lotte’s uncle, who is a beekeeper and has three hives in his garden near Leuven. In summer 30,000 to 50,000 bees live in each hive, with one queen. The bees fly from flower to flower and collect there what they need for the honey. While they do that, they carry on their bodies what the flowers need to make fruit. No bees, no apples, says the beekeeper. That is why the fruit growers in the region rent his hives in April for their orchards. In May or June, when the hive is too full, the old queen flies away with half the bees: that is a swarm. If you see a swarm hanging from a branch, you need not be afraid. Call a beekeeper: he comes to collect the swarm and is glad to have it.',
+    },
+    {
+      nl: 'Wat doet u als u gestoken wordt? Haal eerst de angel uit de huid, als die er nog in zit. Doe dat met een nagel, niet met twee vingers. Leg daarna een nat, koud washandje of ijs in een handdoek op de steek. Een zalf tegen de jeuk helpt, en het is beter om niet te krabben. De huid wordt rood en dik en doet twee of drie dagen pijn: dat is normaal. Bel wel meteen een dokter als u in de mond of de keel gestoken bent, als u moeilijk kunt ademen, of als u na een steek overal jeuk krijgt. Dat kan een allergie zijn, en die is gevaarlijk. Wie weet dat hij een allergie heeft, draagt zijn medicijn altijd bij zich.',
+      en: 'What do you do if you are stung? First take the sting out of the skin, if it is still in there. Do that with a fingernail, not with two fingers. Then put a wet, cold flannel or ice in a towel on the sting. An ointment against the itch helps, and it is better not to scratch. The skin turns red and swollen and hurts for two or three days: that is normal. But call a doctor at once if you have been stung in the mouth or throat, if you have trouble breathing, or if you itch all over after a sting. That may be an allergy, and that is dangerous. Anyone who knows they have an allergy always carries their medicine with them.',
+    },
+    {
+      nl: 'Wat doet u beter niet? Sla niet naar een wesp: een wesp die bang wordt, steekt sneller. Blijf rustig, en loop langzaam weg. Leg iets op uw glas en op uw fles, want een wesp in uw glas ziet u niet, en een steek in de keel is gevaarlijk. Laat geen fruit op de tafel of onder de boom liggen. En vindt u een nest onder uw dak, in de schuur of in de muur? Haal het nooit met uw eigen handen weg, en probeer het ook niet met water. Bel een bedrijf dat dat voor u doet; de gemeente heeft de namen op haar website. Een nest dat ver van het huis hangt, laat u hangen: in november is het leeg.',
+      en: 'What had you better not do? Do not hit at a wasp: a wasp that gets frightened stings sooner. Stay calm, and walk away slowly. Put something on your glass and on your bottle, because you do not see a wasp in your glass, and a sting in the throat is dangerous. Do not leave fruit on the table or under the tree. And do you find a nest under your roof, in the shed or in the wall? Never remove it with your own hands, and do not try it with water either. Call a company that does it for you; the municipality has the names on its website. A nest that hangs far from the house you leave hanging: in November it is empty.',
+    },
+    {
+      nl: 'Tot slot een minder vrolijk bericht. Wetenschappers in Duitsland hebben dertig jaar lang gemeten hoeveel insecten er in de natuur zijn. Wat zij vonden: er zijn nu 75 procent minder insecten dan dertig jaar geleden. De reden is bekend: pesticiden in de landbouw, minder bloemen, meer steen en minder groen. Minder insecten, dat is ook minder vogels, minder fruit en minder bloemen. Wat kunt u doen? Plant bloemen en geen steen, maai het gras minder vaak, en gebruik geen pesticiden in uw tuin. Hoe meer bloemen, hoe meer bijen en vlinders, en ja, ook hoe meer wespen. Die horen erbij.',
+      en: 'Finally, a less cheerful report. Scientists in Germany measured for thirty years how many insects there are in nature. What they found: there are now 75 per cent fewer insects than thirty years ago. The reason is known: pesticides in farming, fewer flowers, more stone and less green. Fewer insects also means fewer birds, less fruit and fewer flowers. What can you do? Plant flowers instead of stone, mow the grass less often, and use no pesticides in your garden. The more flowers, the more bees and butterflies, and yes, the more wasps too. They belong.',
+    },
+  ],
+  glossary: [
+    { nl: 'bijen', en: 'bees (de bij, the bee)' },
+  ],
+  items: [
+    { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een stuk uit een tijdschrift', 'een brief van de gemeente', 'een verslag van een proef'], answer: 'een stuk uit een tijdschrift' },
+    { paragraph: 0, nl: 'Waarom zitten de wespen in augustus op onze tafel?', answer: 'Omdat zij geen larven meer hebben die eten nodig hebben, en iets met suiker zoeken.', accept: ['Omdat zij iets met suiker zoeken.', 'Ze zoeken iets met suiker.', 'Zij zoeken iets met suiker.', 'Omdat ze geen larven meer hebben en iets met suiker zoeken.', 'Omdat het nest klaar is en zij iets met suiker zoeken.', 'Omdat zij fruit, jam, bier en sap zoeken.', 'Omdat ze suiker zoeken.'] },
+    { paragraph: 0, nl: 'Wat brengen de wespen in de zomer naar de larven?', answer: 'Rupsen, muggen en andere insecten.', accept: ['Insecten.', 'Rupsen en muggen.', 'Zij brengen rupsen, muggen en andere insecten naar de larven.', 'Ze brengen rupsen, muggen en andere insecten.', 'Rupsen, muggen en andere insecten die zij vangen.'] },
+    { paragraph: 1, nl: 'Een wesp kan maar één keer steken.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Niet waar' },
+    { paragraph: 1, nl: 'Hoe ziet een bij eruit?', answer: 'Bruin en rond, met veel haar op het lichaam.', accept: ['Een bij is bruin en rond, met veel haar op het lichaam.', 'Bruin en rond.', 'Zij is bruin en rond, met veel haar.', 'Bruin, rond en met veel haar.', 'Een bij is bruin en rond.', 'Bruin en rond, met veel haar.'] },
+    { paragraph: 2, nl: 'Wat gebeurt er in de herfst met een nest van wespen?', answer: 'Het wordt leeg: alleen de jonge koninginnen blijven leven.', accept: ['Het nest wordt leeg.', 'Het wordt leeg.', 'Dan is het nest leeg, alleen de jonge koninginnen blijven leven.', 'Alleen de jonge koninginnen blijven leven.', 'Het wordt koud en het nest is leeg.', 'In de herfst is het nest leeg.'] },
+    { paragraph: 2, nl: 'Wordt een oud nest het volgende jaar weer gebruikt?', choices: ['Nee, nooit.', 'Ja, door de jonge koninginnen.', 'Ja, maar alleen in een schuur.'], answer: 'Nee, nooit.' },
+    { paragraph: 3, nl: 'Waarom huren de fruittelers in april de bijenkorven van de imker?', answer: 'Omdat de bomen zonder bijen geen fruit maken.', accept: ['Zonder bijen geen appels.', 'Omdat er zonder bijen geen appels zijn.', 'Voor hun boomgaarden.', 'Omdat de bloemen de bijen nodig hebben om fruit te maken.', 'Omdat zij zonder bijen geen fruit hebben.', 'Omdat ze zonder bijen geen appels hebben.', 'Omdat de bijen de bloemen helpen om fruit te maken.'] },
+    { paragraph: 3, nl: 'Wat is een zwerm?', answer: 'De oude koningin vliegt met de helft van de bijen weg: dat is een zwerm.', accept: ['De oude koningin vliegt met de helft van de bijen weg.', 'Een koningin met de helft van de bijen.', 'De oude koningin en de helft van de bijen, die samen weggaan.', 'De oude koningin met de helft van de bijen.', 'Als de oude koningin met de helft van de bijen uit de bijenkorf vliegt.', 'De helft van de bijen die met de oude koningin weggaat.'] },
+    { paragraph: 4, nl: 'Waarmee haalt u de angel het best uit de huid?', answer: 'Met een nagel, niet met twee vingers.', accept: ['Met een nagel.', 'Met uw nagel.', 'Met een nagel en niet met twee vingers.', 'U haalt de angel met een nagel uit de huid.', 'Niet met twee vingers, maar met een nagel.'] },
+    { paragraph: 4, nl: 'Wanneer moet u meteen een dokter bellen?', answer: 'Als u in de mond of de keel gestoken bent, moeilijk kunt ademen, of overal jeuk krijgt.', accept: ['Als u in de mond of de keel gestoken bent.', 'Als u moeilijk kunt ademen.', 'Als u overal jeuk krijgt.', 'Bij een allergie.', 'Als het een allergie kan zijn.', 'Als u in de keel gestoken bent of moeilijk kunt ademen.', 'Als u in de mond of de keel gestoken bent of moeilijk kunt ademen.'] },
+    { paragraph: 5, nl: 'Wat wil de schrijver zeggen met “een nest dat ver van het huis hangt, laat u hangen”?', choices: ['U hoeft er niets mee te doen.', 'U moet er meteen iets aan doen.', 'U moet de brandweer bellen.'], answer: 'U hoeft er niets mee te doen.' },
+    { paragraph: 5, nl: 'Wie haalt een nest onder uw dak het best weg?', answer: 'Een bedrijf dat dat voor u doet.', accept: ['Een bedrijf.', 'Een bedrijf dat dat doet.', 'U belt een bedrijf dat dat voor u doet.', 'Een bedrijf van de website van de gemeente.'] },
+    { paragraph: 6, nl: 'Hoe staat de schrijver tegenover wespen?', choices: ['Zij horen bij de natuur.', 'Zij zijn alleen maar gevaarlijk.', 'Zij moeten allemaal weg.'], answer: 'Zij horen bij de natuur.' },
+    { paragraph: 6, nl: 'Hoeveel minder insecten zijn er nu dan dertig jaar geleden?', answer: '75 procent minder.', accept: ['75 procent.', 'Er zijn nu 75 procent minder insecten.', 'Er zijn 75 procent minder insecten dan dertig jaar geleden.'] },
+  ],
+};
+
+const dutchOnly = [
+  {
+    type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+    instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+    items: [
+      { nl: 'Hoe heet het geel-zwarte insect dat rond je bord zoemt en meer dan één keer kan steken?', answer: 'de wesp', accept: ['wesp', 'een wesp'] },
+      { nl: 'Hoe heet iemand die bijenkorven heeft en honing maakt?', answer: 'de imker', accept: ['imker', 'een imker'] },
+      { nl: 'Hoe heet het kleine dier dat bladeren eet en later een vlinder wordt?', answer: 'de rups', accept: ['rups', 'een rups'] },
+      { nl: 'Hoe heet het scherpe deel waarmee een wesp of een bij steekt?', answer: 'de angel', accept: ['angel', 'een angel'] },
+      { nl: 'Hoe heet een grote groep die samen met de oude koningin uit de bijenkorf weggaat?', answer: 'de zwerm', accept: ['zwerm', 'een zwerm'] },
+      { nl: 'Hoe heet wat je voelt als muggen je geprikt hebben, zodat je wilt krabben?', answer: 'de jeuk', accept: ['jeuk'] },
+    ],
+  },
+  {
+    type: 'drill', title: 'Zeg het anders',
+    instruction: 'Dutch only. Say each sentence differently, as the task beside it asks. Keep the meaning.',
+    items: [
+      { nl: 'Een wesp steekt Bram in zijn hand.', task: 'Zeg het in de lijdende vorm, met door', answer: 'Bram wordt door een wesp in zijn hand gestoken.', accept: ['Bram wordt in zijn hand door een wesp gestoken.', 'Bram wordt in zijn hand gestoken door een wesp.', 'Bram wordt door een wesp gestoken in zijn hand.'] },
+      { nl: 'De imker heeft de zwerm gevangen.', task: 'Zeg het in de lijdende vorm, met door', answer: 'De zwerm is door de imker gevangen.', accept: ['De zwerm is gevangen door de imker.', 'De zwerm werd door de imker gevangen.', 'De zwerm werd gevangen door de imker.'] },
+      { nl: 'Dit is de oom van Lotte. Hij heeft drie bijenkorven.', task: 'Zeg het in één zin, met die', answer: 'Dit is de oom van Lotte, die drie bijenkorven heeft.', accept: ['Dit is de oom van Lotte die drie bijenkorven heeft.'] },
+      { nl: 'Wespen zijn nuttig. Toch zijn veel mensen er bang voor.', task: 'Zeg het in één zin, met hoewel', answer: 'Hoewel wespen nuttig zijn, zijn veel mensen er bang voor.', accept: ['Veel mensen zijn bang voor wespen, hoewel zij nuttig zijn.', 'Veel mensen zijn bang voor wespen, hoewel ze nuttig zijn.', 'Veel mensen zijn er bang voor, hoewel wespen nuttig zijn.'] },
+      { nl: 'Leg iets op je glas.', task: 'Zeg het als een raad, met je zou … moeten', answer: 'Je zou iets op je glas moeten leggen.', accept: ['Je zou iets op je glas moeten leggen, Bram.', 'Je zou iets moeten leggen op je glas.'] },
+      { nl: 'Er zijn geen wespen. Daarom zijn er veel meer rupsen in de tuin.', task: 'Zeg het als iets wat niet zo is, met als … zouden', answer: 'Als er geen wespen waren, zouden er veel meer rupsen in de tuin zijn.', accept: ['Als er geen wespen waren, zouden er in de tuin veel meer rupsen zijn.', 'Er zouden veel meer rupsen in de tuin zijn als er geen wespen waren.', 'Als er geen wespen zouden zijn, zouden er veel meer rupsen in de tuin zijn.'] },
+    ],
+  },
+];
+
+export default { reading, dutchOnly };
