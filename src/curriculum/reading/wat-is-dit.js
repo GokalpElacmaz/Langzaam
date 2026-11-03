@@ -5,8 +5,8 @@ export default {
     type: 'reading', title: 'Een straat in Leuven',
     instruction: 'Exam style, A1: Bram has drawn the street in Leuven and written a label next to each number, the way a plan or a picture in a textbook is labelled. Read the labels and answer in Dutch: choose an answer where there are buttons, type a full sentence where there is a box. Each paragraph’s English opens once its questions are answered.',
     paragraphs: [
-      { nl: 'Leuven. Dit is een straat. 1: Dit is een huis. 2: Dit is de deur. 3: Dit is het raam. 4: Dit is een boom.', en: 'Leuven. This is a street. 1: This is a house. 2: This is the door. 3: This is the window. 4: This is a tree.' },
-      { nl: '5: Dit is een bank. 6: Dit is een auto. 7: Dit is een man: Bram. 8: Dit is een vrouw: Lotte. 9: Dit is een kind.', en: '5: This is a bench. 6: This is a car. 7: This is a man: Bram. 8: This is a woman: Lotte. 9: This is a child.' },
+      { nl: 'Leuven: een straat. 1: Dit is een huis. 2: Dit is de deur. 3: Dit is het raam. 4: Dit is een boom.', en: 'Leuven: a street. 1: This is a house. 2: This is the door. 3: This is the window. 4: This is a tree.' },
+      { nl: '5: een bank. 6: een auto. 7: een man: Bram. 8: een vrouw: Lotte. 9: een kind.', en: '5: a bench. 6: a car. 7: a man: Bram. 8: a woman: Lotte. 9: a child.' },
       { nl: 'Is 5 een auto? Nee, dit is geen auto. Dit is een bank. En 9? Is dit een man? Nee, dit is geen man. Dit is een kind.', en: 'Is 5 a car? No, this is not a car. This is a bench. And 9? Is this a man? No, this is not a man. This is a child.' },
     ],
     items: [
