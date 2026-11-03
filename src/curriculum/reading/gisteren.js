@@ -12,7 +12,6 @@ export default {
     ],
     items: [
       { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een brief voor Lotte', 'een brief voor Emma', 'een kaart voor een hotel'], answer: 'een brief voor Lotte' },
-      { paragraph: 0, nl: 'Hoe zijn Emma en Jonas naar Nederland gegaan?', choices: ['met de trein', 'met de auto', 'met de bus'], answer: 'met de trein' },
       { paragraph: 0, nl: 'Waar zijn Emma en Jonas in het weekend geweest?', answer: 'Zij zijn in Nederland geweest, bij de zee.', accept: ['In Nederland.', 'Bij de zee.', 'In Nederland, bij de zee.', 'Zij zijn in Nederland geweest.', 'Zij zijn naar Nederland gegaan.', 'Zij zijn naar de zee gegaan.', 'Emma en Jonas zijn naar Nederland gegaan.', 'Emma en Jonas zijn in Nederland geweest.'] },
       { paragraph: 1, nl: 'Het water is warm geweest.', choices: ['Waar', 'Niet waar'], answer: 'Niet waar' },
       { paragraph: 1, nl: 'Wat hebben zij in de avond gegeten?', answer: 'Zij hebben vis gegeten.', accept: ['Vis.', 'Vis', 'In de avond hebben zij vis gegeten.', 'Zij hebben vis gegeten in een klein restaurant.', 'Emma en Jonas hebben vis gegeten.', 'Zij hebben in de avond vis gegeten.'] },

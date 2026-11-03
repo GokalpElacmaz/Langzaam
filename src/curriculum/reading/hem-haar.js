@@ -1,3 +1,59 @@
 // Lesson 73 · B1 · hem-haar — Ik geef hem een cadeau
-// Reading part not written yet.
-export default null;
+// Reading part: a thread on a website in Nederland where Bram asks what to give Lotte, and what he writes afterwards. Dutch setting.
+export default {
+  reading: {
+    type: 'reading', title: 'Wat geef ik haar?',
+    instruction: 'Exam style, B1: a week before Lotte’s birthday, Bram asks for ideas on a website in Nederland; four people answer, and on Sunday he reports back. Read it one post at a time and answer in Dutch: choose an answer where there are buttons, type a full sentence where there is a box. Watch who gives what to whom — every post is full of hem, haar, mij and hen. Each paragraph’s English opens once its questions are answered.',
+    paragraphs: [
+      { nl: 'Bram schrijft op een website uit Nederland: Hallo allemaal, ik heb een vraag. Mijn vriendin Lotte is zaterdag jarig, en ik weet niet wat ik haar moet geven. Vorig jaar heb ik haar een mooie jas gegeven, en twee jaar geleden een lamp. Zij leest graag, drinkt veel thee en vindt bloemen mooi. Ik wil haar echt verrassen. Wat geven jullie aan jullie vriend of vriendin? Ik woon in België, maar jullie in Nederland weten meer dan ik. Wie helpt mij? Bram, uit Leuven.', en: 'Bram writes on a website from the Netherlands: Hello everyone, I have a question. My girlfriend Lotte has her birthday on Saturday, and I do not know what to give her. Last year I gave her a beautiful coat, and two years ago a lamp. She likes reading, drinks a lot of tea and loves flowers. I really want to surprise her. What do you give your boyfriend or girlfriend? I live in Belgium, but you in the Netherlands know more than I do. Who will help me? Bram, from Leuven.' },
+      { nl: 'Sanne schrijft: Dag Bram, een boek is altijd goed als zij graag leest. Maar koop geen boek dat zij al heeft! Kijk in haar kast als zij niet thuis is. Ik geef mijn man elk jaar een boek, en hij geeft mij bloemen. Dan weten wij: wij zijn weer een jaar ouder. Wij vieren de verjaardag altijd samen met de familie. In Nederland zitten wij dan ’s avonds lang met koffie en taart in de woonkamer, en elke gast krijgt een stuk. Een fijn feest!', en: 'Sanne writes: Hi Bram, a book is always good if she likes reading. But do not buy a book she already has! Look in her bookcase when she is not at home. I give my husband a book every year, and he gives me flowers. Then we know: we are another year older. We always celebrate the birthday together with the family. In the Netherlands we then sit for a long time in the evening with coffee and cake in the living room, and every guest gets a piece. Have a lovely party!' },
+      { nl: 'Pieter schrijft: Geef haar geen cadeau, maar een dag samen. Mijn vrouw was vorige maand jarig. Ik heb haar niet verrast met een cadeau, maar met een dag: wij zijn samen met de trein naar de zee gegaan en hebben aan zee gelopen en gegeten. Zij vond het fijn, en ik ook. Een dag samen is leuker dan een duur cadeau. Dat denk ik.', en: 'Pieter writes: Do not give her a present, but a day together. My wife had her birthday last month. I did not surprise her with a present, but with a day: we went to the sea together by train and walked and ate by the sea. She found it lovely, and so did I. A day together is nicer than an expensive present. That is what I think.' },
+      { nl: 'Yasmine schrijft: Bram, jij schrijft dat zij graag thee drinkt en bloemen mooi vindt. Geef haar dan thee en bloemen! Koop de bloemen op zaterdag in de ochtend, dan zijn ze lang mooi. En nodig haar vrienden uit, maar zeg het haar niet: een feest is de mooiste verrassing. Vorig jaar hebben mijn vrienden mij zo verrast. Toen ik thuis kwam, stonden zij allemaal in mijn keuken en zongen zij een lied voor mij. Ik was verbaasd, en toen heel blij.', en: 'Yasmine writes: Bram, you write that she likes drinking tea and loves flowers. Then give her tea and flowers! Buy the flowers on Saturday morning, then they stay beautiful for a long time. And invite her friends, but do not tell her: a party is the best surprise. Last year my friends surprised me like that. When I came home, they were all standing in my kitchen and they sang a song for me. I was surprised, and then very happy.' },
+      { nl: 'Ines schrijft: Schrijf haar ook een kaart. Een cadeau is leuk, maar in een kaart leest zij wat jij van haar denkt. Mijn moeder heeft de kaarten van mijn vader in een doos. Mijn vader is er niet meer, en zij leest ze nog vaak. Dat is mooier dan een duur cadeau.', en: 'Ines writes: Write her a card too. A present is nice, but in a card she reads what you think of her. My mother keeps my father’s cards in a box. My father is no longer with us, and she still reads them often. That is more beautiful than an expensive present.' },
+      { nl: 'Bram schrijft: Dank jullie wel! Ik heb nu een plan. Ik koop haar een boek (ik kijk in de kast) en bloemen, en ik schrijf haar een kaart. En ’s avonds geef ik een feest met Tom, Jonas en de buren. Lotte weet het nog niet. Zondag vertel ik jullie hoe het was.', en: 'Bram writes: Thank you all! I have a plan now. I will buy her a book (I will look in the bookcase) and flowers, and I will write her a card. And in the evening I am giving a party with Tom, Jonas and the neighbours. Lotte does not know yet. On Sunday I will tell you how it was.' },
+      { nl: 'Bram schrijft op zondag: Het feest was fijn! Lotte was echt verrast. Zij heeft een boek en bloemen van mij gekregen, een foto van de buren, thee van Jonas en een taart van Tom. Emma kon niet komen, maar zij heeft Lotte een kaart gestuurd. Max heeft een stukje taart gegeten: dat mocht niet, maar Tom had het hem al gegeven. Bedankt, allemaal!', en: 'Bram writes on Sunday: The party was lovely! Lotte was really surprised. She got a book and flowers from me, a photo from the neighbours, tea from Jonas and a cake from Tom. Emma could not come, but she sent Lotte a card. Max ate a small piece of cake: that was not allowed, but Tom had already given it to him. Thanks, everyone!' },
+    ],
+    items: [
+      { paragraph: 0, nl: 'Wat wil Bram?', choices: ['Hij wil een cadeau voor Lotte vinden.', 'Hij wil een feest voor zijn vrienden geven.', 'Hij wil een jas kopen.'], answer: 'Hij wil een cadeau voor Lotte vinden.' },
+      { paragraph: 0, nl: 'Wat heeft Bram Lotte vorig jaar gegeven?', answer: 'Een mooie jas.', accept: ['Een jas.', 'Hij heeft haar een mooie jas gegeven.', 'Vorig jaar heeft hij haar een jas gegeven.', 'Hij heeft haar een jas gegeven.', 'Bram heeft haar vorig jaar een mooie jas gegeven.'] },
+      { paragraph: 1, nl: 'Sanne geeft haar man elk jaar bloemen.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Niet waar' },
+      { paragraph: 1, nl: 'Wat moet Bram doen voor hij een boek koopt?', answer: 'In de kast van Lotte kijken, als zij niet thuis is.', accept: ['In haar kast kijken.', 'Hij moet in haar kast kijken.', 'Kijken in haar kast.', 'Hij moet in haar kast kijken als zij niet thuis is.', 'In de kast kijken.', 'Hij moet in de kast kijken.', 'Kijken of zij het boek al heeft.'] },
+      { paragraph: 2, nl: 'Hoe heeft Pieter zijn vrouw verrast?', answer: 'Met een dag aan zee: zij zijn samen met de trein naar de zee gegaan.', accept: ['Met een dag samen.', 'Met een dag aan zee.', 'Zij zijn samen met de trein naar de zee gegaan.', 'Hij heeft haar verrast met een dag.', 'Met een dag, niet met een cadeau.', 'Hij is met haar naar de zee gegaan.', 'Met een dag samen aan zee.'] },
+      { paragraph: 2, nl: 'Wat vindt Pieter?', choices: ['Een dag samen is beter dan een duur cadeau.', 'Een duur cadeau is het beste.', 'Een reis met de trein is te duur.'], answer: 'Een dag samen is beter dan een duur cadeau.' },
+      { paragraph: 3, nl: 'Wat mag Bram niet aan Lotte zeggen?', answer: 'Dat hij haar vrienden uitnodigt voor een feest.', accept: ['Dat er een feest is.', 'Dat hij een feest geeft.', 'Hij mag niet zeggen dat er een feest is.', 'Dat hij haar vrienden uitnodigt.', 'Het feest.', 'Dat hij haar vrienden heeft uitgenodigd.', 'Hij mag niet zeggen dat hij een feest geeft.'] },
+      { paragraph: 3, nl: 'Wat wil Yasmine zeggen met: een feest is de mooiste verrassing?', choices: ['Een feest is het beste cadeau als Lotte het niet weet.', 'Een feest is mooier als Lotte de gasten uitnodigt.', 'Een feest is altijd duurder dan een cadeau.'], answer: 'Een feest is het beste cadeau als Lotte het niet weet.' },
+      { paragraph: 3, nl: 'Waar stonden de vrienden van Yasmine toen zij thuis kwam?', answer: 'In haar keuken.', accept: ['In de keuken.', 'Zij stonden in haar keuken.', 'Zij stonden allemaal in haar keuken.', 'In de keuken van Yasmine.', 'Ze stonden in de keuken.'] },
+      { paragraph: 4, nl: 'Waar heeft de moeder van Ines de kaarten van haar vader?', answer: 'In een doos.', accept: ['Zij heeft ze in een doos.', 'In een doos', 'De kaarten zijn in een doos.', 'Zij heeft de kaarten in een doos.', 'Ze zitten in een doos.'] },
+      { paragraph: 5, nl: 'Wat gaat Bram Lotte schrijven?', answer: 'Een kaart.', accept: ['Hij schrijft haar een kaart.', 'Bram schrijft haar een kaart.', 'Een kaart', 'Hij gaat haar een kaart schrijven.'] },
+      { paragraph: 6, nl: 'Van wie heeft Lotte thee gekregen?', answer: 'Van Jonas.', accept: ['Zij heeft thee van Jonas gekregen.', 'Jonas.', 'Jonas heeft haar thee gegeven.', 'Lotte heeft thee van Jonas gekregen.', 'Van Jonas heeft zij thee gekregen.'] },
+      { paragraph: 6, nl: 'Emma was op het feest.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Niet waar' },
+    ],
+  },
+  dutchOnly: [
+    {
+      type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+      instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+      items: [
+        { nl: 'Bram heeft een cadeau voor Lotte, en zij weet het niet. Wat is dat cadeau voor Lotte?', answer: 'de verrassing', accept: ['verrassing', 'een verrassing'] },
+        { nl: 'Een roos of een tulp: wat is dat?', answer: 'de bloem', accept: ['bloem', 'een bloem'] },
+        { nl: 'Hoe heet je vader en je moeder samen?', answer: 'de ouders', accept: ['ouders'] },
+        { nl: 'Wat geeft Lotte Bram op zijn wang, van zijn moeder?', answer: 'de kus', accept: ['kus', 'een kus', 'een kusje', 'het kusje', 'kusje'] },
+        { nl: 'Bram geeft elke gast een … taart.', answer: 'het stuk', accept: ['stuk', 'een stuk', 'een stukje', 'het stukje', 'stukje'] },
+        { nl: 'Wat krijg je van je vrienden als je jarig bent?', answer: 'het cadeau', accept: ['cadeau', 'een cadeau', 'cadeaus'] },
+      ],
+    },
+    {
+      type: 'drill', title: 'Zeg het anders',
+      instruction: 'Dutch only. Say each sentence differently, as the task beside it asks: replace the name with the object pronoun (hem, haar, mij, jou, ons, hen), or turn the sentence round so that the giver is the subject. Keep the meaning.',
+      items: [
+        { nl: 'Bram geeft Lotte een boek.', task: 'Zeg het met haar', answer: 'Bram geeft haar een boek.' },
+        { nl: 'Tom geeft Max een stuk taart.', task: 'Zeg het met hem', answer: 'Tom geeft hem een stuk taart.' },
+        { nl: 'Lotte krijgt bloemen van Bram.', task: 'Zeg het anders: Bram geeft …', answer: 'Bram geeft Lotte bloemen.', accept: ['Bram geeft haar bloemen.', 'Bram geeft bloemen aan Lotte.', 'Bram geeft bloemen aan haar.'] },
+        { nl: 'Dit cadeau is voor Lotte.', task: 'Bram zegt het tegen Lotte: zeg het met jou', answer: 'Dit cadeau is voor jou.', accept: ['Dit cadeau is voor je.'] },
+        { nl: 'Ik heb de buren uitgenodigd.', task: 'Zeg het met hen', answer: 'Ik heb hen uitgenodigd.', accept: ['Ik heb ze uitgenodigd.'] },
+        { nl: 'Jonas geeft Lotte thee.', task: 'Lotte zegt het: zeg het met mij', answer: 'Jonas geeft mij thee.', accept: ['Jonas geeft me thee.'] },
+        { nl: 'Emma stuurt Bram en Lotte een kaart.', task: 'Lotte zegt het: zeg het met ons', answer: 'Emma stuurt ons een kaart.' },
+      ],
+    },
+  ],
+};

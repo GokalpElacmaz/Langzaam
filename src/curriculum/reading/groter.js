@@ -13,7 +13,6 @@ export default {
     ],
     items: [
       { paragraph: 0, nl: 'Wat lees je hier?', choices: ['Een winkel zoekt klanten.', 'Een vriend schrijft aan Bram.', 'Een dokter schrijft aan Lotte.'], answer: 'Een winkel zoekt klanten.' },
-      { paragraph: 0, nl: 'De winkel is dichtbij het station.', choices: ['Waar', 'Niet waar'], answer: 'Waar' },
       { paragraph: 1, nl: 'De korte jas is even warm als de lange jas.', choices: ['Waar', 'Niet waar'], answer: 'Niet waar' },
       { paragraph: 1, nl: 'Hoeveel kost een jas voor een kind?', answer: 'Een jas voor een kind kost 50 euro.', accept: ['50 euro.', 'Vijftig euro.', 'Hij kost 50 euro.', 'Hij kost vijftig euro.', '50 euro', 'Een jas voor een kind kost vijftig euro.'] },
       { paragraph: 2, nl: 'Hoeveel kost een dikke trui op zaterdag?', answer: 'Op zaterdag kost een dikke trui 30 euro.', accept: ['30 euro.', 'Dertig euro.', 'Hij kost 30 euro.', 'Een dikke trui kost 30 euro.', 'Een dikke trui kost op zaterdag 30 euro.', 'De helft: 30 euro.', '30 euro'] },
