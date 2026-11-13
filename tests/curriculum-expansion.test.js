@@ -13,12 +13,13 @@ test('practice introduces 15–25 unique entries and reviews earlier words at a 
       assert.ok(lesson.targets.length >= 15 && lesson.targets.length <= 25);
       assert.equal(new Set(lesson.targets).size, lesson.targets.length);
       assert.ok(lesson.targets.every(id => !introduced.has(id)));
-      assert.ok(lesson.steps.length >= 30 && lesson.steps.length <= 50);
-      assert.ok(lesson.answers >= 215 && lesson.answers <= 300);
+      assert.ok(lesson.steps.length >= 25 && lesson.steps.length <= 50);
+      assert.ok(lesson.answers >= 170 && lesson.answers <= 300);
       assert.equal(new Set(lesson.reviewWordIds).size, 20);
       assert.ok(lesson.reviewWordIds.every(id => introduced.has(id)));
       const texts = lesson.steps.flatMap(step => stepTexts(step).spoken);
-      for (const id of lesson.targets) assert.ok(texts.filter(text => wordsIn(text).includes(id)).length >= 10, id);
+      // One gap round and one translation round per word: at least seven uses (core lessons keep ten).
+      for (const id of lesson.targets) assert.ok(texts.filter(text => wordsIn(text).includes(id)).length >= 7, id);
     }
     lesson.newWordIds.forEach(id => introduced.add(id));
   }

@@ -119,13 +119,12 @@ function buildSequencedLesson(module, reviewWords) {
     part: 'Grammar', instruction: isGap(items[0]) ? 'Type only the missing words. Use the English meaning and any base-form cue to choose the correct grammar.' : 'Follow each instruction and write the complete new sentence.', grammar,
   }));
 
-  // Combine: new sentences for every word, a sentence choice and earlier words.
-  [1, 2].forEach((n, round) => groups(seededShuffle(entries, module.id + '-fill-' + n).map(entry => cloze(entry, entry.examples[n])), 10)
-    .forEach((items, i) => drill('fill-' + (round * 2 + i), n === 1 ? 'Use the word in context' : 'Longer sentences, same words', items, { part: 'Combine', instruction: gapInstruction, grammar })));
+  // Combine: one new sentence for every word (the second example; the third is translated in Write) and earlier words.
+  // A1–A2 had a second gap round and a sentence choice here; both were cut to shorten the lesson.
+  groups(seededShuffle(entries, module.id + '-fill-1').map(entry => cloze(entry, entry.examples[1])), 10)
+    .forEach((items, i) => drill('fill-' + i, 'Use the word in context', items, { part: 'Combine', instruction: gapInstruction, grammar }));
   if (advanced) groups(seededShuffle(entries, module.id + '-first').map(entry => ({ en: entry.examples[0].en, answer: entry.examples[0].nl, accept: entry.examples[0].accept })), 10)
     .forEach((items, i) => drill('first-' + i, 'The first sentences, in Dutch', items, { part: 'Combine', instruction: 'You met these sentences with the words. Now write each one in Dutch.', grammar }));
-  else groups(batches.flatMap(batch => batch.map(entry => ({ en: entry.examples[0].en, answer: entry.examples[0].nl, choices: seededShuffle(batch.map(e => e.examples[0].nl), entry.word.id + '-context') }))), 10)
-    .forEach((items, i) => drill('recognise-' + (2 + i), 'Choose the Dutch sentence', items, { part: 'Combine', instruction: 'Choose the complete Dutch sentence that matches the English.' }));
   groups(reviewWords, 10).forEach((batch, i) => drill('review-' + i, 'Bring earlier words back', batch.map((word) => ({
     en: word.english, answer: head(word), task: 'Recall the earlier Dutch word, with its article if it has one.',
   })), { part: 'Combine', instruction: 'These words come from earlier lessons. Retrieve them before looking back.' }));
@@ -155,8 +154,9 @@ function buildSequencedLesson(module, reviewWords) {
   const dictated = entry => [0, 1, 2].map(n => entry.examples[n]).reduce((best, example) => uses(example.nl) < uses(best.nl) ? example : best);
   groups(seededShuffle(entries, module.id + '-listen').map(entry => ({ listen: dictated(entry).nl })), 10)
     .forEach((items, i) => drill('listen-' + i, 'Dictation', items, { part: 'Write', instruction: 'Type exactly what you hear. Replay at either speed; punctuation and capital letters do not affect the answer.', grammar }));
-  [1, 2].forEach((n, round) => groups(seededShuffle(entries, module.id + '-translate-' + n).map(entry => ({ en: entry.examples[n].en, answer: entry.examples[n].nl, accept: entry.examples[n].accept })), 10)
-    .forEach((items, i) => drill('translate-' + (round * 2 + i), 'Now say it in Dutch', items, { part: 'Write', instruction: 'Translate the complete sentence into Dutch. Use the vocabulary and grammar you have learned.', grammar })));
+  // One translation round, on the third (longest) example of every word.
+  groups(seededShuffle(entries, module.id + '-translate-2').map(entry => ({ en: entry.examples[2].en, answer: entry.examples[2].nl, accept: entry.examples[2].accept })), 10)
+    .forEach((items, i) => drill('translate-' + i, 'Now say it in Dutch', items, { part: 'Write', instruction: 'Translate the complete sentence into Dutch. Use the vocabulary and grammar you have learned.', grammar }));
   const last = longest.examples[2];
   if (!advanced) add('arrange-2', { part: 'Write', type: 'arrange', title: 'The longest sentence', instruction: 'Arrange every word. Watch the position of the verb and of niet or geen.', ...last,
     accept: (last.accept || []).filter(text => tiles(text) === tiles(last.nl)), grammar });

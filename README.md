@@ -21,12 +21,12 @@ minimum**: twelve grammar lessons plus thirty-eight vocabulary-practice lessons 
 reached its **4,000-entry minimum** with twelve grammar lessons (31–42) and one hundred practice lessons. Every B2
 practice lesson also practises the grammar of the lesson before it: a reminder, two grammar items and two final-round items.
 
-New practice lessons aim for **20 words and 225 answers**, with **15–25 words and 215–300 answers**
+New practice lessons aim for **20 words and 185 answers**, with **15–25 words and 170–300 answers**
 allowed for topic size, repetition and difficulty. All 176 practice lessons use 20 entries. A1/A2 lessons have
-38 pages and 224 answers; from B1 on there is no pointing by reading, no sentence choice and no word tiles (the
+32 pages and 164 answers before their reading part; from B1 on there is no pointing by reading and no word tiles (the
 first example sentences are typed instead), Combine and Write change their page order from lesson to lesson, and
-lessons have 33 pages and 219–221 answers, with 3,520 vocabulary illustrations. They follow the shape of core lesson 10 (*vandaag*):
-Words → Grammar → Combine → Read → Write, getting harder towards the end. Every word has three example
+lessons have 29 pages and 179–181 answers before their reading part, with 3,520 vocabulary illustrations. They follow the shape of core lesson 10 (*vandaag*):
+Words → Grammar → Combine → Read → Write, getting harder towards the end; where a lesson has an exam-style reading text, it closes the lesson. Every word has three example
 sentences: a short one to meet it, a second for gaps and translation, and a longer third one that combines earlier
 grammar. Each lesson ends with a final challenge of eight whole-sentence tasks and one long dictation
 (the easier gaps, rewrites and translations that used to follow it were removed, as was the dictation of the story). No sentence is spoken more than

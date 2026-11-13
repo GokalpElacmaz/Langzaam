@@ -8,7 +8,7 @@
  * dutchOnly: drill pages whose prompts and answers are Dutch only: a definition to name, a question to answer in full,
  *   a sentence to say differently. No `en` on their items.
  *
- * { [lessonId]: { reading, dutchOnly: [page, …] } } — inserted before the lesson's Write part.
+ * { [lessonId]: { reading, dutchOnly: [page, …] } } — the Dutch-only pages open the Write part; the reading closes the lesson, just before its last page.
  */
 import { readingParts } from './reading/index.js';
 
@@ -908,7 +908,10 @@ export function addPilotPages(pages, lessonId) {
   if (!pilot) return pages;
   const at = pages.findIndex((page) => page.part === 'Write');
   if (at < 0) throw new Error('No Write part for the pilot pages: ' + lessonId);
-  const reading = pilot.reading ? [{ ...pilot.reading, part: 'Read', id: `${lessonId}-reading` }] : [];
+  // The exam-style reading closes the lesson: nothing easier (dictation, translation) comes after it.
+  const reading = pilot.reading ? [{ ...pilot.reading, part: 'Exam', id: `${lessonId}-reading` }] : [];
   const dutch = (pilot.dutchOnly || []).map((page, i) => ({ ...page, ...(i === 0 ? { part: 'Write' } : {}), id: `${lessonId}-dutch-${i}` }));
-  return [...pages.slice(0, at), ...reading, ...dutch, ...pages.slice(at)];
+  const withDutch = [...pages.slice(0, at), ...dutch, ...pages.slice(at)];
+  const end = withDutch.at(-1)?.type === 'complete' ? withDutch.length - 1 : withDutch.length;
+  return [...withDutch.slice(0, end), ...reading, ...withDutch.slice(end)];
 }

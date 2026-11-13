@@ -13,7 +13,8 @@ test('every practice lesson finishes with illustrated cumulative production usin
     // Sequenced lessons follow the challenges with a whole-course round; both close the lesson.
     const ending = lesson.steps.filter(step => /-challenge-\d$/.test(step.id));
     assert.deepEqual(ending.map(step => step.id), [0, 1].map(i => `${lesson.id}-challenge-${i}`));
-    assert.ok(lesson.steps.slice(lesson.steps.indexOf(ending[1]) + 1, -1).every(step => step.id.includes('-final-')), lesson.id);
+    // Only the final round follows, and then the exam-style reading where the lesson has one.
+    assert.ok(lesson.steps.slice(lesson.steps.indexOf(ending[1]) + 1, -1).every(step => step.id.includes('-final-') || step.type === 'reading'), lesson.id);
     const known = allowedForms(lessons.indexOf(lesson));
     const module = practiceModules.find(module => module.id === lesson.id);
     const earlierSentences = new Set(module.entries.flatMap(entry => entry.examples.map(example => example.nl)));

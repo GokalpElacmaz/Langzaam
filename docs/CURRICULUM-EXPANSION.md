@@ -9,7 +9,7 @@ between them bring B1 coverage to its 2,000-entry minimum. The earlier review re
 
 Preserve all existing lesson content. Cumulative goals: **A1 500–1,000; A2 1,000–1,500;
 B1 2,000–2,500; B2 4,000–5,000 words**. Continue A2 with approximately **20 new entries and
-225 answers** per lesson; permitted variation is **15–25 entries and 215–300 answers**. Goals include
+185 answers** per lesson; permitted variation is **15–25 entries and 170–300 answers** (lowered on 2026-11-13). Goals include
 prior levels and count inflections/revisits once. Preserve the first lecture’s muted outlined illustrations,
 check image meaning and cropping, and keep each exercise page’s answer format consistent.
 
@@ -19,10 +19,31 @@ check image meaning and cropping, and keep each exercise page’s answer format 
 42 stable page IDs, 247 answers (about 81% typed), twenty target entries, twenty earlier entries for review,
 a final challenge of eight whole-sentence tasks and a sixteen-item final round. The builder and validator also support variable topic sizes.
 
+### 2026-11-13: the reading closes the lesson; shorter twenty-word lessons
+
+At the learner's request. The exam-style reading text used to sit between the story and the Write part, so
+dictation and translation pages followed it in all 128 lessons that have one. It now closes the lesson, under its
+own part, “Exam”, just before the completion page (`addPilotPages` in `src/curriculum/pilot.js`). The Dutch-only
+pages still open the Write part, right after the story questions.
+
+Twenty-word lessons were too long (A1–A2: 41 pages, about 243 answers, about 89 minutes). Three page groups were
+cut in `buildSequencedLesson`; dictation is unchanged:
+
+- gaps: one round on the second example (`fill-0`, `fill-1`), not a second round on the third;
+- “Choose the Dutch sentence” (A1–A2, `recognise-2`, `recognise-3`): removed;
+- translation: one round on the third example (`translate-0`, `translate-1`), not a second round on the second.
+
+A1–A2 lessons now have 32 pages and 164 answers before their reading part, B1–B2 29 pages and 179–181. With the
+reading part, A1–A2 lessons have 35 pages, 181–186 answers and about 69 minutes. The rules follow: practice
+lessons need 25–50 pages and 170–300 answers, and each own target 7 uses (core lessons keep 10). A lesson is
+listed as available from 25 pages (was 30). The readings of lessons 43 (`a2-markt`) and 48 (`a2-hotel`) were
+made to agree with their stories: the strawberries cost 4 euros and Bram's market messages are dated a Wednesday
+after the story; the hotel bathroom has no hair dryer (“Vraag het bij de receptie”).
+
 ### 2026-11-03: five more long texts with Dutch-only pages
 
 The B1/B2 reading pilot of 2026-10-29 (`src/curriculum/pilot.js`: one longer text with Dutch questions, then two
-pages that work in Dutch only, inserted before the Write part) now covers ten lessons. The second batch:
+pages that work in Dutch only, inserted before the Write part; since 2026-11-13 the text itself closes the lesson) now covers ten lessons. The second batch:
 
 | # | Lesson | Level | Text | Longer text | Dutch-only pages |
 | --- | --- | --- | --- | --- | --- |

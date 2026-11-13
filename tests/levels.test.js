@@ -2,6 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { courseLevels, levelForVolume, practiceGoals, publishedCoreLessons } from '../src/curriculum/levels.js';
 import { lessons, publishedLessons, levelCoverage } from '../src/content.js';
+import { pilotPages } from '../src/curriculum/pilot.js';
+
+/** A twenty-word A2 lesson: 164 built answers, plus its reading part and Dutch-only pages. */
+const a2Answers = id => 164 + [pilotPages[id]?.reading, ...(pilotPages[id]?.dutchOnly || [])].filter(Boolean).reduce((sum, page) => sum + page.items.length, 0);
 
 test('all existing volumes belong to one of the four course levels', () => {
   assert.deepEqual(courseLevels.map(level => level.id), ['A1', 'A2', 'B1', 'B2']);
@@ -27,7 +31,7 @@ test('level goals are cumulative and published coverage excludes drafts and repe
   const b2 = publishedLessons.filter(lesson => lesson.level === 'B2' && !['studio', 'sounds'].includes(lesson.track));
   const b2Core = b2.filter(lesson => lesson.track === 'core').map(lesson => lesson.coreIndex);
   assert.deepEqual(b2Core, Array.from({ length: publishedCoreLessons - 30 }, (_, i) => 30 + i), 'B2 grammar lessons are published in order');
-  assert.equal(practiceGoals.minAnswers, 215);
+  assert.equal(practiceGoals.minAnswers, 170);
   assert.equal(practiceGoals.maxAnswers, 300);
 });
 
@@ -36,11 +40,11 @@ test('transport extends the published A2 sequence without moving earlier practic
   assert.equal(lesson.available, true);
   assert.equal(lesson.level, 'A2');
   assert.equal(lesson.targets.length, 20);
-  assert.equal(lesson.answers, 224);
+  assert.equal(lesson.answers, a2Answers(lesson.id));
   assert.equal(lessons[lessons.indexOf(lesson) - 1].id, 'a2-digitaal');
 });
 
-test('the eight later A2 topics follow transport in order, each with twenty new words and 224 answers', () => {
+test('the eight later A2 topics follow transport in order, each with twenty new words and 164 answers plus their reading part', () => {
   const ids = ['a2-onderweg', 'a2-dieren', 'a2-beroepen', 'a2-karakter', 'a2-koken', 'a2-verzorging', 'a2-tuin', 'a2-onweer', 'a2-sport'];
   const start = lessons.findIndex(lesson => lesson.id === ids[0]);
   assert.deepEqual(lessons.slice(start, start + ids.length).map(lesson => lesson.id), ids);
@@ -49,6 +53,6 @@ test('the eight later A2 topics follow transport in order, each with twenty new 
     assert.equal(lesson.level, 'A2');
     assert.equal(lesson.targets.length, 20);
     assert.equal(lesson.newWordIds.length, 20);
-    assert.equal(lesson.answers, 224);
+    assert.equal(lesson.answers, a2Answers(lesson.id));
   }
 });

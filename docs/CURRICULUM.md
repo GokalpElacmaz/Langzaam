@@ -37,11 +37,11 @@ is not an A1 qualification.
    From volume three on, targets and grammar from more than twelve lessons back must still return in every
    lesson, but once is enough.
    **Practice lessons.** Aim for twenty genuinely new entries and 250 answers. The allowed ranges are
-   **15–25 new entries and 215–300 answers**, depending on topic, repetition and difficulty.
+   **15–25 new entries and 170–300 answers**, depending on topic, repetition and difficulty.
    All 76 current practice modules have 20 targets, 38 pages, 258 answers and an 83–84% typed-answer share;
    each ends with eight final-challenge items that mix its words with the grammar of the lesson it follows. These
    authoring ranges do not change any existing core or practice lesson.
-   Each target has at least two distinct authored contexts and twelve uses, plus typed recall, dictation,
+   Each target has at least two distinct authored contexts and seven uses, plus typed recall, dictation,
    grammar transformations and comprehension. Twenty earlier targets are revisited in a bounded schedule;
    the due-word queue continues spaced retrieval. New practice vocabulary is not forced into every older
    authored lesson, which would make later lessons unmanageably long. Each practice target must have an

@@ -111,21 +111,24 @@ test('sentence tiles keep valid word orders while typed translations accept equi
 const sequencedSuffixes = [
   ...[0, 1, 2, 3].map(i => 'notice-' + i), ...[0, 1, 2, 3].map(i => 'picture-' + i),
   'recognise-0', 'recognise-1', 'recall-0', 'recall-1', 'grammar-reminder', 'grammar-0', 'grammar-1',
-  ...[0, 1, 2, 3].map(i => 'fill-' + i), 'recognise-2', 'recognise-3', 'review-0', 'review-1', 'arrange-0', 'arrange-1',
-  'story', 'story-questions', 'listen-0', 'listen-1', ...[0, 1, 2, 3].map(i => 'translate-' + i),
+  'fill-0', 'fill-1', 'review-0', 'review-1', 'arrange-0', 'arrange-1',
+  'story', 'story-questions', 'listen-0', 'listen-1', 'translate-0', 'translate-1',
   'arrange-2', 'challenge-0', 'challenge-1', 'final-listen', 'complete',
 ];
-// From B1 on: no pointing by reading, no sentence choice and no word tiles; the first sentences are typed instead.
-const advancedSuffixes = sequencedSuffixes.filter(suffix => !['picture-0', 'picture-1', 'recognise-2', 'recognise-3', 'arrange-0', 'arrange-1', 'arrange-2'].includes(suffix))
+// From B1 on: no pointing by reading and no word tiles; the first sentences are typed instead.
+const advancedSuffixes = sequencedSuffixes.filter(suffix => !['picture-0', 'picture-1', 'arrange-0', 'arrange-1', 'arrange-2'].includes(suffix))
   .concat(['first-0', 'first-1']);
 
 test('sequenced practice follows lesson 10: hardest work last and no sentence drilled over and over', () => {
   for (const module of practiceModules.filter(sequenced)) {
     const lesson = lessons.find(lesson => lesson.id === module.id);
-    assert.deepEqual([...new Set(lesson.steps.map(step => step.part).filter(Boolean))], ['Words', 'Grammar', 'Combine', 'Read', 'Write'], module.id);
+    const reading = lesson.steps.some(step => step.type === 'reading');
+    // The exam-style reading, where a lesson has one, closes the lesson: no dictation or translation after it.
+    assert.deepEqual([...new Set(lesson.steps.map(step => step.part).filter(Boolean))], ['Words', 'Grammar', 'Combine', 'Read', 'Write', ...(reading ? ['Exam'] : [])], module.id);
+    if (reading) assert.equal(lesson.steps.at(-2).type, 'reading', module.id + ': the reading comes last');
     assert.ok(module.finalRound.length >= 14, module.id + ' needs a full final round');
     assert.ok(module.finalRound.some(item => item.listen) && module.finalRound.some(item => item.en && !item.nl), module.id);
-    assert.ok(lesson.steps.at(-2).id.includes('-final-'), module.id + ' must end with the final round');
+    assert.ok(lesson.steps.at(reading ? -3 : -2).id.includes('-final-'), module.id + ' must end with the final round');
     const counts = {};
     for (const step of lesson.steps) for (const text of stepTexts(step).spoken) if (text.split(' ').length >= 3) counts[text] = (counts[text] || 0) + 1;
     const worst = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
@@ -154,14 +157,14 @@ test('standard twenty-word practice keeps stable page IDs and all target context
     const order = list => module.volume >= 3 && sequenced(module) ? [...list].sort() : list;
     if (module.entries.length === 20 && !module.extraTranslations?.length) assert.deepEqual(order(steps.map(step => step.id)), order(expected.map(suffix => module.id + '-' + suffix)));
     const answerCount = steps.reduce((count, step) => count + (step.items?.length || (['arrange', 'picture'].includes(step.type) ? 1 : 0)), 0);
-    assert.ok(answerCount >= 215 && answerCount <= 300, module.id);
+    assert.ok(answerCount >= 160 && answerCount <= 300, module.id);
     // The B1/B2 pilot adds a reading text and Dutch-only pages to a few lessons after the build.
     const pilot = pilotPages[module.id];
     const pilotAnswers = pilot ? [pilot.reading, ...(pilot.dutchOnly || [])].filter(Boolean).reduce((sum, page) => sum + page.items.length, 0) : 0;
     assert.equal(lessons.find(lesson => lesson.id === module.id).answers, answerCount + pilotAnswers, module.id);
     const fill = steps.filter(step => step.id.includes('-fill-')).flatMap(step => step.items);
     const gapped = entry => sequenced(module)
-      ? [entry.examples[1], { nl: module.thirdExamples[entry.word.id][0], en: module.thirdExamples[entry.word.id][1] }]
+      ? [entry.examples[1]]
       : entry.examples;
     for (const entry of module.entries) for (const example of gapped(entry)) {
       const forms = [entry.word.dutch, ...entry.word.forms].map(form => form.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));

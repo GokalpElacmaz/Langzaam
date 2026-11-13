@@ -158,7 +158,7 @@ export const lessons = lessonPlan.map((plan, lessonIndex) => {
     return { ...step, wordIds: wordsIn(...texts.spoken, ...texts.checked) };
   });
   const answers = steps.reduce((sum, step) => sum + (['drill', 'reading'].includes(step.type) ? step.items.length : ['picture', 'arrange'].includes(step.type) ? 1 : 0), 0);
-  const complete = steps.at(-1)?.type === 'complete' && (studio || sounds || steps.length >= 30);
+  const complete = steps.at(-1)?.type === 'complete' && (studio || sounds || steps.length >= 25);
   return { ...plan, level: levelForVolume(plan.volume), number: lessonIndex + 1, newWordIds: plan.introducedWordIds, steps, answers, available: plan.status === 'published' && complete, minutes: studio ? studioMinutes(plan) : Math.round(answers * 0.3 + steps.length * 0.4) };
 });
 export const lessonById = Object.fromEntries(lessons.map((lesson) => [lesson.id, lesson]));

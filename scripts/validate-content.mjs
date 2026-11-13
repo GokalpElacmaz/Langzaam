@@ -22,7 +22,8 @@ import { practiceModules } from '../src/curriculum/practice/index.js';
 
 export const RULES = {
   targetsPerLesson: 10,
-  minOwnTargetUses: 10, // each new target, within its own lesson
+  minOwnTargetUses: 10, // each new target, within its own core lesson
+  minOwnPracticeTargetUses: 7, // each new target, within its own twenty-word lesson (one gap round, one translation round)
   minPreviousTargetUses: 4, // targets of the lesson just before
   minEarlierTargetUses: 2, // every older target, in every later lesson
   minOwnGrammarSteps: 5,
@@ -35,7 +36,7 @@ export const RULES = {
   minDistantGrammarSteps: 1,
   minOwnExtraUses: 3, // extra vocabulary (vocabulary/<lesson-id>.js), within its own lesson
   maxExtrasPerLesson: [12, 12, 30, 35, 40, 45], // by volume: 0–2, 3, 4, 5, 6 (index = volume)
-  minSteps: 30,
+  minSteps: 25,
   minAnswers: 130,
   // Share of answers the learner must type (not tap). Rises as the book goes on.
   minTypedShare: [0.5, 0.6, 0.65, 0.7, 0.7, 0.7],
@@ -146,7 +147,8 @@ lessons.forEach((lesson, index) => {
     }
   }
 
-  for (const id of lesson.targets) if ((uses[id] || 0) < RULES.minOwnTargetUses) fail(lesson.id, `target “${id}” is used ${uses[id] || 0}× in spoken Dutch; needs ${RULES.minOwnTargetUses}`);
+  const ownUses = practice ? RULES.minOwnPracticeTargetUses : RULES.minOwnTargetUses;
+  for (const id of lesson.targets) if ((uses[id] || 0) < ownUses) fail(lesson.id, `target “${id}” is used ${uses[id] || 0}× in spoken Dutch; needs ${ownUses}`);
   const coreBefore = lessonPlan.slice(0, index).filter((l) => l.track === 'core');
   const earlier = studio || sounds ? [] : practice ? lesson.reviewWordIds : coreBefore.flatMap((l) => l.targets);
   const previous = new Set(coreBefore.at(-1)?.targets || []);
@@ -165,7 +167,7 @@ lessons.forEach((lesson, index) => {
 
   if (practice) {
     const module = practiceModules.find((item) => item.id === lesson.id);
-    if (lesson.steps.length < 30 || lesson.steps.length > 50) fail(lesson.id, 'practice needs 30–50 pages');
+    if (lesson.steps.length < 25 || lesson.steps.length > 50) fail(lesson.id, 'practice needs 25–50 pages');
     if (lesson.answers < practiceGoals.minAnswers || lesson.answers > practiceGoals.maxAnswers) fail(lesson.id, `practice needs ${practiceGoals.minAnswers}–${practiceGoals.maxAnswers} answers`);
     if (lesson.newWordIds.length !== lesson.targets.length) fail(lesson.id, 'every practice target must be a genuinely new entry');
     if (new Set(lesson.reviewWordIds).size !== 20) fail(lesson.id, 'practice needs twenty distinct earlier words to review');

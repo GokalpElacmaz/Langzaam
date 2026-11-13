@@ -8,7 +8,7 @@ export const courseLevels = [
 
 export const levelForVolume = volume => courseLevels.find(level => level.volumes.includes(volume)).id;
 export const vocabularyGoal = level => `${level.minWords.toLocaleString('en-US')}–${level.maxWords.toLocaleString('en-US')}`;
-export const practiceGoals = { minWords: 15, targetWords: 20, maxWords: 25, minAnswers: 215, targetAnswers: 225, maxAnswers: 300 };
+export const practiceGoals = { minWords: 15, targetWords: 20, maxWords: 25, minAnswers: 170, targetAnswers: 185, maxAnswers: 300 };
 
 /** Core grammar lessons are published in order; later ones stay drafts until written and reviewed. */
 export const publishedCoreLessons = 42;

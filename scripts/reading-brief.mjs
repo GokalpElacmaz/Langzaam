@@ -21,4 +21,4 @@ for (const step of lesson.steps.filter((s) => s.type === 'story')) {
   for (const line of step.lines) console.log(`  ${line.speaker ? line.speaker + ': ' : ''}${line.nl}  — ${line.en}`);
 }
 for (const step of lesson.steps.filter((s) => s.type === 'reading')) console.log(`\nAlready has a reading part: “${step.title}” (${step.items.length} questions)`);
-console.log('\nWrite part starts at page ' + (lesson.steps.findIndex((s) => s.part === 'Write') + 1) + '; the reading part is inserted just before it.');
+console.log('\nThe reading part closes the lesson, after the Write part and just before the last page.');
