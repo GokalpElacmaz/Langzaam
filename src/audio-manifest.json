@@ -134168,11 +134168,18 @@
       "slow": "/audio/wie-speelt-gitaar-q-slow.m4a"
     }
   },
-  "Hoe laat begint het concert zondag?": {
+  "Wat leest Lotte in de bibliotheek?": {
     "default": "xander",
     "xander": {
-      "normal": "/audio/hoe-laat-begint-het-concert-zondag-q--xander.m4a",
-      "slow": "/audio/hoe-laat-begint-het-concert-zondag-q--xander-slow.m4a"
+      "normal": "/audio/wat-leest-lotte-in-de-bibliotheek-q--xander.m4a",
+      "slow": "/audio/wat-leest-lotte-in-de-bibliotheek-q--xander-slow.m4a"
+    }
+  },
+  "Lotte leest een Nederlands boek.": {
+    "default": "xander",
+    "xander": {
+      "normal": "/audio/lotte-leest-een-nederlands-boek--xander.m4a",
+      "slow": "/audio/lotte-leest-een-nederlands-boek--xander-slow.m4a"
     }
   },
   "Lotte gaat naar de bibliotheek. Zij leest graag.": {
@@ -134495,6 +134502,20 @@
     "ellen": {
       "normal": "/audio/ook-in-het-theater-zaterdag-21-juni-om-drie-uur-een-film-voor-kinderen-04a0211e.m4a",
       "slow": "/audio/ook-in-het-theater-zaterdag-21-juni-om-drie-uur-een-film-voor-kinderen-04a0211e-slow.m4a"
+    }
+  },
+  "Hoe laat is de deur open?": {
+    "default": "xander",
+    "xander": {
+      "normal": "/audio/hoe-laat-is-de-deur-open-q--xander.m4a",
+      "slow": "/audio/hoe-laat-is-de-deur-open-q--xander-slow.m4a"
+    }
+  },
+  "De deur is open om half acht.": {
+    "default": "xander",
+    "xander": {
+      "normal": "/audio/de-deur-is-open-om-half-acht--xander.m4a",
+      "slow": "/audio/de-deur-is-open-om-half-acht--xander-slow.m4a"
     }
   },
   "Hoeveel kost een ticket voor een student?": {
@@ -135365,11 +135386,18 @@
       "slow": "/audio/dit-is-een-schone-kamer-slow.m4a"
     }
   },
-  "Het ontbijt is niet om acht uur.": {
-    "default": "ellen",
-    "ellen": {
-      "normal": "/audio/het-ontbijt-is-niet-om-acht-uur.m4a",
-      "slow": "/audio/het-ontbijt-is-niet-om-acht-uur-slow.m4a"
+  "De receptie is open.": {
+    "default": "xander",
+    "xander": {
+      "normal": "/audio/de-receptie-is-open--xander.m4a",
+      "slow": "/audio/de-receptie-is-open--xander-slow.m4a"
+    }
+  },
+  "De receptie is niet open.": {
+    "default": "xander",
+    "xander": {
+      "normal": "/audio/de-receptie-is-niet-open--xander.m4a",
+      "slow": "/audio/de-receptie-is-niet-open--xander-slow.m4a"
     }
   },
   "Wij slapen twee nachten in het hotel.": {
@@ -135657,6 +135685,20 @@
     "ellen": {
       "normal": "/audio/er-is-een-groot-bad-een-douche-en-shampoo.m4a",
       "slow": "/audio/er-is-een-groot-bad-een-douche-en-shampoo-slow.m4a"
+    }
+  },
+  "Hoe laat sluit de receptie?": {
+    "default": "xander",
+    "xander": {
+      "normal": "/audio/hoe-laat-sluit-de-receptie-q--xander.m4a",
+      "slow": "/audio/hoe-laat-sluit-de-receptie-q--xander-slow.m4a"
+    }
+  },
+  "De receptie sluit om elf uur in de avond.": {
+    "default": "xander",
+    "xander": {
+      "normal": "/audio/de-receptie-sluit-om-elf-uur-in-de-avond--xander.m4a",
+      "slow": "/audio/de-receptie-sluit-om-elf-uur-in-de-avond--xander-slow.m4a"
     }
   },
   "Wat kan je doen als je een vraag hebt?": {

@@ -12,7 +12,7 @@ export default {
     ],
     items: [
       { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een uitnodiging voor een concert', 'een menukaart', 'een brief voor de dokter'], answer: 'een uitnodiging voor een concert' },
-      { paragraph: 0, nl: 'Hoe laat begint het concert?', answer: 'Het concert begint om acht uur.', accept: ['Om acht uur.', 'Om 8 uur.', 'Om acht uur', 'Het concert begint om 8 uur.', 'Zondag om acht uur.', 'Op zondag om acht uur.'] },
+      { paragraph: 0, nl: 'Hoe laat is de deur open?', answer: 'De deur is open om half acht.', accept: ['Om half acht.', 'Om half acht', 'Om 7.30 uur.', 'Om half acht is de deur open.', 'De deur is om half acht open.', 'Zondag om half acht.'] },
       { paragraph: 1, nl: 'Hoeveel kost een ticket voor een student?', choices: ['8 euro', '12 euro', '5 euro'], answer: '8 euro' },
       { paragraph: 1, nl: 'Wanneer kan je tickets kopen in het theater?', answer: 'Op dinsdag en op donderdag, tussen twee uur en zes uur.', accept: ['Op dinsdag en op donderdag.', 'Dinsdag en donderdag.', 'Op dinsdag en donderdag.', 'Tussen twee uur en zes uur.', 'Op dinsdag en op donderdag tussen twee uur en zes uur.', 'Dinsdag en donderdag, tussen twee uur en zes uur.', 'Op dinsdag en op donderdag tussen twee en zes uur.'] },
       { paragraph: 2, nl: 'Het theater heeft een garage.', choices: ['Waar', 'Niet waar'], answer: 'Niet waar' },
@@ -31,7 +31,7 @@ export default {
         { nl: 'Wat fotografeert Bram in de middag?', answer: 'Bram fotografeert de stad en de bomen in het park.', accept: ['De stad.', 'De stad en de bomen.', 'De stad en de bomen in het park.', 'Hij fotografeert de stad.', 'Hij fotografeert de stad en de bomen in het park.', 'Bram fotografeert de stad.', 'Hij fotografeert de stad en de bomen.'] },
         { nl: 'Leest Lotte graag?', answer: 'Ja, Lotte leest graag.', accept: ['Ja.', 'Ja, zij leest graag.', 'Lotte leest graag.', 'Ja, zij gaat naar de bibliotheek, omdat zij graag leest.', 'Ja, Lotte gaat naar de bibliotheek, omdat zij graag leest.'] },
         { nl: 'Wie speelt gitaar?', answer: 'Bram speelt gitaar.', accept: ['Bram.', 'Bram speelt gitaar', 'Hij speelt gitaar.', 'Bram speelt gitaar en Lotte speelt viool.'] },
-        { nl: 'Hoe laat begint het concert zondag?', answer: 'Het concert begint om acht uur.', accept: ['Om acht uur.', 'Om 8 uur.', 'Om acht uur', 'Het concert begint om 8 uur.', 'Zondag om acht uur.', 'Het concert begint zondag om acht uur.'] },
+        { nl: 'Wat leest Lotte in de bibliotheek?', answer: 'Lotte leest een Nederlands boek.', accept: ['Een Nederlands boek.', 'Een boek.', 'Zij leest een Nederlands boek.', 'Zij leest een boek.', 'Lotte leest een boek.', 'Een Nederlands boek'] },
       ],
     },
     {
