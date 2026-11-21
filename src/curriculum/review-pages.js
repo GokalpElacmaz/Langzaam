@@ -6,6 +6,7 @@
  */
 import { words as plannedWords } from './plan.js';
 import { practiceModules } from './practice/index.js';
+import { recallCue } from './recall-cues.js';
 
 const glosses = new Map([
   ...practiceModules.flatMap((module) => module.entries.map(({ word }) => [word.id, word])),
@@ -29,7 +30,7 @@ export function recallPages(ids, { title = 'Words from earlier lessons', grammar
   return groups(entries(ids), size).map((batch, i, all) => ({
     type: 'drill', title: all.length > 1 ? `${title} (${i + 1})` : title, grammar,
     instruction: 'Type the Dutch word from an earlier lesson. Nouns with de or het, verbs as the infinitive.',
-    items: batch.map((word) => ({ en: cue(word), answer: head(word) })),
+    items: batch.map((word) => ({ en: recallCue(word, cue(word)), answer: head(word) })),
     explanation: 'These words come from earlier lessons. Retrieve each one before you check; a word you find hard comes back in A little review.',
   }));
 }

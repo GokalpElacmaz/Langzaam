@@ -60,7 +60,7 @@ export default {
   ],
   thirdExamples: {
     fotografie: ['Sinds Emma aan fotografie doet, kijkt zij anders naar de wereld.', 'Since Emma took up photography, she looks at the world differently.'],
-    lens: ['De lens die zij van haar vader kreeg, is ouder dan zij.', 'The lens she got from her father is older than she is.'],
+    lens: ['De lens die zij van haar vader kreeg, is ouder dan zij.', 'The lens she got from her father is older than she is.', ['De lens die zij van haar vader kreeg, is ouder dan zij is.', 'De lens die zij kreeg van haar vader, is ouder dan zij.', 'De lens die zij kreeg van haar vader, is ouder dan zij is.']],
     flits: ['Door de flits zijn alle ogen op de foto rood.', 'Because of the flash all the eyes in the photo are red.'],
     statief: ['Omdat het donker was, zette zij de camera op een statief.', 'Because it was dark, she put the camera on a tripod.'],
     belichting: ['Hoewel de belichting slecht was, is de foto toch mooi.', 'Although the exposure was bad, the photo is still beautiful.'],
@@ -72,7 +72,7 @@ export default {
     filter: ['De filter die zij kiest, maakt de foto warmer.', 'The filter she chooses makes the photo warmer.'],
     tegenlicht: ['Als je in tegenlicht fotografeert, is het gezicht te donker.', 'If you photograph against the light, the face is too dark.'],
     compositie: ['Een goede compositie is belangrijker dan een dure camera.', 'A good composition is more important than an expensive camera.'],
-    achtergrond: ['Op de achtergrond van de foto staat een man die naar de camera kijkt.', 'In the background of the photo there is a man looking at the camera.'],
+    achtergrond: ['Op de achtergrond van de foto staat een man die naar de camera kijkt.', 'In the background of the photo there is a man looking at the camera.', ['Op de achtergrond van de foto staat er een man die naar de camera kijkt.', 'Er staat op de achtergrond van de foto een man die naar de camera kijkt.']],
     voorgrond: ['Zet iets op de voorgrond, zodat de foto mooier wordt.', 'Put something in the foreground, so that the photo gets nicer.'],
     poseren: ['De kinderen wilden niet poseren, omdat zij liever speelden.', 'The children didn\'t want to pose, because they preferred playing.'],
     schaduw: ['Omdat het heel warm was, zaten wij in de schaduw.', 'Because it was very warm, we sat in the shade.'],

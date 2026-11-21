@@ -67,7 +67,7 @@ export default {
     deegroller: ['Toen zij geen deegroller had, nam zij een fles.', 'When she had no rolling pin, she took a bottle.'],
     korst: ['Hoewel de korst zwart is, is het brood binnen nog goed.', 'Although the crust is black, the bread is still fine inside.'],
     kruim: ['Vers brood heeft een zacht kruim.', 'Fresh bread has a soft inside.'],
-    glazuur: ['Het glazuur dat op de taart zit, is van suiker en citroen.', 'The icing on the cake is made of sugar and lemon.'],
+    glazuur: ['Het glazuur dat op de taart zit, is van suiker en citroen.', 'The icing on the cake is made of sugar and lemon.', ['Het glazuur dat op de taart zit, is gemaakt van suiker en citroen.', 'Het glazuur dat op de taart zit, is van suiker en citroen gemaakt.']],
     slagroom: ['De slagroom die op het gebak ligt, is heel vers.', 'The cream on the pastries is very fresh.'],
     vanille: ['Wafels met vanille zijn lekkerder dan wafels zonder.', 'Waffles with vanilla are tastier than waffles without.'],
     kaneel: ['Omdat het winter is, doet Bram extra kaneel in de taart.', 'Because it is winter, Bram puts extra cinnamon in the cake.'],
@@ -77,7 +77,7 @@ export default {
     banketbakker: ['De banketbakker bij wie wij onze taarten kopen, is heel bekend.', 'The pastry chef we buy our cakes from is very well known.'],
     gebak: ['Er werd veel gebak verkocht, omdat het zondag was.', 'A lot of cake was sold, because it was Sunday.'],
     brownie: ['Hoewel de brownie klein is, zit er veel chocolade in.', 'Although the brownie is small, there is a lot of chocolate in it.'],
-    bakvorm: ['Als de bakvorm te klein is, past het beslag er niet in.', 'If the tin is too small, the batter doesn\'t fit in it.'],
+    bakvorm: ['Als de bakvorm te klein is, past het beslag er niet in.', 'If the tin is too small, the batter doesn\'t fit in it.', ['Als de bakvorm te klein is, dan past het beslag er niet in.']],
     bakpapier: ['Zonder bakpapier gaan de koekjes kapot.', 'Without baking paper the biscuits break.'],
   },
   finalRound: [

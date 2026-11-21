@@ -57,7 +57,7 @@ export default {
   ],
   thirdExamples: {
     huisarts: ['Zou de huisarts vandaag nog tijd hebben?', 'Would the GP still have time today?'],
-    specialist: ['De huisarts stuurt Tom naar een specialist, want hij weet het niet.', 'The GP sends Tom to a specialist, because he doesn\'t know.'],
+    specialist: ['De huisarts stuurt Tom naar een specialist, want hij weet het niet.', 'The GP sends Tom to a specialist, because he doesn\'t know.', ['De huisarts stuurt Tom naar een specialist, omdat hij het niet weet.']],
     verpleger: ['Kunt u de verpleger even bellen, meneer?', 'Could you just call the nurse, sir?'],
     operatie: ['Voordat de operatie begon, had Sofie niets gegeten.', 'Before the operation began, Sofie had eaten nothing.'],
     opereren: ['Zij moeten opa morgen opereren, want zijn knie is kapot.', 'They have to operate on grandpa tomorrow, because his knee is damaged.'],
@@ -73,7 +73,7 @@ export default {
     wachtzaal: ['Gaat u maar even in de wachtzaal zitten.', 'Just take a seat in the waiting room.'],
     antibiotica: ['Neem de antibiotica een week, ook als u zich beter voelt.', 'Take the antibiotics for a week, even if you feel better.'],
     hartaanval: ['Nadat hij een hartaanval had gehad, ging opa elke dag wandelen.', 'After he had had a heart attack, grandpa went walking every day.'],
-    maag: ['Ik heb pijn in mijn maag, want ik heb te veel gegeten.', 'I have a stomach ache, because I have eaten too much.'],
+    maag: ['Ik heb pijn in mijn maag, want ik heb te veel gegeten.', 'I have a stomach ache, because I have eaten too much.', ['Ik heb pijn in mijn maag, omdat ik te veel heb gegeten.', 'Ik heb pijn in mijn maag, omdat ik te veel gegeten heb.']],
     misselijk: ['Ik voel me misselijk; mag ik even buiten gaan zitten?', 'I feel sick; may I go and sit outside for a moment?'],
     duizelig: ['Was u gisteren ook al duizelig, mevrouw?', 'Were you already dizzy yesterday too, madam?'],
   },

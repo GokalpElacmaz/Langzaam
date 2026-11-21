@@ -59,7 +59,7 @@ export default {
     { nl: 'Ines vraagt: “Hoeveel zakgeld krijg je?”', task: 'Report the question: begin with Ines vraagt de tiener hoeveel.', answer: 'Ines vraagt de tiener hoeveel zakgeld hij krijgt.', accept: ['Ines vraagt de tiener hoeveel zakgeld ze krijgt.', 'Ines vraagt de tiener hoeveel zakgeld zij krijgt.'] },
   ],
   thirdExamples: {
-    puberteit: ['Sinds hun kind in de puberteit is, is er vaak ruzie thuis.', 'Since their child reached puberty, there are often arguments at home.'],
+    puberteit: ['Sinds hun kind in de puberteit is, is er vaak ruzie thuis.', 'Since their child reached puberty, there are often arguments at home.', ['Sinds hun kind in de puberteit is, is er thuis vaak ruzie.']],
     puber: ['Een puber die tot twaalf uur slaapt, is niet lui.', 'An adolescent who sleeps until twelve is not lazy.'],
     tiener: ['Toen ik een tiener was, had ik nog geen gsm.', 'When I was a teenager, I didn\'t have a mobile phone yet.'],
     peuter: ['Hoewel de peuter moe is, wil hij niet slapen.', 'Although the toddler is tired, he doesn\'t want to sleep.'],
@@ -76,7 +76,7 @@ export default {
     'ruziën': ['Terwijl de ouders koken, ruziën de kinderen in de tuin.', 'While the parents are cooking, the children are arguing in the garden.'],
     kinderopvang: ['De kinderopvang, die naast het station is, is altijd vol.', 'The day care, which is next to the station, is always full.'],
     oppas: ['Als de oppas niet kan komen, blijft vader thuis.', 'If the babysitter can\'t come, father stays at home.'],
-    kinderwagen: ['De kinderwagen die zij van haar zus kreeg, is nog als nieuw.', 'The pram she got from her sister is still as good as new.'],
+    kinderwagen: ['De kinderwagen die zij van haar zus kreeg, is nog als nieuw.', 'The pram she got from her sister is still as good as new.', ['De kinderwagen die zij van haar zus kreeg, is nog zo goed als nieuw.', 'De kinderwagen die zij van haar zus kreeg, is nog steeds als nieuw.', 'De kinderwagen die zij van haar zus kreeg, is nog altijd als nieuw.', 'De kinderwagen die zij kreeg van haar zus, is nog als nieuw.']],
     vroedvrouw: ['De vroedvrouw zei dat de baby gezond en sterk was.', 'The midwife said that the baby was healthy and strong.'],
     borstvoeding: ['Omdat de baby honger heeft, krijgt hij borstvoeding.', 'Because the baby is hungry, he is breastfed.'],
   },

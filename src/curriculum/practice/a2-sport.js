@@ -56,7 +56,7 @@ export default {
     { nl: 'Wie is de ___ van dit jaar?', en: 'Who is the champion this year?', answer: 'kampioen' },
   ],
   thirdExamples: {
-    sportschool: ['Lotte gaat niet graag naar de sportschool, want zij fietst liever buiten.', 'Lotte does not like going to the gym, because she prefers cycling outside.'],
+    sportschool: ['Lotte gaat niet graag naar de sportschool, want zij fietst liever buiten.', 'Lotte does not like going to the gym, because she prefers cycling outside.', ['Lotte gaat niet graag naar de sportschool, omdat zij liever buiten fietst.']],
     training: ['Omdat het regent, is de training vandaag binnen.', 'Because it is raining, the training is inside today.'],
     trainer: ['De trainer zegt dat Bram sneller moet lopen.', 'The coach says that Bram has to run faster.'],
     hardlopen: ['Met nieuwe schoenen kan ik beter hardlopen.', 'With new shoes I can run better.'],

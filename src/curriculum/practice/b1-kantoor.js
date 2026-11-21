@@ -56,7 +56,7 @@ export default {
     { nl: 'Waar is mijn ___?', en: 'Where is my bunch of keys?', answer: 'sleutelbos' },
   ],
   thirdExamples: {
-    map: ['Voordat je naar huis gaat, leg je de map in de kast.', 'Before you go home, you put the folder in the cupboard.'],
+    map: ['Voordat je naar huis gaat, leg je de map in de kast.', 'Before you go home, you put the folder in the cupboard.', ['Voor je naar huis gaat, leg je de map in de kast.']],
     dossier: ['Hoewel het dossier dik is, leest Bram alles.', 'Although the file is thick, Bram reads everything.'],
     nietmachine: ['De nietmachine is kapot, dus ik gebruik een paperclip.', 'The stapler is broken, so I use a paperclip.'],
     nietje: ['Haal het nietje uit de brief, voordat je hem scant.', 'Take the staple out of the letter before you scan it.'],

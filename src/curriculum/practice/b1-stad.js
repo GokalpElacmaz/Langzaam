@@ -62,7 +62,7 @@ export default {
     wijk: ['De wijk waar ik ben opgegroeid, is veranderd.', 'The neighbourhood where I grew up has changed.'],
     parkeergarage: ['De parkeergarage moet vernieuwd worden.', 'The car park has to be renovated.'],
     fontein: ['Noor gooit een munt in de fontein.', 'Noor throws a coin into the fountain.'],
-    monument: ['Het monument dat op het plein staat, werd na de oorlog gebouwd.', 'The monument on the square was built after the war.'],
+    monument: ['Het monument dat op het plein staat, werd na de oorlog gebouwd.', 'The monument on the square was built after the war.', ['Het monument dat op het plein staat, werd gebouwd na de oorlog.']],
     kathedraal: ['In de kathedraal hangt een heel oud schilderij.', 'In the cathedral there is a very old painting.'],
     gracht: ['Er ligt een boot in de gracht.', 'There is a boat in the canal.'],
     kade: ['Op de kade wordt elke zondag een markt gehouden.', 'Every Sunday a market is held on the quay.'],
@@ -75,7 +75,7 @@ export default {
     binnenstad: ['De binnenstad wordt elke ochtend schoongemaakt.', 'The city centre is cleaned every morning.'],
     poort: ['Door die poort kom je in de oude stad.', 'Through that gate you come into the old town.'],
     speeltuin: ['De speeltuin is gesloten, omdat hij vernieuwd wordt.', 'The playground is closed, because it is being renovated.'],
-    straatlamp: ['Er is een straatlamp kapot, en nu is het donker op straat.', 'A street lamp is broken, and now it is dark in the street.'],
+    straatlamp: ['Er is een straatlamp kapot, en nu is het donker op straat.', 'A street lamp is broken, and now it is dark in the street.', ['Een straatlamp is kapot, en nu is het donker op straat.', 'Er is een straatlamp kapot, en het is nu donker op straat.', 'Een straatlamp is kapot, en het is nu donker op straat.', 'Er is een straatlamp kapot, en nu is het donker in de straat.']],
   },
   finalRound: [
     { nl: 'Het voetpad ___ morgen vernieuwd.', cue: 'worden', en: 'The pavement is being renovated tomorrow.', answer: 'wordt' },

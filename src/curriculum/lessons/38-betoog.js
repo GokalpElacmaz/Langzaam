@@ -423,7 +423,7 @@ export default [
     instruction: 'Words and grammar from earlier lessons, mixed. Type every answer.',
     items: [
       { nl: 'De docent vroeg: “Is de conclusie klaar?”', task: 'Report it with backshift: “De docent vroeg …”', answer: 'De docent vroeg of de conclusie klaar was.' },
-      { en: 'Writing an essay is something special: every paragraph needs a reason and evidence.', answer: 'Het schrijven van een betoog is iets bijzonders: elke alinea heeft een reden en een bewijs nodig.' },
+      { en: 'Writing an essay is something special: every paragraph needs a reason and evidence.', answer: 'Het schrijven van een betoog is iets bijzonders: elke alinea heeft een reden en een bewijs nodig.', accept: ['Het schrijven van een betoog is iets bijzonders: elke alinea heeft een reden en bewijs nodig.'] },
       { en: 'Both the introduction and the conclusion are important; after all, the reader reads them first.', answer: 'Zowel de inleiding als de conclusie zijn belangrijk; de lezer leest ze tenslotte eerst.', accept: ['Zowel de inleiding als de conclusie is belangrijk; de lezer leest ze tenslotte eerst.'] },
     ],
   },

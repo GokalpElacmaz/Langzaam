@@ -83,7 +83,7 @@ export default [
       { en: 'the traffic jam', answer: 'de file' },
       { en: 'a million', answer: 'een miljoen' },
       { en: 'rich', answer: 'rijk' },
-      { en: 'happy', answer: 'gelukkig' },
+      { en: 'happy (content with your life)', answer: 'gelukkig' },
       { en: 'free, off', answer: 'vrij' },
       { en: 'far', answer: 'ver' },
     ],

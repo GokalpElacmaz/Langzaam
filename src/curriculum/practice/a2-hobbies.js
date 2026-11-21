@@ -66,7 +66,7 @@ export default {
     bal: ['Het kind zoekt de bal, maar hij is in de tuin.', 'The child is looking for the ball, but it is in the garden.'],
     gitaar: ['Bram wil gitaar leren spelen, maar hij is altijd moe.', 'Bram wants to learn to play the guitar, but he is always tired.'],
     piano: ['Opa speelt elke avond piano in de woonkamer.', 'Grandpa plays the piano in the living room every evening.'],
-    viool: ['Ik hoop dat de viool niet kapot is, want het concert is morgen.', 'I hope the violin is not broken, because the concert is tomorrow.'],
+    viool: ['Ik hoop dat de viool niet kapot is, want het concert is morgen.', 'I hope the violin is not broken, because the concert is tomorrow.', ['Ik hoop dat de viool niet kapot is, want morgen is het concert.', 'Ik hoop dat de viool niet kapot is, omdat het concert morgen is.']],
     lied: ['Weet jij wanneer het nieuwe lied op de radio komt?', 'Do you know when the new song comes on the radio?'],
     concert: ['Bram is niet naar het concert gegaan, omdat hij ziek is.', 'Bram did not go to the concert, because he is ill.'],
     toneel: ['Op het toneel staan een piano en een rode stoel.', 'On the stage there are a piano and a red chair.'],

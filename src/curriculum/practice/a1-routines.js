@@ -52,7 +52,7 @@ export default {
     staan: ['Om acht uur staat Lotte bij de bushalte, maar de bus komt niet.', 'At eight o\'clock Lotte is standing at the bus stop, but the bus is not coming.'],
     nemen: ['Neem jij morgen de trein of de bus naar Gent?', 'Are you taking the train or the bus to Ghent tomorrow?'],
     geven: ['Op zondag geeft Noor haar vriendin een mooi boek.', 'On Sunday Noor gives her friend a beautiful book.'],
-    doen: ['Wat doen jullie op zaterdag? Wij wandelen in het park.', 'What do you do on Saturday? We walk in the park.'],
+    doen: ['Wat doen jullie op zaterdag? Wij wandelen in het park.', 'What do you (plural) do on Saturday? We walk in the park.'],
     maken: ['In de keuken maakt Bram pasta en Lotte leest de krant.', 'In the kitchen Bram makes pasta and Lotte reads the newspaper.'],
     gebruiken: ['Mag ik jouw pen gebruiken? Mijn pen is kapot.', 'May I use your pen? My pen is broken.'],
     wassen: ['Op zaterdag wassen wij de auto voor het huis.', 'On Saturday we wash the car in front of the house.'],

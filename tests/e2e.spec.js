@@ -51,9 +51,10 @@ async function readLesson(page, lesson, { mistakes = false, mobile = false, seen
       if (['picture', 'arrange', 'drill'].includes(step.type)) {
         await expect(page.getByRole('button', { name: 'Turn the page', exact: true })).toHaveCount(0);
         if (mistakes && step.type === 'drill') {
-          // Checking an empty drill marks every item and offers the answers.
+          // Checking an empty drill leaves the empty boxes alone and offers the answers.
           await page.getByRole('button', { name: 'Check my answers', exact: true }).click();
-          await expect(page.getByRole('status')).toContainText(step.items.length > 1 ? `${step.items.length} of ${step.items.length} still need work.` : 'Not yet.');
+          await expect(page.getByRole('status')).toContainText('Nothing to check yet.');
+          await expect(page.locator('.drill-mark.wrong')).toHaveCount(0);
           await page.getByRole('button', { name: 'Show me the answers' }).click();
           await expect(page.locator('.drill-reveal').first()).toBeVisible();
         }

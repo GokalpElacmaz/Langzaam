@@ -10,6 +10,7 @@ export { courseLevels, vocabularyGoal } from './curriculum/levels.js';
 import { grammarPoints, images as coreImages, lessonPlan, names, speakerVoices, voices, volumes, words as plannedWords } from './curriculum/plan.js';
 import { practiceArt } from './curriculum/practice/art.js';
 import { fillBlank, stripMarkup, tokenize } from './curriculum/text.js';
+import { answerGaps } from './curriculum/answers.js';
 import { practiceModules } from './curriculum/practice/index.js';
 import { buildPracticeLesson } from './curriculum/practice/build-lesson.js';
 import { addCoreFinalChallenges } from './curriculum/final-challenges.js';
@@ -112,6 +113,18 @@ export function itemModel(item, step = {}) {
   const kind = item.listen ? 'listen' : item.label ? 'row' : blank ? 'cloze' : item.nl ? 'transform' : item.en ? 'translate' : 'picture';
   const spoken = item.listen || (item.label ? `${item.label} ${answer}` : blank ? item.nl.replace('___', answer) : kind === 'transform' && !choices ? answer : kind === 'translate' || kind === 'picture' ? answer : null);
   return { kind, choices, answer, spoken, task: item.task || step.task };
+}
+
+/**
+ * The tracked words a wrong answer got wrong. For a typed sentence these are the words of the nearest accepted
+ * answer that are missing from it, so one slip does not send the whole sentence back to review. For a gap, a verb
+ * form or a choice it is the answer itself. `all` (every word of the item) is used when nothing was typed.
+ */
+export function missedWords(item, value, step, all) {
+  const model = itemModel(item, step);
+  if (!String(value).trim()) return all;
+  if (model.choices || !String(model.answer).trim().includes(' ')) return wordsIn(model.answer);
+  return wordsIn(answerGaps(value, item, model).join(' '));
 }
 
 /** The Dutch a single drill item shows or expects, split into what is spoken and what is only checked. */

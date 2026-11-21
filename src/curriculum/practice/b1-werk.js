@@ -69,7 +69,7 @@ export default {
     uitzendkantoor: ['Het uitzendkantoor waar Karim werk vond, is in de stad.', 'The temping agency where Karim found work is in town.'],
     overuren: ['Alles wat je na vijf uur werkt, zijn overuren.', 'Everything you work after five o\'clock is overtime.'],
     nachtploeg: ['De mensen die in de nachtploeg werken, slapen in de ochtend.', 'The people who work the night shift sleep in the morning.'],
-    vakantiedag: ['Ik zou graag een vakantiedag nemen voor de verjaardag van mijn moeder.', 'I would like to take a day off for my mother\'s birthday.'],
+    vakantiedag: ['Ik zou graag een vakantiedag nemen voor de verjaardag van mijn moeder.', 'I would like to take a day off for my mother\'s birthday.', ['Ik zou graag voor de verjaardag van mijn moeder een vakantiedag nemen.', 'Ik zou graag een vakantiedag willen nemen voor de verjaardag van mijn moeder.']],
     ziekteverlof: ['Na zijn operatie was Tom drie weken met ziekteverlof.', 'After his operation Tom was on sick leave for three weeks.'],
     kantine: ['De kantine waar wij eten, is naast de fabriek.', 'The canteen where we eat is next to the factory.'],
     directeur: ['Wilt u even wachten? De directeur komt meteen.', 'Would you wait a moment? The director is coming straight away.'],

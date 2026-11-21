@@ -65,7 +65,7 @@ export const finalChallenges = {
       rewrite('dragen', 'Het kind draagt een tas.', 'Add morgen at the beginning and describe the bag as new.', 'Morgen draagt het kind een nieuwe tas.'),
     ], [
       say('krant', 'Today Lotte is reading the newspaper at home, but Bram is walking to the station.', 'Vandaag leest Lotte thuis de krant, maar Bram loopt naar het station.', ['Vandaag leest Lotte de krant thuis, maar Bram loopt naar het station.']),
-      say('wandelen', 'Tomorrow we are not cycling to school, but we are walking to the park.', 'Morgen fietsen wij niet naar school, maar wij wandelen naar het park.'),
+      say('wandelen', 'Tomorrow we are not cycling to school, but we are walking to the park.', 'Morgen fietsen wij niet naar school, maar wij wandelen naar het park.', ['Morgen fietsen wij niet naar school, maar wandelen wij naar het park.']),
       say('potlood', 'Where are you looking for my new pencil today? (one person)', 'Waar zoek jij vandaag mijn nieuwe potlood?'),
       say('fles', 'Now Bram fetches a bottle of water, and then he opens the door.', 'Nu haalt Bram een fles water en dan opent hij de deur.'),
     ],
@@ -131,7 +131,7 @@ export const finalChallenges = {
     ], [
       say('zomer', 'In summer we like swimming, but in winter we stay inside. (use zijn for stay)', 'In de zomer zwemmen wij graag, maar in de winter zijn wij binnen.'),
       say('wind', 'Today there is a lot of wind, but it is not cold.', 'Vandaag is er veel wind, maar het is niet koud.'),
-      say('nat', 'On Monday at eight o’clock Lotte goes to school with a wet coat.', 'Op maandag om acht uur gaat Lotte met een natte jas naar school.'),
+      say('nat', 'On Monday at eight o’clock Lotte goes to school with a wet coat.', 'Op maandag om acht uur gaat Lotte met een natte jas naar school.', ['Op maandag om acht uur gaat Lotte naar school met een natte jas.', 'Op maandag gaat Lotte om acht uur met een natte jas naar school.', 'Op maandag gaat Lotte om acht uur naar school met een natte jas.']),
       say('sneeuw', 'Can your brother cycle in the snow, or does he want to walk? (use jouw)', 'Kan jouw broer in de sneeuw fietsen of wil hij lopen?'),
     ],
   ],
@@ -168,9 +168,9 @@ export const finalChallenges = {
       rewrite('maand', 'Er is een maand.', 'Ask whether there are twelve months in a year.', 'Zijn er twaalf maanden in een jaar?'),
       rewrite('avond', 'Lotte moet in de avond werken.', 'Ask a yes/no question and make werken negative.', 'Moet Lotte in de avond niet werken?', ['Moet Lotte niet in de avond werken?']),
     ], [
-      say('februari', 'In February my brother works at home, but in March he goes to Brussels.', 'In februari werkt mijn broer thuis, maar in maart gaat hij naar Brussel.'),
+      say('februari', 'In February my brother works at home, but in March he goes to Brussels.', 'In februari werkt mijn broer thuis, maar in maart gaat hij naar Brussel.', ['In februari werkt mijn broer thuis, maar hij gaat in maart naar Brussel.']),
       say('minuut', 'Can you wait ten minutes on Tuesday morning? (one person; use op dinsdag in de ochtend)', 'Kan jij op dinsdag in de ochtend tien minuten wachten?'),
-      say('juli', 'In July we want to swim every day, but in December we cannot swim outside.', 'In juli willen wij elke dag zwemmen, maar in december kunnen wij niet buiten zwemmen.'),
+      say('juli', 'In July we want to swim every day, but in December we cannot swim outside.', 'In juli willen wij elke dag zwemmen, maar in december kunnen wij niet buiten zwemmen.', ['In juli willen wij elke dag zwemmen, maar wij kunnen in december niet buiten zwemmen.', 'In juli willen wij elke dag zwemmen, maar in december kunnen wij buiten niet zwemmen.']),
       say('datum', 'What is the date, and at what time must your mother work? (use jouw)', 'Wat is de datum en hoe laat moet jouw moeder werken?'),
     ],
   ],
@@ -184,7 +184,7 @@ export const finalChallenges = {
       say('tegenover', 'The bakery is opposite the station, but the pharmacy is next to the hospital.', 'De bakker is tegenover het station, maar de apotheek is naast het ziekenhuis.'),
       say('rechtdoor', 'Today you must go straight ahead, and then you can go left. (one person)', 'Vandaag moet jij rechtdoor gaan en dan kan jij links gaan.'),
       say('tussen', 'Are there two trees between the entrance and the exit?', 'Zijn er twee bomen tussen de ingang en de uitgang?'),
-      say('kruispunt', 'Tomorrow we cannot cycle at the crossroads: there is a lot of traffic.', 'Morgen kunnen wij niet op het kruispunt fietsen: er is veel verkeer.'),
+      say('kruispunt', 'Tomorrow we cannot cycle at the crossroads: there is a lot of traffic.', 'Morgen kunnen wij niet op het kruispunt fietsen: er is veel verkeer.', ['Morgen kunnen wij op het kruispunt niet fietsen: er is veel verkeer.']),
     ],
   ],
   'a1-elke-dag': [
@@ -197,7 +197,7 @@ export const finalChallenges = {
       say('poetsen', 'In the morning we wash our faces, and then we brush our teeth.', 'In de ochtend wassen wij ons gezicht en dan poetsen wij onze tanden.'),
       say('beginnen', 'At what time does your brother begin, and at what time must he stop? (use jouw)', 'Hoe laat begint jouw broer en hoe laat moet hij stoppen?'),
       say('bezoeken', 'On Sunday we want to visit our mother, but she must work.', 'Op zondag willen wij onze moeder bezoeken, maar zij moet werken.'),
-      say('gebruiken', 'Today you cannot use my bicycle, but you can take the bus. (one person)', 'Vandaag kan jij mijn fiets niet gebruiken, maar jij kan de bus nemen.'),
+      say('gebruiken', 'Today you cannot use my bicycle, but you can take the bus. (one person)', 'Vandaag kan jij mijn fiets niet gebruiken, maar jij kan de bus nemen.', ['Vandaag kan jij mijn fiets niet gebruiken, maar jij kunt de bus nemen.']),
     ],
   ],
   'a1-school-werk': [
@@ -208,7 +208,7 @@ export const finalChallenges = {
       rewrite('agenda', 'De agenda is in mijn tas.', 'Replace de agenda with a possessive for Bram and ask where it is.', 'Waar is zijn agenda?'),
     ], [
       say('cursus', 'Tomorrow my sister begins a new course, but she has no computer.', 'Morgen begint mijn zus een nieuwe cursus, maar zij heeft geen computer.'),
-      say('leraar', 'Can our teacher help with the exercise, or must we work at home?', 'Kan onze leraar met de oefening helpen of moeten wij thuis werken?'),
+      say('leraar', 'Can our teacher help with the exercise, or must we work at home?', 'Kan onze leraar met de oefening helpen of moeten wij thuis werken?', ['Kan onze leraar helpen met de oefening of moeten wij thuis werken?']),
       say('kantoor', 'At the office there are three students, and they must work on their laptops.', 'Op kantoor zijn er drie studenten en zij moeten op hun laptops werken.', ['Op het kantoor zijn er drie studenten en zij moeten op hun laptops werken.']),
       say('toets', 'At what time is the test, and where is my new notebook?', 'Hoe laat is de toets en waar is mijn nieuwe schrift?'),
     ],
@@ -223,7 +223,7 @@ export const finalChallenges = {
       say('paspoort', 'Tomorrow we want to travel, but my brother does not have his passport.', 'Morgen willen wij reizen, maar mijn broer heeft zijn paspoort niet.'),
       say('vertraging', 'The train is delayed, and we must wait on the platform. (use heeft vertraging)', 'De trein heeft vertraging en wij moeten op het perron wachten.'),
       say('huren', 'Can you rent two bicycles at the hotel, or must we walk? (one person)', 'Kan jij twee fietsen bij het hotel huren of moeten wij lopen?', ['Kan jij bij het hotel twee fietsen huren of moeten wij lopen?']),
-      say('vertrek', 'On Monday our departure is at eight o’clock and our arrival is at ten o’clock.', 'Op maandag is ons vertrek om acht uur en onze aankomst is om tien uur.'),
+      say('vertrek', 'On Monday our departure is at eight o’clock and our arrival is at ten o’clock.', 'Op maandag is ons vertrek om acht uur en onze aankomst is om tien uur.', ['Op maandag is ons vertrek om acht uur en is onze aankomst om tien uur.']),
     ],
   ],
   'a1-beschrijven': [
@@ -233,9 +233,9 @@ export const finalChallenges = {
       rewrite('moeilijk', 'De oefening is moeilijk.', 'Make oefening plural and make the sentence negative.', 'De oefeningen zijn niet moeilijk.'),
       rewrite('boos', 'Bram is boos.', 'Begin with vandaag, replace Bram with hij, and make it negative.', 'Vandaag is hij niet boos.'),
     ], [
-      say('lang', 'Today we walk in a long, narrow street, but we do not walk fast.', 'Vandaag lopen wij in een lange, smalle straat, maar wij lopen niet snel.'),
+      say('lang', 'Today we walk in a long, narrow street, but we do not walk fast.', 'Vandaag lopen wij in een lange, smalle straat, maar wij lopen niet snel.', ['Vandaag wandelen wij in een lange, smalle straat, maar wij wandelen niet snel.']),
       say('bang', 'The small child is afraid, but the big dog is sweet.', 'Het kleine kind is bang, maar de grote hond is lief.'),
-      say('druk', 'Can your brother work in a busy office, or does he want to work at home? (use jouw)', 'Kan jouw broer in een druk kantoor werken of wil hij thuis werken?'),
+      say('druk', 'Can your brother work in a busy office, or does he want to work at home? (use jouw)', 'Kan jouw broer in een druk kantoor werken of wil hij thuis werken?', ['Kan jouw broer werken in een druk kantoor of wil hij thuis werken?']),
       say('lekker', 'The rice is tasty, but the bread is hard and the coffee is cold.', 'De rijst is lekker, maar het brood is hard en de koffie is koud.'),
     ],
   ],
@@ -249,7 +249,7 @@ Object.assign(finalChallenges, {
       rewrite('lift', 'Wij gaan met de lift naar de verdieping.', 'Use the perfect tense and begin with gisteren.', 'Gisteren zijn wij met de lift naar de verdieping gegaan.'),
       rewrite('waarborg', 'Bram heeft de waarborg.', 'Add moeten betalen, make the payment negative, and begin with vandaag.', 'Vandaag moet Bram de waarborg niet betalen.'),
     ], [
-      say('kelder', 'Yesterday we saw a flat with a small cellar and a big attic.', 'Gisteren hebben wij een appartement met een kleine kelder en een grote zolder gezien.'),
+      say('kelder', 'Yesterday we saw a flat with a small cellar and a big attic.', 'Gisteren hebben wij een appartement met een kleine kelder en een grote zolder gezien.', ['Gisteren hebben wij een appartement gezien met een kleine kelder en een grote zolder.']),
       say('verwarming', 'Have you seen the heating, or must we go to the flat? (one person)', 'Heb jij de verwarming gezien of moeten wij naar het appartement gaan?'),
       say('voordeur', 'In the morning Lotte went to the front door, but she found no parcel.', 'In de ochtend is Lotte naar de voordeur gegaan, maar zij heeft geen pakket gevonden.'),
       say('terras', 'On Saturday we worked on the terrace, and then we drank coffee in the garden.', 'Op zaterdag hebben wij op het terras gewerkt en dan hebben wij koffie in de tuin gedronken.', ['Op zaterdag hebben wij op het terras gewerkt en dan hebben wij in de tuin koffie gedronken.']),
@@ -264,7 +264,7 @@ Object.assign(finalChallenges, {
     ], [
       say('bruiloft', 'On Saturday our aunt went to the wedding by train.', 'Op zaterdag is onze tante met de trein naar de bruiloft gegaan.'),
       say('kaars', 'Yesterday I bought twelve candles, but my sister made the cake.', 'Gisteren heb ik twaalf kaarsen gekocht, maar mijn zus heeft de taart gemaakt.'),
-      say('boeket', 'Has your uncle bought a bouquet for the bride, or has he bought a book? (use jouw)', 'Heeft jouw oom een boeket voor de bruid gekocht of heeft hij een boek gekocht?'),
+      say('boeket', 'Has your uncle bought a bouquet for the bride, or has he bought a book? (use jouw)', 'Heeft jouw oom een boeket voor de bruid gekocht of heeft hij een boek gekocht?', ['Heeft jouw oom voor de bruid een boeket gekocht of heeft hij een boek gekocht?', 'Heeft jouw oom een boeket gekocht voor de bruid of heeft hij een boek gekocht?']),
       say('verjaardag', 'On my birthday our family ate in the garden and drank tea. (use gezin)', 'Op mijn verjaardag heeft ons gezin in de tuin gegeten en thee gedronken.', ['Op mijn verjaardag heeft ons gezin in de tuin gegeten en heeft het thee gedronken.']),
     ],
   ],
@@ -276,9 +276,9 @@ Object.assign(finalChallenges, {
       rewrite('citroen', 'Lotte koopt citroenen.', 'Use the perfect, begin with vandaag, and say she bought no lemons.', 'Vandaag heeft Lotte geen citroenen gekocht.'),
     ], [
       say('paprika', 'Yesterday we bought three red peppers and two green courgettes at the market.', 'Gisteren hebben wij drie rode paprika’s en twee groene courgettes op de markt gekocht.', ['Gisteren hebben wij op de markt drie rode paprika’s en twee groene courgettes gekocht.']),
-      say('knoflook', 'Have you cooked with garlic and onions, or have you made bread? (one person)', 'Heb jij met knoflook en uien gekookt of heb jij brood gemaakt?'),
+      say('knoflook', 'Have you cooked with garlic and onions, or have you made bread? (one person)', 'Heb jij met knoflook en uien gekookt of heb jij brood gemaakt?', ['Heb jij gekookt met knoflook en uien of heb jij brood gemaakt?']),
       say('meloen', 'On Saturday Lotte went to the market, but she bought no melon.', 'Op zaterdag is Lotte naar de markt gegaan, maar zij heeft geen meloen gekocht.'),
-      say('champignon', 'Today we must buy mushrooms, but yesterday we already bought broccoli.', 'Vandaag moeten wij champignons kopen, maar gisteren hebben wij al broccoli gekocht.'),
+      say('champignon', 'Today we must buy mushrooms, but yesterday we already bought broccoli.', 'Vandaag moeten wij champignons kopen, maar gisteren hebben wij al broccoli gekocht.', ['Vandaag moeten wij champignons kopen, maar wij hebben gisteren al broccoli gekocht.']),
     ],
   ],
   'a2-restaurant': [
@@ -290,8 +290,8 @@ Object.assign(finalChallenges, {
     ], [
       say('ober', 'The waiter says that the main course is hot, but we have not received any cutlery yet. (use hebben for received)', 'De ober zegt dat het hoofdgerecht warm is, maar wij hebben nog geen bestek.'),
       say('salade', 'Yesterday I ordered a salad because I do not want to eat meat.', 'Gisteren heb ik een salade besteld omdat ik geen vlees wil eten.'),
-      say('fooi', 'If the soup is tasty, I want to give the waiter a tip.', 'Als de soep lekker is, wil ik de ober een fooi geven.'),
-      say('bestelling', 'Have you asked for the bill, or must we still wait for our order? (one person)', 'Heb jij de rekening gevraagd of moeten wij nog op onze bestelling wachten?'),
+      say('fooi', 'If the soup is tasty, I want to give the waiter a tip.', 'Als de soep lekker is, wil ik de ober een fooi geven.', ['Als de soep lekker is, dan wil ik de ober een fooi geven.']),
+      say('bestelling', 'Have you asked for the bill, or must we still wait for our order? (one person)', 'Heb jij de rekening gevraagd of moeten wij nog op onze bestelling wachten?', ['Heb jij om de rekening gevraagd of moeten wij nog op onze bestelling wachten?', 'Heb jij de rekening gevraagd of moeten wij nog wachten op onze bestelling?', 'Heb jij om de rekening gevraagd of moeten wij nog wachten op onze bestelling?']),
     ],
   ],
   'a2-vrije-tijd': [
@@ -314,10 +314,10 @@ Object.assign(finalChallenges, {
       rewrite('ontbijt', 'Wij eten het ontbijt in het hotel.', 'Use the perfect and begin with in de ochtend.', 'In de ochtend hebben wij het ontbijt in het hotel gegeten.', ['In de ochtend hebben wij in het hotel het ontbijt gegeten.']),
       rewrite('airconditioning', 'De airconditioning werkt niet.', 'Begin with De receptionist zegt dat.', 'De receptionist zegt dat de airconditioning niet werkt.'),
     ], [
-      say('bevestiging', 'Yesterday we read the confirmation, but we still have to pay for the overnight stay.', 'Gisteren hebben wij de bevestiging gelezen, maar wij moeten de overnachting nog betalen.'),
+      say('bevestiging', 'Yesterday we read the confirmation, but we still have to pay for the overnight stay.', 'Gisteren hebben wij de bevestiging gelezen, maar wij moeten de overnachting nog betalen.', ['Gisteren hebben wij de bevestiging gelezen, maar wij moeten nog de overnachting betalen.', 'Gisteren hebben wij de bevestiging gelezen, maar wij moeten nog voor de overnachting betalen.']),
       say('tweepersoonskamer', 'We want to reserve a double room because our children are coming too.', 'Wij willen een tweepersoonskamer reserveren omdat onze kinderen ook komen.'),
       say('receptie', 'If the hairdryer does not work, you must go to reception. (one person)', 'Als de haardroger niet werkt, moet jij naar de receptie gaan.'),
-      say('identiteitskaart', 'Have you found your identity card in the safe, or must you look in your suitcase? (one person; use jouw)', 'Heb jij jouw identiteitskaart in de kluis gevonden of moet jij in jouw koffer zoeken?'),
+      say('identiteitskaart', 'Have you found your identity card in the safe, or must you look in your suitcase? (one person; use jouw)', 'Heb jij jouw identiteitskaart in de kluis gevonden of moet jij in jouw koffer zoeken?', ['Heb jij jouw identiteitskaart gevonden in de kluis of moet jij in jouw koffer zoeken?', 'Heb jij jouw identiteitskaart in de kluis gevonden of moet jij in jouw koffer kijken?', 'Heb jij jouw identiteitskaart gevonden in de kluis of moet jij in jouw koffer kijken?']),
     ],
   ],
   'a2-huishouden': [
@@ -342,7 +342,7 @@ Object.assign(finalChallenges, {
     ], [
       say('wol', 'This jumper is warmer than my shirt, and the fabric is wool. (start De trui)', 'De trui is warmer dan mijn hemd en de stof is wol.', ['De trui is warmer dan mijn shirt en de stof is wol.']),
       say('paskamer', 'Yesterday Lotte tried on a skirt in the fitting room, but the size is not good.', 'Gisteren heeft Lotte een rok in de paskamer gepast, maar de maat is niet goed.', ['Gisteren heeft Lotte in de paskamer een rok gepast, maar de maat is niet goed.']),
-      say('ketting', 'I think that the necklace is more expensive than the ring, but the earrings are the most beautiful.', 'Ik denk dat de ketting duurder is dan de ring, maar de oorbellen zijn het mooist.'),
+      say('ketting', 'I think that the necklace is more expensive than the ring, but the earrings are the most beautiful.', 'Ik denk dat de ketting duurder is dan de ring, maar de oorbellen zijn het mooist.', ['Ik denk dat de ketting duurder is dan de ring, maar de oorbellen zijn het mooiste.', 'Ik denk dat de ketting duurder dan de ring is, maar de oorbellen zijn het mooist.', 'Ik denk dat de ketting duurder dan de ring is, maar de oorbellen zijn het mooiste.']),
       say('zak', 'Do you want to buy the jacket with the biggest pockets because it is cheaper? (one person)', 'Wil jij de jas met de grootste zakken kopen omdat hij goedkoper is?'),
     ],
   ],
@@ -353,10 +353,10 @@ Object.assign(finalChallenges, {
       rewrite('rivier', 'De rivier is lang.', 'Use the imperfect and compare with the river in Leuven using langer dan.', 'De rivier was langer dan de rivier in Leuven.'),
       rewrite('boot', 'Jij gaat met de boot naar het eiland.', 'Use the perfect and ask a yes/no question.', 'Ben jij met de boot naar het eiland gegaan?'),
     ], [
-      say('duin', 'When we were young, we walked in the dunes by the sea every summer.', 'Toen wij jong waren, liepen wij elke zomer in de duinen bij de zee.'),
+      say('duin', 'When we were young, we walked in the dunes by the sea every summer.', 'Toen wij jong waren, liepen wij elke zomer in de duinen bij de zee.', ['Toen wij jong waren, liepen wij elke zomer in de duinen aan zee.', 'Toen wij jong waren, liepen wij elke zomer in de duinen aan de zee.']),
       say('berg', 'Yesterday we saw a mountain that was bigger than the hills. (use two clauses with en: the mountain was higher)', 'Gisteren hebben wij een berg gezien en de berg was groter dan de heuvels.'),
       say('picknick', 'We wanted to have a picnic by the river, but it rained. (use een picknick maken)', 'Wij wilden een picknick bij de rivier maken, maar het regende.', ['Wij wilden bij de rivier een picknick maken, maar het regende.']),
-      say('haven', 'Did you see the big ship in the harbour when you were on holiday? (one person; use the imperfect)', 'Zag jij het grote schip in de haven toen jij op vakantie was?'),
+      say('haven', 'Did you see the big ship in the harbour when you were on holiday? (one person; use the imperfect)', 'Zag jij het grote schip in de haven toen jij op vakantie was?', ['Zag jij het grote schip in de haven toen jij met vakantie was?']),
     ],
   ],
   'a2-afspraak': [
@@ -367,9 +367,9 @@ Object.assign(finalChallenges, {
       rewrite('zalf', 'Jij gebruikt de zalf.', 'Give an instruction without jij and add op jouw knie.', 'Gebruik de zalf op jouw knie!', ['Gebruik de zalf op je knie!']),
     ], [
       say('verpleegkundige', 'The nurse says that I must sit in the waiting room because the doctor is busy.', 'De verpleegkundige zegt dat ik in de wachtkamer moet zitten omdat de dokter het druk heeft.'),
-      say('schouder', 'Yesterday I called the practice because I had pain in my shoulder.', 'Gisteren heb ik de praktijk gebeld omdat ik pijn in mijn schouder had.'),
+      say('schouder', 'Yesterday I called the practice because I had pain in my shoulder.', 'Gisteren heb ik de praktijk gebeld omdat ik pijn in mijn schouder had.', ['Gisteren heb ik de praktijk gebeld omdat ik pijn had in mijn schouder.', 'Gisteren heb ik de praktijk gebeld omdat ik pijn aan mijn schouder had.', 'Gisteren heb ik naar de praktijk gebeld omdat ik pijn in mijn schouder had.']),
       say('recept', 'Have you read the prescription, or must your brother go to the pharmacy? (one person; use jouw)', 'Heb jij het recept gelezen of moet jouw broer naar de apotheek gaan?'),
-      say('hoesten', 'If you cough a lot at night, you must make an appointment. (one person; use in de nacht)', 'Als jij in de nacht veel hoest, moet jij een afspraak maken.'),
+      say('hoesten', 'If you cough a lot at night, you must make an appointment. (one person; use in de nacht)', 'Als jij in de nacht veel hoest, moet jij een afspraak maken.', ['Als jij in de nacht veel hoest, dan moet jij een afspraak maken.', 'Als jij veel hoest in de nacht, moet jij een afspraak maken.', 'Als jij veel hoest in de nacht, dan moet jij een afspraak maken.']),
     ],
   ],
   'a2-digitaal': [
@@ -392,10 +392,10 @@ Object.assign(finalChallenges, {
       rewrite('zitplaats', 'Ik vind een zitplaats.', 'Use the perfect, make it negative, and begin with in de spits.', 'In de spits heb ik geen zitplaats gevonden.'),
       rewrite('storing', 'Er is een storing. De trein komt later.', 'Make the first clause a condition with als, and use zullen in the second.', 'Als er een storing is, zal de trein later komen.'),
     ], [
-      say('overstap', 'Tomorrow we will have to change trains in Brussels because there is a diversion. (use zullen moeten overstappen)', 'Morgen zullen wij in Brussel moeten overstappen omdat er een omleiding is.'),
+      say('overstap', 'Tomorrow we will have to change trains in Brussels because there is a diversion. (use zullen moeten overstappen)', 'Morgen zullen wij in Brussel moeten overstappen omdat er een omleiding is.', ['Morgen zullen wij moeten overstappen in Brussel omdat er een omleiding is.']),
       say('kaartautomaat', 'Two days ago I tried to buy a ticket at the ticket machine, but it did not work.', 'Twee dagen geleden heb ik geprobeerd een ticket bij de kaartautomaat te kopen, maar hij werkte niet.', ['Twee dagen geleden heb ik geprobeerd bij de kaartautomaat een ticket te kopen, maar hij werkte niet.']),
-      say('buschauffeur', 'The bus driver says that we will arrive at the station in ten minutes.', 'De buschauffeur zegt dat wij over tien minuten bij het station zullen aankomen.'),
-      say('controleur', 'Have you given the ticket to the inspector, or is it still in your bag? (one person; use jouw)', 'Heb jij het ticket aan de controleur gegeven of is het nog in jouw tas?'),
+      say('buschauffeur', 'The bus driver says that we will arrive at the station in ten minutes.', 'De buschauffeur zegt dat wij over tien minuten bij het station zullen aankomen.', ['De buschauffeur zegt dat wij over tien minuten aan het station zullen aankomen.', 'De buschauffeur zegt dat wij over tien minuten op het station zullen aankomen.']),
+      say('controleur', 'Have you given the ticket to the inspector, or is it still in your bag? (one person; use jouw)', 'Heb jij het ticket aan de controleur gegeven of is het nog in jouw tas?', ['Heb jij de controleur het ticket gegeven of is het nog in jouw tas?', 'Heb jij het ticket aan de controleur gegeven of zit het nog in jouw tas?', 'Heb jij de controleur het ticket gegeven of zit het nog in jouw tas?']),
     ],
   ],
 });
@@ -423,8 +423,8 @@ Object.assign(finalChallenges, {
     ], [
       say('elektricien', 'The electrician who came yesterday says that the cable is broken.', 'De elektricien die gisteren is gekomen, zegt dat de kabel kapot is.', ['De elektricien die gisteren gekomen is, zegt dat de kabel kapot is.']),
       say('postbode', 'Tomorrow the postman will have the parcel that my aunt has sent.', 'Morgen zal de postbode het pakket hebben dat mijn tante heeft gestuurd.', ['Morgen zal de postbode het pakket dat mijn tante heeft gestuurd, hebben.']),
-      say('tandarts', 'I have called the dentist because my sister has pain in her tooth.', 'Ik heb de tandarts gebeld omdat mijn zus pijn in haar tand heeft.'),
-      say('werkgever', 'Our employer thinks that the new employee will work more than the painter.', 'Onze werkgever denkt dat de nieuwe werknemer meer zal werken dan de schilder.'),
+      say('tandarts', 'I have called the dentist because my sister has pain in her tooth.', 'Ik heb de tandarts gebeld omdat mijn zus pijn in haar tand heeft.', ['Ik heb de tandarts gebeld omdat mijn zus pijn heeft in haar tand.', 'Ik heb naar de tandarts gebeld omdat mijn zus pijn in haar tand heeft.', 'Ik heb naar de tandarts gebeld omdat mijn zus pijn heeft in haar tand.']),
+      say('werkgever', 'Our employer thinks that the new employee will work more than the painter.', 'Onze werkgever denkt dat de nieuwe werknemer meer zal werken dan de schilder.', ['Onze werkgever denkt dat de nieuwe werknemer meer dan de schilder zal werken.']),
     ],
   ],
   'a2-karakter': [
@@ -437,7 +437,7 @@ Object.assign(finalChallenges, {
       say('eenzaam', 'Yesterday Lotte felt lonely because her friends could not come.', 'Gisteren voelde Lotte zich eenzaam omdat haar vrienden niet konden komen.'),
       say('vrolijk', 'I think that the cheerful teacher is friendlier than our strict neighbour.', 'Ik denk dat de vrolijke leraar aardiger is dan onze strenge buurman.', ['Ik denk dat de vrolijke leraar aardiger is dan onze strenge buurvrouw.']),
       say('teleurgesteld', 'Are you disappointed because you have not won the match? (one person)', 'Ben jij teleurgesteld omdat jij de wedstrijd niet hebt gewonnen?', ['Ben jij teleurgesteld omdat jij de wedstrijd niet gewonnen hebt?']),
-      say('verlegen', 'The shy child has smiled, but she is still afraid to speak. (use verlegen)', 'Het verlegen kind heeft geglimlacht, maar zij is nog bang om te spreken.'),
+      say('verlegen', 'The shy child has smiled, but she is still afraid to speak. (use verlegen)', 'Het verlegen kind heeft geglimlacht, maar zij is nog bang om te spreken.', ['Het verlegen kind heeft geglimlacht, maar zij is nog bang om te praten.', 'Het verlegen kind heeft geglimlacht, maar zij is nog altijd bang om te spreken.', 'Het verlegen kind heeft geglimlacht, maar zij is nog altijd bang om te praten.']),
     ],
   ],
   'a2-koken': [
@@ -447,7 +447,7 @@ Object.assign(finalChallenges, {
       rewrite('mengen', 'Ik meng het meel en de melk.', 'Change ik to wij, use the perfect, and begin with dan.', 'Dan hebben wij het meel en de melk gemengd.'),
       rewrite('raspen', 'Jij raspt de kaas.', 'Use the perfect, add al, and ask a yes/no question.', 'Heb jij de kaas al geraspt?'),
     ], [
-      say('honing', 'Yesterday we made pancakes with honey, but today we want to bake a cake with chocolate.', 'Gisteren hebben wij pannenkoeken met honing gebakken, maar vandaag willen wij een taart met chocolade bakken.'),
+      say('honing', 'Yesterday we made pancakes with honey, but today we want to bake a cake with chocolate.', 'Gisteren hebben wij pannenkoeken met honing gebakken, maar vandaag willen wij een taart met chocolade bakken.', ['Gisteren hebben wij pannenkoeken met honing gemaakt, maar vandaag willen wij een taart met chocolade bakken.', 'Gisteren hebben wij pannenkoeken met honing gebakken, maar wij willen vandaag een taart met chocolade bakken.', 'Gisteren hebben wij pannenkoeken met honing gemaakt, maar wij willen vandaag een taart met chocolade bakken.']),
       say('gram', 'Mix a hundred grams of flour with a litre of milk, and then stir well.', 'Meng honderd gram meel met een liter melk en roer dan goed.'),
       say('waterkoker', 'Have you cleaned the kettle, or must I still do that? (one person; use schoongemaakt)', 'Heb jij de waterkoker schoongemaakt of moet ik dat nog doen?'),
       say('koekje', 'The biscuits that Lotte has baked are better than the cake from the shop.', 'De koekjes die Lotte heeft gebakken, zijn beter dan de taart uit de winkel.', ['De koekjes die Lotte gebakken heeft, zijn beter dan de taart uit de winkel.']),
@@ -460,7 +460,7 @@ Object.assign(finalChallenges, {
       rewrite('tandenborstel', 'Bram neemt zijn tandenborstel mee.', 'Use the perfect and ask a yes/no question.', 'Heeft Bram zijn tandenborstel meegenomen?'),
       rewrite('nek', 'Ik heb pijn in mijn nek.', 'Use the imperfect, change ik to zij (plural), and keep the possessive consistent.', 'Zij hadden pijn in hun nek.'),
     ], [
-      say('scheermes', 'Yesterday Bram shaved with his new razor, but he did not wash his face.', 'Gisteren heeft Bram zich met zijn nieuwe scheermes geschoren, maar hij heeft zijn gezicht niet gewassen.'),
+      say('scheermes', 'Yesterday Bram shaved with his new razor, but he did not wash his face.', 'Gisteren heeft Bram zich met zijn nieuwe scheermes geschoren, maar hij heeft zijn gezicht niet gewassen.', ['Gisteren heeft Bram zich geschoren met zijn nieuwe scheermes, maar hij heeft zijn gezicht niet gewassen.']),
       say('tandpasta', 'If the toothpaste has run out, you must buy new toothpaste. (one person)', 'Als de tandpasta op is, moet jij nieuwe tandpasta kopen.'),
       say('badjas', 'I have had a shower, but my bathrobe is still in the bedroom.', 'Ik heb gedoucht, maar mijn badjas is nog in de slaapkamer.'),
       say('pols', 'Have you called the doctor because your wrist hurts? (one person; use pijn doet and jouw)', 'Heb jij de dokter gebeld omdat jouw pols pijn doet?'),
@@ -474,9 +474,9 @@ Object.assign(finalChallenges, {
       rewrite('groeien', 'De appelboom groeit.', 'Use the perfect and add veel.', 'De appelboom is veel gegroeid.'),
     ], [
       say('grasmaaier', 'Tomorrow we will use the lawnmower that our neighbour has bought.', 'Morgen zullen wij de grasmaaier gebruiken die onze buurman heeft gekocht.', ['Morgen zullen wij de grasmaaier die onze buurman heeft gekocht, gebruiken.', 'Morgen zullen wij de grasmaaier gebruiken die onze buurvrouw heeft gekocht.']),
-      say('onkruid', 'Yesterday Lotte worked by the hedge because there were a lot of weeds there.', 'Gisteren heeft Lotte bij de heg gewerkt omdat er veel onkruid was.'),
+      say('onkruid', 'Yesterday Lotte worked by the hedge because there were a lot of weeds there.', 'Gisteren heeft Lotte bij de heg gewerkt omdat er veel onkruid was.', ['Gisteren heeft Lotte bij de heg gewerkt omdat er veel onkruid stond.']),
       say('tak', 'The branches of the tree that stands next to the shed are longer than the branches of the apple tree.', 'De takken van de boom die naast de schuur staat, zijn langer dan de takken van de appelboom.'),
-      say('tuinslang', 'Have you watered the roses with the hose, or must I fetch the watering can? (one person)', 'Heb jij de rozen met de tuinslang water gegeven of moet ik de gieter halen?'),
+      say('tuinslang', 'Have you watered the roses with the hose, or must I fetch the watering can? (one person)', 'Heb jij de rozen met de tuinslang water gegeven of moet ik de gieter halen?', ['Heb jij de rozen water gegeven met de tuinslang of moet ik de gieter halen?']),
     ],
   ],
   'a2-onweer': [
@@ -486,9 +486,9 @@ Object.assign(finalChallenges, {
       rewrite('regenjas', 'Jij koopt jouw regenjas.', 'Use the perfect, add al, and ask a yes/no question.', 'Heb jij jouw regenjas al gekocht?', ['Heb jij je regenjas al gekocht?']),
       rewrite('plas', 'Er is een grote plas in de straat.', 'Use the imperfect and three bigger puddles.', 'Er waren drie grotere plassen in de straat.'),
     ], [
-      say('vriezen', 'If it freezes tomorrow, we will stay at home because the road is not good.', 'Als het morgen vriest, zullen wij thuis blijven omdat de weg niet goed is.'),
+      say('vriezen', 'If it freezes tomorrow, we will stay at home because the road is not good.', 'Als het morgen vriest, zullen wij thuis blijven omdat de weg niet goed is.', ['Als het morgen vriest, zullen wij thuisblijven omdat de weg niet goed is.', 'Als het morgen vriest, dan zullen wij thuis blijven omdat de weg niet goed is.', 'Als het morgen vriest, dan zullen wij thuisblijven omdat de weg niet goed is.']),
       say('bliksem', 'Yesterday Lotte saw the lightning, but she was not afraid of the thunder. (use the perfect, then the imperfect)', 'Gisteren heeft Lotte de bliksem gezien, maar zij was niet bang voor de donder.'),
-      say('graad', 'The forecast says that tomorrow it will be five degrees colder than today.', 'Het weerbericht zegt dat het morgen vijf graden kouder zal zijn dan vandaag.'),
+      say('graad', 'The forecast says that tomorrow it will be five degrees colder than today.', 'Het weerbericht zegt dat het morgen vijf graden kouder zal zijn dan vandaag.', ['Het weerbericht zegt dat het morgen vijf graden kouder dan vandaag zal zijn.']),
       say('regenboog', 'Have you seen the rainbow that appeared after the thunderstorm? (one person; use er was)', 'Heb jij de regenboog gezien die er na het onweer was?', ['Heb jij de regenboog die er na het onweer was, gezien?']),
     ],
   ],
@@ -499,7 +499,7 @@ Object.assign(finalChallenges, {
       rewrite('vangen', 'Jij vangt de bal.', 'Use the perfect, add al, and ask a yes/no question.', 'Heb jij de bal al gevangen?'),
       rewrite('helm', 'Lotte draagt een helm.', 'Begin with Als Lotte fietst and add moeten in the main clause; use zij there.', 'Als Lotte fietst, moet zij een helm dragen.'),
     ], [
-      say('trainer', 'The trainer says that we must practise more because the team from Ghent is faster.', 'De trainer zegt dat wij meer moeten oefenen omdat het team uit Gent sneller is.'),
+      say('trainer', 'The trainer says that we must practise more because the team from Ghent is faster.', 'De trainer zegt dat wij meer moeten oefenen omdat het team uit Gent sneller is.', ['De trainer zegt dat wij meer moeten oefenen omdat het team van Gent sneller is.']),
       say('stadion', 'Yesterday we went to the stadium, but we could not find a seat. (use the perfect, then the imperfect)', 'Gisteren zijn wij naar het stadion gegaan, maar wij konden geen zitplaats vinden.'),
       say('medaille', 'The champion who won the medal can run faster than my brother.', 'De kampioen die de medaille heeft gewonnen, kan sneller hardlopen dan mijn broer.', ['De kampioen die de medaille gewonnen heeft, kan sneller hardlopen dan mijn broer.']),
       say('springen', 'Have you caught the ball, or must I jump again? (one person)', 'Heb jij de bal gevangen of moet ik weer springen?'),
@@ -516,7 +516,7 @@ Object.assign(finalChallenges, {
       rewrite('kerstkaart', 'Oma stuurt Lotte een kerstkaart.', 'Replace Lotte with a pronoun and use zullen.', 'Oma zal haar een kerstkaart sturen.'),
       rewrite('vuurwerk', 'Max is bang. Er is vuurwerk.', 'Join with omdat, keeping Max first.', 'Max is bang, omdat er vuurwerk is.'),
     ], [
-      say('kalkoen', 'At Christmas we eat turkey at my parents’, because my mother cooks very well.', 'Met kerstmis eten wij kalkoen bij mijn ouders, omdat mijn moeder heel goed kookt.'),
+      say('kalkoen', 'At Christmas we eat turkey at my parents’, because my mother cooks very well.', 'Met kerstmis eten wij kalkoen bij mijn ouders, omdat mijn moeder heel goed kookt.', ['Met kerstmis eten wij bij mijn ouders kalkoen, omdat mijn moeder heel goed kookt.']),
       say('Sinterklaas', 'When Noor was small, Saint Nicholas brought her a bike.', 'Toen Noor klein was, bracht Sinterklaas haar een fiets.'),
       say('optocht', 'The parade that comes through our street is longer than last year.', 'De optocht die door onze straat komt, is langer dan vorig jaar.'),
       say('paasei', 'At Easter Noor found ten Easter eggs, and she gave her brother two. (use the perfect)', 'Met Pasen heeft Noor tien paaseieren gevonden, en zij heeft haar broer er twee gegeven.', ['Met Pasen heeft Noor tien paaseieren gevonden, en zij heeft er haar broer twee gegeven.']),
@@ -544,7 +544,7 @@ Object.assign(finalChallenges, {
     ], [
       say('dossier', 'While Bram reads the file, his colleague types the letter that the customer has asked for.', 'Terwijl Bram het dossier leest, typt zijn collega de brief die de klant heeft gevraagd.', ['Terwijl Bram het dossier leest, typt zijn collega de brief die de klant gevraagd heeft.']),
       say('ordner', 'Although the binders are heavy, Bram puts them in the cupboard.', 'Hoewel de ordners zwaar zijn, zet Bram ze in de kast.'),
-      say('sleutelbos', 'Bram forgot his keys at the office, so that he could not open the door. (use the perfect, then the imperfect)', 'Bram heeft zijn sleutelbos op kantoor vergeten, zodat hij de deur niet kon openen.'),
+      say('sleutelbos', 'Bram forgot his keys at the office, so that he could not open the door. (use the perfect, then the imperfect)', 'Bram heeft zijn sleutelbos op kantoor vergeten, zodat hij de deur niet kon openen.', ['Bram is zijn sleutelbos op kantoor vergeten, zodat hij de deur niet kon openen.']),
       say('vulpen', 'Give me the fountain pen that lies next to the stapler, please. (one person)', 'Geef mij de vulpen die naast de nietmachine ligt, alsjeblieft.'),
     ],
   ],
@@ -571,7 +571,7 @@ Object.assign(finalChallenges, {
       say('rijbewijs', 'May I see your driving licence, sir? You have driven too fast. (formal)', 'Mag ik uw rijbewijs zien, meneer? U heeft te snel gereden.', ['Mag ik uw rijbewijs zien, meneer? U hebt te snel gereden.']),
       say('wegenwerken', 'Because there were roadworks on the motorway, Tom arrived in Brussels too late.', 'Omdat er wegenwerken op de snelweg waren, kwam Tom te laat in Brussel aan.', ['Omdat er wegenwerken op de snelweg waren, is Tom te laat in Brussel aangekomen.']),
       say('remmen', 'The driver had braked, but the cyclist had not seen the car.', 'De chauffeur had geremd, maar de fietser had de auto niet gezien.'),
-      say('boete', 'Tom has never had a fine, but now he has to pay fifty euros.', 'Tom heeft nog nooit een boete gekregen, maar nu moet hij vijftig euro betalen.'),
+      say('boete', 'Tom has never had a fine, but now he has to pay fifty euros.', 'Tom heeft nog nooit een boete gekregen, maar nu moet hij vijftig euro betalen.', ['Tom heeft nog nooit een boete gehad, maar nu moet hij vijftig euro betalen.', 'Tom heeft nog nooit een boete gekregen, maar hij moet nu vijftig euro betalen.', 'Tom heeft nog nooit een boete gehad, maar hij moet nu vijftig euro betalen.']),
     ],
   ],
   'b1-luchthaven': [
@@ -597,7 +597,7 @@ Object.assign(finalChallenges, {
       say('paniek', 'Don’t panic! If I were you, I would stay calm.', 'Geen paniek! Als ik jou was, zou ik kalm blijven.'),
       say('opgelucht', 'Lotte was relieved, because she had passed.', 'Lotte was opgelucht, omdat zij geslaagd was.', ['Lotte was opgelucht, want zij was geslaagd.', 'Lotte was opgelucht, omdat zij was geslaagd.']),
       say('traan', 'These are tears of joy, not tears of sorrow.', 'Dit zijn tranen van vreugde, geen tranen van verdriet.', ['Het zijn tranen van vreugde, geen tranen van verdriet.', 'Dit zijn tranen van vreugde, niet van verdriet.']),
-      say('jaloezie', 'Jealousy breaks a relationship. You should be proud of your partner.', 'Jaloezie maakt een relatie kapot. Je zou trots op je partner moeten zijn.'),
+      say('jaloezie', 'Jealousy breaks a relationship. You should be proud of your partner.', 'Jaloezie maakt een relatie kapot. Je zou trots op je partner moeten zijn.', ['Jaloezie maakt een relatie kapot. Je zou trots moeten zijn op je partner.']),
     ],
   ],
   'b1-dieren': [
@@ -623,7 +623,7 @@ Object.assign(finalChallenges, {
       say('uitzendkantoor', 'Karim, who has been unemployed for three months, goes to a temping agency.', 'Karim, die al drie maanden werkloos is, gaat naar een uitzendkantoor.'),
       say('ziekteverlof', 'Tom was on sick leave, so Bram did a lot of overtime.', 'Tom was met ziekteverlof, dus Bram heeft veel overuren gedaan.', ['Tom was met ziekteverlof, dus Bram deed veel overuren.']),
       say('personeel', 'Everything the staff need is in the canteen.', 'Alles wat het personeel nodig heeft, is in de kantine.', ['Alles wat het personeel nodig heeft is in de kantine.']),
-      say('pensioen', 'If my grandfather were retired, he would travel around the world.', 'Als mijn opa met pensioen was, zou hij rond de wereld reizen.'),
+      say('pensioen', 'If my grandfather were retired, he would travel around the world.', 'Als mijn opa met pensioen was, zou hij rond de wereld reizen.', ['Als mijn opa met pensioen was, dan zou hij rond de wereld reizen.']),
     ],
   ],
   'b1-technologie': [
@@ -633,7 +633,7 @@ Object.assign(finalChallenges, {
       rewrite('installeren', 'Heb jij de update al geïnstalleerd?', 'Ask it formally with u, and add nog niet in a negative answer: begin the answer with Nee, ik.', 'Heeft u de update al geïnstalleerd? Nee, ik heb de update nog niet geïnstalleerd.', ['Hebt u de update al geïnstalleerd? Nee, ik heb de update nog niet geïnstalleerd.']),
       rewrite('link', 'Klik op deze link.', 'Make it a warning in the negative with nooit, and add a reason with want: er zit misschien een virus achter.', 'Klik nooit op deze link, want er zit misschien een virus achter.'),
     ], [
-      say('gebruikersnaam', 'Mr Claes has forgotten his user name, so Bram makes a new account.', 'Meneer Claes is zijn gebruikersnaam vergeten, dus Bram maakt een nieuw account.'),
+      say('gebruikersnaam', 'Mr Claes has forgotten his user name, so Bram makes a new account.', 'Meneer Claes is zijn gebruikersnaam vergeten, dus Bram maakt een nieuw account.', ['Meneer Claes is zijn gebruikersnaam vergeten, dus maakt Bram een nieuw account.']),
       say('verwijderen', 'Delete everything that you don’t need any more.', 'Verwijder alles wat je niet meer nodig hebt.'),
       say('webcam', 'The webcam with which we call is broken, and the microphone does not work either.', 'De webcam waarmee wij bellen is kapot, en de microfoon werkt ook niet.', ['De webcam waarmee wij bellen, is kapot, en de microfoon werkt ook niet.']),
       say('uitloggen', 'After the call Mr Claes has logged out, because he is tired.', 'Na het bellen is meneer Claes uitgelogd, omdat hij moe is.', ['Na het bellen is meneer Claes uitgelogd, want hij is moe.']),
@@ -685,9 +685,9 @@ Object.assign(finalChallenges, {
       rewrite('zuinig', 'Wij zijn niet zuinig. Wij verspillen veel elektriciteit.', 'Make it unreal: begin with Als wij zuiniger waren, and use zou … minder … verspillen.', 'Als wij zuiniger waren, zouden wij minder elektriciteit verspillen.'),
       rewrite('glasbak', 'Breng de fles naar de glasbak.', 'Make it passive with moeten: begin with De fles.', 'De fles moet naar de glasbak gebracht worden.'),
     ], [
-      say('opwarming', 'Because of the warming the icebergs are getting smaller and the sea level is getting higher.', 'Door de opwarming worden de ijsbergen kleiner en wordt de zeespiegel hoger.'),
+      say('opwarming', 'Because of the warming the icebergs are getting smaller and the sea level is getting higher.', 'Door de opwarming worden de ijsbergen kleiner en wordt de zeespiegel hoger.', ['Door de opwarming worden de ijsbergen kleiner en de zeespiegel wordt hoger.']),
       say('kerncentrale', 'Electricity is made in a nuclear power station or with coal.', 'Elektriciteit wordt in een kerncentrale of met steenkool gemaakt.', ['Elektriciteit wordt in een kerncentrale gemaakt of met steenkool.']),
-      say('zwerfvuil', 'Don’t leave any litter by the road; take it home!', 'Laat geen zwerfvuil naast de weg liggen, neem het mee naar huis!'),
+      say('zwerfvuil', 'Don’t leave any litter by the road; take it home!', 'Laat geen zwerfvuil naast de weg liggen, neem het mee naar huis!', ['Laat geen zwerfvuil liggen naast de weg, neem het mee naar huis!', 'Laat geen zwerfvuil naast de weg liggen, neem het naar huis mee!', 'Laat geen zwerfvuil liggen naast de weg, neem het naar huis mee!']),
       say('duurzaam', 'A bike is more sustainable than a car, because it makes no exhaust fumes.', 'Een fiets is duurzamer dan een auto, omdat hij geen uitlaatgassen maakt.', ['Een fiets is duurzamer dan een auto, want hij maakt geen uitlaatgassen.']),
     ],
   ],
@@ -714,7 +714,7 @@ Object.assign(finalChallenges, {
       say('antibiotica', 'Antibiotics don’t help against the flu; you have to rest, sir.', 'Antibiotica helpen niet tegen griep, u moet rusten, meneer.', ['Antibiotica helpen niet tegen griep. U moet rusten, meneer.']),
       say('voorschrift', 'Could you give me a prescription for my stomach, doctor?', 'Zou u mij een voorschrift voor mijn maag kunnen geven, dokter?'),
       say('mutualiteit', 'After the operation Tom got money back from the health insurance fund.', 'Na de operatie kreeg Tom geld terug van de mutualiteit.'),
-      say('vaccin', 'Grandma gets a flu vaccine every year, but she is afraid of injections.', 'Oma krijgt elk jaar een vaccin tegen griep, maar zij is bang voor spuiten.'),
+      say('vaccin', 'Grandma gets a flu vaccine every year, but she is afraid of injections.', 'Oma krijgt elk jaar een vaccin tegen griep, maar zij is bang voor spuiten.', ['Oma krijgt elk jaar een vaccin tegen de griep, maar zij is bang voor spuiten.']),
     ],
   ],
   'b1-mode': [
@@ -740,7 +740,7 @@ Object.assign(finalChallenges, {
       say('refrein', 'The chorus that everyone can sing was written in ten minutes.', 'Het refrein dat iedereen kan zingen, werd in tien minuten geschreven.', ['Het refrein dat iedereen kan zingen, is in tien minuten geschreven.']),
       say('instrument', 'Which instrument would you play if you were in a band?', 'Welk instrument zou jij spelen, als je in een band zat?', ['Welk instrument zou je spelen, als je in een band zat?']),
       say('koor', 'Grandma has been singing in the church choir for forty years.', 'Oma zingt al veertig jaar in het koor van de kerk.'),
-      say('festival', 'After the festival the drum kit was broken and had to be repaired.', 'Na het festival was het drumstel kapot en moest het gerepareerd worden.'),
+      say('festival', 'After the festival the drum kit was broken and had to be repaired.', 'Na het festival was het drumstel kapot en moest het gerepareerd worden.', ['Na het festival was het drumstel kapot en moest het worden gerepareerd.', 'Na het festival was het drumstel kapot en het moest gerepareerd worden.', 'Na het festival was het drumstel kapot en het moest worden gerepareerd.']),
     ],
   ],
   'b1-voeding': [
@@ -790,7 +790,7 @@ Object.assign(finalChallenges, {
       rewrite('hooi', 'Er is nog hooi voor de paarden.', 'Make it negative with geen … meer and put it in the past.', 'Er was geen hooi meer voor de paarden.'),
     ], [
       say('tractor', 'Nobody had seen the tractor, but it was in the barn.', 'Niemand had de tractor gezien, maar hij stond in de schuur.'),
-      say('kalf', 'The calves were born in spring and now they no longer drink milk.', 'De kalveren zijn in de lente geboren en nu drinken zij geen melk meer.'),
+      say('kalf', 'The calves were born in spring and now they no longer drink milk.', 'De kalveren zijn in de lente geboren en nu drinken zij geen melk meer.', ['De kalveren zijn geboren in de lente en nu drinken zij geen melk meer.', 'De kalveren zijn in de lente geboren en zij drinken nu geen melk meer.', 'De kalveren zijn geboren in de lente en zij drinken nu geen melk meer.']),
       say('akker', 'Before the farmer sowed the wheat, he had ploughed the field.', 'Voordat de boer de tarwe zaaide, had hij de akker geploegd.', ['Voordat de boer de tarwe zaaide, had hij de akker al geploegd.']),
       say('ezel', 'The donkey eats everything: hay, apples and bread.', 'De ezel eet alles: hooi, appels en brood.'),
     ],
@@ -815,10 +815,10 @@ Object.assign(finalChallenges, {
       rewrite('wielrenner', 'Een wielrenner stopte. Hij hielp ons met de fietspomp.', 'Make one sentence with die: begin with Een wielrenner die.', 'Een wielrenner die stopte, hielp ons met de fietspomp.'),
       rewrite('fietsenstalling', 'Zij bouwen een nieuwe fietsenstalling aan het station.', 'Make it passive in the present (wordt + participle).', 'Aan het station wordt een nieuwe fietsenstalling gebouwd.', ['Een nieuwe fietsenstalling wordt aan het station gebouwd.']),
     ], [
-      say('fluohesje', 'When it is dark, Bram always wears a high-visibility vest and a helmet.', 'Als het donker is, draagt Bram altijd een fluohesje en een fietshelm.'),
+      say('fluohesje', 'When it is dark, Bram always wears a high-visibility vest and a helmet.', 'Als het donker is, draagt Bram altijd een fluohesje en een fietshelm.', ['Wanneer het donker is, draagt Bram altijd een fluohesje en een fietshelm.', 'Als het donker is, draagt Bram altijd een fluohesje en een helm.', 'Wanneer het donker is, draagt Bram altijd een fluohesje en een helm.']),
       say('versnelling', 'The racing bike that Tom gave her has seven gears.', 'De koersfiets die Tom haar gaf, heeft zeven versnellingen.', ['De koersfiets die Tom haar heeft gegeven, heeft zeven versnellingen.']),
       say('fietstocht', 'Before we went on the bike ride, Bram’s bike was repaired.', 'Voordat wij de fietstocht maakten, werd de fiets van Bram gerepareerd.'),
-      say('bakfiets', 'In Leuven a lot of cargo bikes are used, because parents take their children to school in them.', 'In Leuven worden veel bakfietsen gebruikt, omdat ouders er hun kinderen mee naar school brengen.'),
+      say('bakfiets', 'In Leuven a lot of cargo bikes are used, because parents take their children to school in them.', 'In Leuven worden veel bakfietsen gebruikt, omdat ouders er hun kinderen mee naar school brengen.', ['In Leuven worden er veel bakfietsen gebruikt, omdat ouders er hun kinderen mee naar school brengen.', 'In Leuven worden veel bakfietsen gebruikt, omdat ouders hun kinderen ermee naar school brengen.', 'In Leuven worden er veel bakfietsen gebruikt, omdat ouders hun kinderen ermee naar school brengen.']),
     ],
   ],
   'b1-zee': [
@@ -857,7 +857,7 @@ Object.assign(finalChallenges, {
       say('radiator', 'Could you also replace the old radiators, sir?', 'Zou u ook de oude radiatoren kunnen vervangen, meneer?'),
       say('aannemer', 'The contractor says that the pipes and the window frames are old.', 'De aannemer zegt dat de leidingen en de kozijnen oud zijn.'),
       say('vensterbank', 'After the renovation Lotte put plants on the new windowsill.', 'Na de verbouwing heeft Lotte planten op de nieuwe vensterbank gezet.', ['Na de verbouwing zette Lotte planten op de nieuwe vensterbank.']),
-      say('muurverf', 'We bought five litres of wall paint, but the wall is still wet.', 'Wij hebben vijf liter muurverf gekocht, maar de muur is nog nat.'),
+      say('muurverf', 'We bought five litres of wall paint, but the wall is still wet.', 'Wij hebben vijf liter muurverf gekocht, maar de muur is nog nat.', ['Wij hebben vijf liter muurverf gekocht, maar de muur is nog altijd nat.']),
     ],
   ],
   'b1-lichaam': [
@@ -867,7 +867,7 @@ Object.assign(finalChallenges, {
       rewrite('bot', 'Dit bot is lang. Dat bot is niet lang.', 'Join with maar and leave out the repeated words.', 'Dit bot is lang, maar dat niet.'),
       rewrite('vuist', 'Tom maakt een vuist. Hij slaat tegen de zak.', 'Join with om … te and put it in the simple past.', 'Tom maakte een vuist om tegen de zak te slaan.'),
     ], [
-      say('zweet', 'After the class Tom’s shirt was wet with sweat, because he had run fast.', 'Na de les was het hemd van Tom nat van het zweet, want hij had snel gelopen.'),
+      say('zweet', 'After the class Tom’s shirt was wet with sweat, because he had run fast.', 'Na de les was het hemd van Tom nat van het zweet, want hij had snel gelopen.', ['Na de les was het shirt van Tom nat van het zweet, want hij had snel gelopen.', 'Na de les was het hemd van Tom nat van het zweet, omdat hij snel had gelopen.', 'Na de les was het shirt van Tom nat van het zweet, omdat hij snel had gelopen.']),
       say('hersenen', 'You don’t have to run every day: sport is also good for your brain if you walk.', 'Je hoeft niet elke dag te lopen: sport is ook goed voor je hersenen als je wandelt.'),
       say('wenkbrauw', 'Which eyebrow hurts, this one or that one?', 'Welke wenkbrauw doet pijn, deze of die?'),
       say('gewricht', 'Grandpa goes to the doctor because his joints hurt.', 'Opa gaat naar de dokter, omdat zijn gewrichten pijn doen.', ['Opa gaat naar de dokter, want zijn gewrichten doen pijn.']),
@@ -881,7 +881,7 @@ Object.assign(finalChallenges, {
       rewrite('omzet', 'De omzet groeit. Er is veel export.', 'Put the first part in the perfect and join with omdat.', 'De omzet is gegroeid, omdat er veel export is.'),
     ], [
       say('concurrentie', 'Because the competition is big, the prices are not high.', 'Omdat de concurrentie groot is, zijn de prijzen niet hoog.'),
-      say('loonsverhoging', 'Everything that is more expensive costs us money, so we are asking for a pay rise.', 'Alles wat duurder is, kost ons geld, dus wij vragen een loonsverhoging.'),
+      say('loonsverhoging', 'Everything that is more expensive costs us money, so we are asking for a pay rise.', 'Alles wat duurder is, kost ons geld, dus wij vragen een loonsverhoging.', ['Alles wat duurder is, kost ons geld, dus vragen wij een loonsverhoging.', 'Alles wat duurder is, kost ons geld, dus wij vragen om een loonsverhoging.', 'Alles wat duurder is, kost ons geld, dus vragen wij om een loonsverhoging.']),
       say('crisis', 'In a crisis the company that has no budget goes bankrupt.', 'In een crisis gaat het bedrijf dat geen budget heeft failliet.'),
       say('export', 'The export to Germany is bigger than the import.', 'De export naar Duitsland is groter dan de import.'),
     ],
@@ -895,8 +895,8 @@ Object.assign(finalChallenges, {
     ], [
       say('vallei', 'As soon as the sun comes out, we walk to the valley.', 'Zodra de zon komt, wandelen wij naar de vallei.'),
       say('helling', 'Before we go up the slope, we eat some bread.', 'Voordat wij de helling op gaan, eten wij brood.'),
-      say('weiland', 'Before we walk in the meadow, Bram looks where the cows are.', 'Voordat wij in het weiland wandelen, kijkt Bram waar de koeien zijn.'),
-      say('oever', 'We had a picnic on the river bank, so that we could see the ducks.', 'Wij hebben een picknick gemaakt aan de oever van de rivier, zodat wij de eenden konden zien.'),
+      say('weiland', 'Before we walk in the meadow, Bram looks where the cows are.', 'Voordat wij in het weiland wandelen, kijkt Bram waar de koeien zijn.', ['Voor wij in het weiland wandelen, kijkt Bram waar de koeien zijn.', 'Voordat wij in het weiland lopen, kijkt Bram waar de koeien zijn.', 'Voor wij in het weiland lopen, kijkt Bram waar de koeien zijn.']),
+      say('oever', 'We had a picnic on the river bank, so that we could see the ducks.', 'Wij hebben een picknick gemaakt aan de oever van de rivier, zodat wij de eenden konden zien.', ['Wij hebben aan de oever van de rivier een picknick gemaakt, zodat wij de eenden konden zien.', 'Wij hebben een picknick gemaakt op de oever van de rivier, zodat wij de eenden konden zien.', 'Wij hebben op de oever van de rivier een picknick gemaakt, zodat wij de eenden konden zien.']),
     ],
   ],
   'b1-kamperen': [
@@ -922,7 +922,7 @@ Object.assign(finalChallenges, {
       say('klasgenoot', 'Noor gives her classmates a cake, because it is her birthday.', 'Noor geeft haar klasgenoten een taart, want het is haar verjaardag.', ['Noor geeft haar klasgenoten een taart, omdat het haar verjaardag is.']),
       say('juf', 'The teacher wishes her a happy birthday and gives her a present.', 'De juf wenst haar een fijne verjaardag en geeft haar een cadeau.'),
       say('opvang', 'After school Noor goes to after-school care, and her father picks her up at six.', 'Na school gaat Noor naar de opvang, en haar vader haalt haar om zes uur.'),
-      say('speelplaats', 'At break the children play in the playground, and the teacher watches them.', 'In de speeltijd spelen de kinderen op de speelplaats, en de juf kijkt naar hen.'),
+      say('speelplaats', 'At break the children play in the playground, and the teacher watches them.', 'In de speeltijd spelen de kinderen op de speelplaats, en de juf kijkt naar hen.', ['In de speeltijd spelen de kinderen op de speelplaats, en de juf kijkt naar ze.']),
     ],
   ],
   'b2-ruimte': [
@@ -960,7 +960,7 @@ Object.assign(finalChallenges, {
     ], [
       say('bijwerking', 'These pills have fewer side effects than the old pills.', 'Deze pillen hebben minder bijwerkingen dan de oude pillen.'),
       say('besmettelijk', 'If the flu were not contagious, Tom would go to work.', 'Als de griep niet besmettelijk was, zou Tom gaan werken.', ['Als de griep niet besmettelijk was, zou Tom naar zijn werk gaan.']),
-      say('chronisch', 'Diabetes is a chronic illness, but with a good treatment you can live well.', 'Diabetes is een chronische ziekte, maar met een goede behandeling kan je goed leven.'),
+      say('chronisch', 'Diabetes is a chronic illness, but with a good treatment you can live well.', 'Diabetes is een chronische ziekte, maar met een goede behandeling kan je goed leven.', ['Diabetes is een chronische ziekte, maar met een goede behandeling kun je goed leven.', 'Diabetes is een chronische ziekte, maar je kan met een goede behandeling goed leven.', 'Diabetes is een chronische ziekte, maar je kunt met een goede behandeling goed leven.']),
       say('erfelijk', 'The illness that his grandfather had is hereditary.', 'De ziekte die zijn opa had, is erfelijk.'),
     ],
   ],
@@ -999,7 +999,7 @@ Object.assign(finalChallenges, {
     ], [
       say('reus', 'The giants that are carried through the streets are very tall.', 'De reuzen die door de straten worden gedragen, zijn heel hoog.', ['De reuzen die door de straten gedragen worden, zijn heel hoog.']),
       say('ambacht', 'Making baskets is an old craft that hardly anyone knows any more.', 'Manden maken is een oud ambacht dat bijna niemand nog kent.'),
-      say('kermis', 'As soon as the funfair comes to the village, Noor wants to go to it.', 'Zodra de kermis in het dorp komt, wil Noor naar de kermis gaan.'),
+      say('kermis', 'As soon as the funfair comes to the village, Noor wants to go to it.', 'Zodra de kermis in het dorp komt, wil Noor naar de kermis gaan.', ['Zodra de kermis naar het dorp komt, wil Noor naar de kermis gaan.']),
       say('traditie', 'This tradition has been celebrated in our region for centuries.', 'Deze traditie wordt al eeuwen in onze streek gevierd.'),
     ],
   ],
@@ -1012,7 +1012,7 @@ Object.assign(finalChallenges, {
     ], [
       say('nepnieuws', 'Although the message was fake news, it went viral.', 'Hoewel het bericht nepnieuws was, ging het viraal.'),
       say('algoritme', 'The algorithm chooses everything you see on your timeline.', 'Het algoritme kiest alles wat je op je tijdlijn ziet.'),
-      say('privacy', 'As soon as she thought about her privacy, her address was no longer on her profile.', 'Zodra zij aan haar privacy dacht, stond haar adres niet meer op haar profiel.'),
+      say('privacy', 'As soon as she thought about her privacy, her address was no longer on her profile.', 'Zodra zij aan haar privacy dacht, stond haar adres niet meer op haar profiel.', ['Zodra zij dacht aan haar privacy, stond haar adres niet meer op haar profiel.']),
       say('influencer', 'If I were an influencer, I would have a lot of followers.', 'Als ik een influencer was, zou ik veel volgers hebben.'),
     ],
   ],
@@ -1063,9 +1063,9 @@ Object.assign(finalChallenges, {
       rewrite('uitzending', 'Kunt u na de uitzending een vraag beantwoorden?', 'Make it more polite with zou: begin with Zou u.', 'Zou u na de uitzending een vraag willen beantwoorden?', ['Zou u na de uitzending een vraag kunnen beantwoorden?']),
     ], [
       say('persvrijheid', 'Without freedom of the press the report could not be published.', 'Zonder persvrijheid kon de reportage niet gepubliceerd worden.', ['Zonder persvrijheid kon de reportage niet worden gepubliceerd.', 'Zonder persvrijheid zou de reportage niet gepubliceerd kunnen worden.']),
-      say('fotograaf', 'The photographer who works for the newspaper took photos of the dirty water.', 'De fotograaf die voor de krant werkt, maakte foto’s van het vuile water.'),
+      say('fotograaf', 'The photographer who works for the newspaper took photos of the dirty water.', 'De fotograaf die voor de krant werkt, maakte foto’s van het vuile water.', ['De fotograaf die voor de krant werkt, nam foto’s van het vuile water.']),
       say('lezer', 'As soon as the newspaper was in the shops, thousands of readers sent messages.', 'Zodra de krant in de winkels lag, stuurden duizenden lezers berichten.'),
-      say('abonnement', 'If I had a subscription, I would read the newspaper every day.', 'Als ik een abonnement had, zou ik elke dag de krant lezen.'),
+      say('abonnement', 'If I had a subscription, I would read the newspaper every day.', 'Als ik een abonnement had, zou ik elke dag de krant lezen.', ['Als ik een abonnement had, zou ik de krant elke dag lezen.', 'Als ik een abonnement had, dan zou ik elke dag de krant lezen.']),
     ],
   ],
   'b2-wildernis': [
@@ -1088,7 +1088,7 @@ Object.assign(finalChallenges, {
       rewrite('psycholoog', 'Dit is de psycholoog. Lotte gaat elke week naar haar.', 'Make one sentence with naar wie.', 'Dit is de psycholoog naar wie Lotte elke week gaat.'),
       rewrite('werkdruk', 'De werkdruk is hoog. Lotte blijft werken. Zij is uitgeput.', 'Make one sentence: begin with Hoewel Lotte uitgeput is and use omdat for the pressure.', 'Hoewel Lotte uitgeput is, blijft zij werken omdat de werkdruk hoog is.', ['Hoewel Lotte uitgeput is, blijft zij werken, omdat de werkdruk hoog is.']),
     ], [
-      say('uitputting', 'Although mental exhaustion is an illness, it is still a taboo for many people.', 'Hoewel mentale uitputting een ziekte is, is het voor veel mensen nog een taboe.'),
+      say('uitputting', 'Although mental exhaustion is an illness, it is still a taboo for many people.', 'Hoewel mentale uitputting een ziekte is, is het voor veel mensen nog een taboe.', ['Hoewel mentale uitputting een ziekte is, is het nog een taboe voor veel mensen.', 'Hoewel mentale uitputting een ziekte is, is het voor veel mensen nog altijd een taboe.', 'Hoewel mentale uitputting een ziekte is, is het nog altijd een taboe voor veel mensen.']),
       say('meditatie', 'As soon as she does a meditation, she worries less.', 'Zodra zij een meditatie doet, piekert zij minder.'),
       say('dagboek', 'Before she goes to sleep, she writes in her diary.', 'Voordat zij gaat slapen, schrijft zij in haar dagboek.'),
       say('slapeloosheid', 'If I had insomnia, I would go to a psychologist.', 'Als ik slapeloosheid had, zou ik naar een psycholoog gaan.'),
@@ -1129,8 +1129,8 @@ Object.assign(finalChallenges, {
     ], [
       say('heimwee', 'Although grandpa was homesick, he stayed in Belgium.', 'Hoewel opa heimwee had, bleef hij in België.'),
       say('visum', 'You go to the embassy to get a visa.', 'Je gaat naar de ambassade om een visum te krijgen.'),
-      say('integreren', 'If I lived in another country, I would want to integrate quickly.', 'Als ik in een ander land woonde, zou ik snel willen integreren.'),
-      say('moedertaal', 'The children who speak another language at home learn Dutch at school.', 'De kinderen die thuis een andere taal spreken, leren Nederlands op school.'),
+      say('integreren', 'If I lived in another country, I would want to integrate quickly.', 'Als ik in een ander land woonde, zou ik snel willen integreren.', ['Als ik in een ander land woonde, dan zou ik snel willen integreren.', 'Als ik in een ander land woonde, zou ik me snel willen integreren.', 'Als ik in een ander land woonde, zou ik mij snel willen integreren.']),
+      say('moedertaal', 'The children who speak another language at home learn Dutch at school.', 'De kinderen die thuis een andere taal spreken, leren Nederlands op school.', ['De kinderen die thuis een andere taal spreken, leren op school Nederlands.']),
     ],
   ],
   'b2-oorlog': [
@@ -1143,7 +1143,7 @@ Object.assign(finalChallenges, {
       say('klaproos', 'Now poppies grow where the soldiers fought.', 'Nu groeien er klaprozen waar de soldaten vochten.', ['Nu groeien er klaprozen waar de soldaten hebben gevochten.', 'Nu groeien er klaprozen waar de soldaten gevochten hebben.']),
       say('gifgas', 'The soldiers who wore a mask survived the poison gas.', 'De soldaten die een masker droegen, overleefden het gifgas.'),
       say('bevrijding', 'After the liberation there was a big party in every village.', 'Na de bevrijding was er een groot feest in elk dorp.'),
-      say('herdenking', 'Every evening people go to the remembrance ceremony to think of the soldiers.', 'Elke avond gaan mensen naar de herdenking om aan de soldaten te denken.'),
+      say('herdenking', 'Every evening people go to the remembrance ceremony to think of the soldiers.', 'Elke avond gaan mensen naar de herdenking om aan de soldaten te denken.', ['Elke avond gaan er mensen naar de herdenking om aan de soldaten te denken.']),
     ],
   ],
   'b2-literatuur': [
@@ -1179,7 +1179,7 @@ Object.assign(finalChallenges, {
       rewrite('ademhaling', 'Tom ontspant zich. Zijn ademhaling wordt langzaam.', 'Join with zodra: begin with Zodra Tom.', 'Zodra Tom zich ontspant, wordt zijn ademhaling langzaam.'),
       rewrite('rib', 'Hij had een rib gebroken. Hij liep toch naar huis.', 'Join with hoewel: begin with Hoewel and leave out toch.', 'Hoewel hij een rib had gebroken, liep hij naar huis.', ['Hoewel hij een rib gebroken had, liep hij naar huis.']),
     ], [
-      say('lever', 'The liver, which is on the right side of the belly, helps with digestion.', 'De lever, die rechts in de buik zit, helpt bij de spijsvertering.'),
+      say('lever', 'The liver, which is on the right side of the belly, helps with digestion.', 'De lever, die rechts in de buik zit, helpt bij de spijsvertering.', ['De lever, die rechts in de buik ligt, helpt bij de spijsvertering.']),
       say('hartslag', 'After he had run for an hour, his pulse was high.', 'Nadat hij een uur had gelopen, was zijn hartslag hoog.', ['Nadat hij een uur gelopen had, was zijn hartslag hoog.']),
       say('skelet', 'Tom looks at the skeleton to learn all the bones.', 'Tom kijkt naar het skelet om alle botten te leren.'),
       say('bloedsomloop', 'If you went walking every day, your circulation would be better.', 'Als je elke dag ging wandelen, zou je bloedsomloop beter zijn.'),
@@ -1208,7 +1208,7 @@ Object.assign(finalChallenges, {
       say('energiefactuur', 'Although the energy bill is high, they keep the heating on.', 'Hoewel de energiefactuur hoog is, houden zij de verwarming aan.'),
       say('diesel', 'The neighbour, who drives on diesel, says that fuel is expensive.', 'De buurman, die met diesel rijdt, zegt dat brandstof duur is.'),
       say('verbruik', 'In winter the usage is higher than in summer.', 'In de winter is het verbruik hoger dan in de zomer.'),
-      say('zonneboiler', 'They put a solar water heater on the roof so that hot water is cheaper.', 'Zij zetten een zonneboiler op het dak, zodat warm water goedkoper is.'),
+      say('zonneboiler', 'They put a solar water heater on the roof so that hot water is cheaper.', 'Zij zetten een zonneboiler op het dak, zodat warm water goedkoper is.', ['Zij installeren een zonneboiler op het dak, zodat warm water goedkoper is.']),
     ],
   ],
   'b2-gevoelens': [
@@ -1244,7 +1244,7 @@ Object.assign(finalChallenges, {
       rewrite('ontsnapping', 'Dit is de helling. De klimmer begon er zijn ontsnapping.', 'Make one sentence with waar.', 'Dit is de helling waar de klimmer zijn ontsnapping begon.'),
       rewrite('renfiets', 'Ik heb geen renfiets. Ik fiets elke dag.', 'Make it unreal: begin with Als ik een renfiets had.', 'Als ik een renfiets had, zou ik elke dag fietsen.'),
     ], [
-      say('klimmer', 'Although the climber is small, he is the fastest on the hill.', 'Hoewel de klimmer klein is, is hij de snelste op de helling.'),
+      say('klimmer', 'Although the climber is small, he is the fastest on the hill.', 'Hoewel de klimmer klein is, is hij de snelste op de helling.', ['Hoewel de klimmer klein is, is hij het snelst op de helling.', 'Hoewel de klimmer klein is, is hij op de helling de snelste.', 'Hoewel de klimmer klein is, is hij op de helling het snelst.']),
       say('ploegleider', 'The team manager, who is sitting in the car, talks to his riders.', 'De ploegleider, die in de auto zit, praat met zijn renners.'),
       say('wereldkampioen', 'As soon as he had won, he became world champion.', 'Zodra hij had gewonnen, werd hij wereldkampioen.', ['Zodra hij gewonnen had, werd hij wereldkampioen.']),
       say('peloton', 'The peloton is faster than the leading group.', 'Het peloton is sneller dan de kopgroep.'),
@@ -1258,7 +1258,7 @@ Object.assign(finalChallenges, {
       rewrite('herbruikbaar', 'Noor heeft een fles. De fles is herbruikbaar. Zij koopt geen water meer in de winkel.', 'Make one sentence: begin with Omdat Noor een herbruikbare fles heeft.', 'Omdat Noor een herbruikbare fles heeft, koopt zij geen water meer in de winkel.'),
     ], [
       say('klimaatmars', 'Although it was raining, thousands of people joined the climate march.', 'Hoewel het regende, liepen duizenden mensen mee in de klimaatmars.', ['Hoewel het regende, liepen er duizenden mensen mee in de klimaatmars.']),
-      say('fossiel', 'If we needed fewer fossil fuels, there would be less carbon dioxide.', 'Als wij minder fossiele brandstoffen nodig hadden, zou er minder koolstofdioxide zijn.'),
+      say('fossiel', 'If we needed fewer fossil fuels, there would be less carbon dioxide.', 'Als wij minder fossiele brandstoffen nodig hadden, zou er minder koolstofdioxide zijn.', ['Als wij minder fossiele brandstoffen nodig hadden, dan zou er minder koolstofdioxide zijn.']),
       say('compost', 'Grandma makes compost so that her plants grow better.', 'Oma maakt compost, zodat haar planten beter groeien.'),
       say('klimaatverandering', 'Because of climate change the summer is warmer now than in the past.', 'Door de klimaatverandering is de zomer nu warmer dan vroeger.', ['De zomer is nu warmer dan vroeger door de klimaatverandering.']),
     ],
@@ -1285,7 +1285,7 @@ Object.assign(finalChallenges, {
     ], [
       say('kunstmest', 'If farmers needed less fertiliser, the water would be better.', 'Als boeren minder kunstmest nodig hadden, zou het water beter zijn.', ['Als de boeren minder kunstmest nodig hadden, zou het water beter zijn.']),
       say('oogstmachine', 'As soon as the grain is yellow, the combine harvester comes.', 'Zodra het graan geel is, komt de oogstmachine.'),
-      say('boerderijwinkel', 'In the farm shop, which is open on Saturday, you can buy dairy.', 'In de boerderijwinkel, die op zaterdag open is, kun je zuivel kopen.'),
+      say('boerderijwinkel', 'In the farm shop, which is open on Saturday, you can buy dairy.', 'In de boerderijwinkel, die op zaterdag open is, kun je zuivel kopen.', ['In de boerderijwinkel, die op zaterdag open is, kan je zuivel kopen.']),
       say('biggetje', 'The piglets that sleep in the straw are ten days old.', 'De biggetjes die in het stro slapen, zijn tien dagen oud.'),
     ],
   ],
@@ -1324,8 +1324,8 @@ Object.assign(finalChallenges, {
     ], [
       say('kledingkast', 'The wardrobe that Tom bought on Saturday stands in the bedroom, next to the bed.', 'De kledingkast die Tom op zaterdag heeft gekocht, staat in de slaapkamer, naast het bed.', ['De kledingkast die Tom op zaterdag gekocht heeft, staat in de slaapkamer, naast het bed.']),
       say('kapstok', 'Hang your coat on the coat rack and put your keys in the drawer. (one person)', 'Hang je jas aan de kapstok en leg je sleutels in de lade.', ['Hang jouw jas aan de kapstok en leg jouw sleutels in de lade.']),
-      say('hangmat', 'There is a hammock in the garden, and Bram has been lying in it for two hours. (use er … in)', 'Er hangt een hangmat in de tuin, en Bram heeft er twee uur in gelegen.'),
-      say('eettafel', 'The dining table is bigger than the coffee table, and at the dining table there are four chairs.', 'De eettafel is groter dan de salontafel, en aan de eettafel staan vier stoelen.'),
+      say('hangmat', 'There is a hammock in the garden, and Bram has been lying in it for two hours. (use er … in)', 'Er hangt een hangmat in de tuin, en Bram heeft er twee uur in gelegen.', ['Er is een hangmat in de tuin, en Bram heeft er twee uur in gelegen.']),
+      say('eettafel', 'The dining table is bigger than the coffee table, and at the dining table there are four chairs.', 'De eettafel is groter dan de salontafel, en aan de eettafel staan vier stoelen.', ['De eettafel is groter dan de salontafel, en aan de eettafel staan er vier stoelen.', 'De eettafel is groter dan de salontafel, en er staan vier stoelen aan de eettafel.']),
     ],
   ],
   'b1-gereedschap': [
@@ -1337,7 +1337,7 @@ Object.assign(finalChallenges, {
     ], [
       say('meetlint', 'Lotte measures the wall with a tape measure, and Bram drills a hole that is not too big.', 'Lotte meet de muur met een meetlint, en Bram boort een gat dat niet te groot is.'),
       say('spijker', 'The painting that Tom bought hangs on a nail above the sofa.', 'Het schilderij dat Tom heeft gekocht, hangt aan een spijker boven de zetel.', ['Het schilderij dat Tom gekocht heeft, hangt aan een spijker boven de zetel.']),
-      say('gereedschap', 'Put the tools in the cupboard, because Max likes to play with the screwdriver. (one person)', 'Leg het gereedschap in de kast, want Max speelt graag met de schroevendraaier.'),
+      say('gereedschap', 'Put the tools in the cupboard, because Max likes to play with the screwdriver. (one person)', 'Leg het gereedschap in de kast, want Max speelt graag met de schroevendraaier.', ['Leg het gereedschap in de kast, omdat Max graag met de schroevendraaier speelt.', 'Doe het gereedschap in de kast, want Max speelt graag met de schroevendraaier.', 'Doe het gereedschap in de kast, omdat Max graag met de schroevendraaier speelt.']),
       say('timmeren', 'Grandpa built a bench, and now it is in the garden. (use the perfect)', 'Opa heeft een bank getimmerd, en nu staat hij in de tuin.', ['Opa heeft een bank getimmerd, en nu staat die in de tuin.']),
     ],
   ],
@@ -1351,7 +1351,7 @@ Object.assign(finalChallenges, {
       say('spaarrekening', 'Lotte has more money on her savings account than Bram, because she saves every month.', 'Lotte heeft meer geld op haar spaarrekening dan Bram, omdat zij elke maand spaart.'),
       say('kredietkaart', 'I have forgotten my credit card, but I have two banknotes. (use er for the notes)', 'Ik heb mijn kredietkaart vergeten, maar ik heb er twee biljetten.', ['Ik heb mijn kredietkaart vergeten, maar ik heb twee biljetten.']),
       say('afschrift', 'On the bank statement that I got yesterday there are three payments.', 'Op het afschrift dat ik gisteren heb gekregen, staan drie betalingen.', ['Op het afschrift dat ik gisteren gekregen heb, staan drie betalingen.']),
-      say('wisselgeld', 'The man in the shop gives her the change, and she puts it in her piggy bank.', 'De man in de winkel geeft haar het wisselgeld, en zij stopt het in haar spaarpot.'),
+      say('wisselgeld', 'The man in the shop gives her the change, and she puts it in her piggy bank.', 'De man in de winkel geeft haar het wisselgeld, en zij stopt het in haar spaarpot.', ['De man in de winkel geeft haar het wisselgeld, en zij doet het in haar spaarpot.']),
     ],
   ],
   'b1-cultuur': [
@@ -1363,7 +1363,7 @@ Object.assign(finalChallenges, {
     ], [
       say('toneelstuk', 'We have been looking forward to the play for a week, because Emma is acting in it. (use er … zin in, and speelt erin)', 'Wij hebben er al een week zin in, want Emma speelt erin.', ['Wij hebben al een week zin in het toneelstuk, want Emma speelt erin.']),
       say('dirigent', 'All the people look at the conductor who stands in front of the orchestra.', 'Alle mensen kijken naar de dirigent die voor het orkest staat.'),
-      say('zangeres', 'Bram loves that singer, and he has two tickets for her concert.', 'Bram houdt van die zangeres, en hij heeft twee kaartjes voor haar concert.'),
+      say('zangeres', 'Bram loves that singer, and he has two tickets for her concert.', 'Bram houdt van die zangeres, en hij heeft twee kaartjes voor haar concert.', ['Bram houdt van die zangeres, en hij heeft twee tickets voor haar concert.']),
       say('repetitie', 'What is Emma thinking about? About the rehearsal on Friday.', 'Waar denkt Emma aan? Aan de repetitie op vrijdag.', ['Waaraan denkt Emma? Aan de repetitie op vrijdag.']),
     ],
   ],
@@ -1376,7 +1376,7 @@ Object.assign(finalChallenges, {
     ], [
       say('opnemen', 'Lotte does not answer the phone, because she is opening the parcel that her parents have sent.', 'Lotte neemt de telefoon niet op, omdat zij het pakje opent dat haar ouders hebben gestuurd.', ['Lotte neemt de telefoon niet op, omdat zij het pakje opent dat haar ouders gestuurd hebben.']),
       say('aangetekend', 'The registered letter that I sent yesterday is not here yet. (use the perfect)', 'De aangetekende brief die ik gisteren heb verstuurd, is er nog niet.', ['De aangetekende brief die ik gisteren verstuurd heb, is er nog niet.']),
-      say('voicemail', 'There is a message on my voicemail from the man who repairs the bike.', 'Er staat een bericht op mijn voicemail van de man die de fiets repareert.'),
+      say('voicemail', 'There is a message on my voicemail from the man who repairs the bike.', 'Er staat een bericht op mijn voicemail van de man die de fiets repareert.', ['Er is een bericht op mijn voicemail van de man die de fiets repareert.', 'Er staat op mijn voicemail een bericht van de man die de fiets repareert.']),
       say('adresboek', 'Grandma writes all addresses in her old address book, but I have them on my mobile phone.', 'Oma schrijft alle adressen in haar oude adresboek, maar ik heb ze op mijn gsm.'),
     ],
   ],
@@ -1389,7 +1389,7 @@ Object.assign(finalChallenges, {
     ], [
       say('schoonmoeder', 'Her mother-in-law is very sweet, because she always gives her flowers.', 'Haar schoonmoeder is heel lief, omdat zij haar altijd bloemen geeft.'),
       say('ruzie', 'Yesterday Bram and Lotte quarrelled about the food, but now Bram is giving her a hug. (use ruzie maken)', 'Gisteren hebben Bram en Lotte ruzie gemaakt over het eten, maar nu geeft Bram haar een knuffel.', ['Gisteren maakten Bram en Lotte ruzie over het eten, maar nu geeft Bram haar een knuffel.']),
-      say('samenwonen', 'Sofie and Wouter have lived together for two years, and in May they are getting married.', 'Sofie en Wouter wonen al twee jaar samen, en in mei trouwen zij.'),
+      say('samenwonen', 'Sofie and Wouter have lived together for two years, and in May they are getting married.', 'Sofie en Wouter wonen al twee jaar samen, en in mei trouwen zij.', ['Sofie en Wouter wonen al twee jaar samen, en zij trouwen in mei.']),
       say('echtgenoot', 'The man who is giving her the ring is her husband now.', 'De man die haar de ring geeft, is nu haar echtgenoot.'),
     ],
   ],
@@ -1468,7 +1468,7 @@ Object.assign(finalChallenges, {
       rewrite('ruziën', 'De tiener ruziet met zijn ouders. Hij is moe.', 'Join with omdat and put it in the past: begin with De tiener ruziede.', 'De tiener ruziede met zijn ouders, omdat hij moe was.', ['De tiener ruziede met zijn ouders omdat hij moe was.']),
     ], [
       say('beloning', 'If you tidy your room, you get a reward.', 'Als je je kamer opruimt, krijg je een beloning.', ['Als jij je kamer opruimt, krijg je een beloning.']),
-      say('zakgeld', 'When I was a teenager, I got five euros of pocket money a week.', 'Toen ik een tiener was, kreeg ik vijf euro zakgeld per week.'),
+      say('zakgeld', 'When I was a teenager, I got five euros of pocket money a week.', 'Toen ik een tiener was, kreeg ik vijf euro zakgeld per week.', ['Toen ik een tiener was, kreeg ik per week vijf euro zakgeld.', 'Toen ik tiener was, kreeg ik vijf euro zakgeld per week.', 'Toen ik tiener was, kreeg ik per week vijf euro zakgeld.']),
       say('vroedvrouw', 'The midwife who helped at the birth is coming tomorrow.', 'De vroedvrouw die bij de geboorte hielp, komt morgen.', ['De vroedvrouw die bij de geboorte heeft geholpen, komt morgen.', 'De vroedvrouw die bij de geboorte geholpen heeft, komt morgen.']),
       say('discipline', 'Although discipline is important, you should also reward children.', 'Hoewel discipline belangrijk is, zou je kinderen ook moeten belonen.'),
     ],
@@ -2251,7 +2251,7 @@ Object.assign(finalChallenges, {
       rewrite('valversnelling', 'De leraar zegt: “Op de maan is de valversnelling kleiner.”', 'Report it with dat: begin with De leraar zegt dat.', 'De leraar zegt dat de valversnelling op de maan kleiner is.'),
       rewrite('rendement', 'Het rendement is kleiner dan één. Er is altijd wrijving.', 'Join with omdat: begin with Het rendement is kleiner dan één.', 'Het rendement is kleiner dan één, omdat er altijd wrijving is.', ['Het rendement is kleiner dan één omdat er altijd wrijving is.']),
     ], [
-      say('verwaarlozen', 'You should only neglect friction if it is very small.', 'Je zou de wrijving pas moeten verwaarlozen als ze heel klein is.'),
+      say('verwaarlozen', 'You should only neglect friction if it is very small.', 'Je zou de wrijving pas moeten verwaarlozen als ze heel klein is.', ['Je zou de wrijving alleen moeten verwaarlozen als ze heel klein is.', 'Je zou de wrijving enkel moeten verwaarlozen als ze heel klein is.']),
       say('hellend', 'If the inclined plane were higher, you would need more force.', 'Als het hellend vlak hoger was, zou je meer kracht nodig hebben.', ['Als het hellende vlak hoger was, zou je meer kracht nodig hebben.']),
       say('tandwiel', 'The gearwheel that turns fastest is the smallest.', 'Het tandwiel dat het snelst draait, is het kleinste.'),
       say('trillingstijd', 'As soon as the pendulum is longer, the period gets bigger.', 'Zodra de slinger langer is, wordt de trillingstijd groter.'),
@@ -2318,7 +2318,7 @@ Object.assign(finalChallenges, {
       say('afleiden', 'You should derive the second formula from the first.', 'Je zou de tweede formule uit de eerste moeten afleiden.'),
       say('aanname', 'If the assumption were correct, there would be no contradiction.', 'Als de aanname juist was, zou er geen tegenspraak zijn.', ['Als de aanname juist zou zijn, zou er geen tegenspraak zijn.']),
       say('deelverzameling', 'The set that lies inside the other is a subset.', 'De verzameling die in de andere zit, is een deelverzameling.'),
-      say('ongelijkheid', 'As soon as you multiply by a negative number, the sign of the inequality flips.', 'Zodra je met een negatief getal vermenigvuldigt, draait het teken van de ongelijkheid om.'),
+      say('ongelijkheid', 'As soon as you multiply by a negative number, the sign of the inequality flips.', 'Zodra je met een negatief getal vermenigvuldigt, draait het teken van de ongelijkheid om.', ['Zodra je vermenigvuldigt met een negatief getal, draait het teken van de ongelijkheid om.']),
     ],
   ],
 });
@@ -2398,7 +2398,7 @@ Object.assign(finalChallenges, {
       say('combinatie', 'You should first check whether the order matters.', 'Je zou eerst moeten kijken of de volgorde belangrijk is.'),
       say('groeifactor', 'If the growth factor were smaller than one, the terms would get smaller.', 'Als de groeifactor kleiner dan één was, zouden de termen kleiner worden.', ['Als de groeifactor kleiner dan één zou zijn, zouden de termen kleiner worden.']),
       say('quotiënt', 'The quotient that you calculate is always the same.', 'Het quotiënt dat je berekent, is altijd hetzelfde.'),
-      say('imaginair', 'As soon as you take the root of a negative number, you get an imaginary number.', 'Zodra je de wortel van een negatief getal neemt, krijg je een imaginair getal.'),
+      say('imaginair', 'As soon as you take the root of a negative number, you get an imaginary number.', 'Zodra je de wortel van een negatief getal neemt, krijg je een imaginair getal.', ['Zodra je de wortel uit een negatief getal neemt, krijg je een imaginair getal.', 'Zodra je de wortel neemt van een negatief getal, krijg je een imaginair getal.', 'Zodra je de wortel uit een negatief getal trekt, krijg je een imaginair getal.']),
     ],
   ],
 });
@@ -2475,7 +2475,7 @@ Object.assign(finalChallenges, {
       rewrite('horizontaal', 'De bouwvakker zegt: “De vloer is horizontaal.”', 'Report it with dat: begin with De bouwvakker zegt dat.', 'De bouwvakker zegt dat de vloer horizontaal is.'),
       rewrite('verlaging', 'Meer mensen kopen een auto. Er is een verlaging van de prijs.', 'Join with omdat: begin with Meer mensen kopen een auto.', 'Meer mensen kopen een auto, omdat er een verlaging van de prijs is.', ['Meer mensen kopen een auto omdat er een verlaging van de prijs is.']),
     ], [
-      say('schommelen', 'You should not look at one day, because the price fluctuates.', 'Je zou niet naar één dag moeten kijken, omdat de prijs schommelt.'),
+      say('schommelen', 'You should not look at one day, because the price fluctuates.', 'Je zou niet naar één dag moeten kijken, omdat de prijs schommelt.', ['Je zou niet moeten kijken naar één dag, omdat de prijs schommelt.']),
       say('halveren', 'If we halved the price, we would sell more.', 'Als we de prijs halveerden, zouden we meer verkopen.', ['Als we de prijs zouden halveren, zouden we meer verkopen.']),
       say('daling', 'The fall that we see in the graph is small.', 'De daling die we in de grafiek zien, is klein.'),
       say('verticaal', 'As soon as the wall is vertical, you may continue.', 'Zodra de muur verticaal staat, mag je verder werken.', ['Zodra de muur verticaal is, mag je verder werken.']),
@@ -2509,7 +2509,7 @@ Object.assign(finalChallenges, {
     ], [
       say('interferentie', 'You should send the light through two narrow slits.', 'Je zou het licht door twee smalle gaten moeten sturen.'),
       say('superpositie', 'If you did not measure, the superposition would remain.', 'Als je niet mat, zou de superpositie blijven.', ['Als je niet zou meten, zou de superpositie blijven.']),
-      say('verstrengeling', 'The particles that belong together through entanglement are far apart.', 'De deeltjes die door verstrengeling bij elkaar horen, zijn ver uit elkaar.'),
+      say('verstrengeling', 'The particles that belong together through entanglement are far apart.', 'De deeltjes die door verstrengeling bij elkaar horen, zijn ver uit elkaar.', ['De deeltjes die door verstrengeling bij elkaar horen, zijn ver van elkaar.']),
       say('tunneleffect', 'As soon as the wall is less thick, the tunnel effect becomes stronger.', 'Zodra de muur minder dik is, wordt het tunneleffect groter.'),
     ],
   ],

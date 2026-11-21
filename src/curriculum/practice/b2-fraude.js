@@ -75,7 +75,7 @@ export default {
     waarschuwing: ['Hoewel er een waarschuwing was, klikte Tom op de link.', 'Although there was a warning, Tom clicked on the link.'],
     waarschuwen: ['Waarschuw je oma voor oplichters!', 'Warn your grandma about scammers!'],
     vergrendelen: ['Waarom is mijn gsm vergrendeld?', 'Why is my phone locked?'],
-    code: ['De code die je per sms krijgt, mag je aan niemand geven.', 'You mustn\'t give anyone the code you get by text.'],
+    code: ['De code die je per sms krijgt, mag je aan niemand geven.', 'You mustn\'t give anyone the code you get by text.', ['De code die je per sms krijgt, mag je niemand geven.', 'Je mag de code die je per sms krijgt, aan niemand geven.', 'Je mag aan niemand de code geven die je per sms krijgt.', 'Je mag niemand de code geven die je per sms krijgt.']],
     nepwebsite: ['Op de nepwebsite werden duizenden mensen opgelicht.', 'Thousands of people were scammed on the fake website.'],
     bankgegevens: ['De bank zegt dat zij nooit je bankgegevens vraagt.', 'The bank says that it never asks for your bank details.'],
     verdacht: ['Als een bericht verdacht is, moet je het verwijderen.', 'If a message is suspicious, you have to delete it.'],

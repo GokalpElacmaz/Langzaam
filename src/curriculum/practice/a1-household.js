@@ -65,7 +65,7 @@ export default {
     oven: ['Morgen kookt Bram vis in de nieuwe oven.', 'Tomorrow Bram is cooking fish in the new oven.'],
     fornuis: ['Hoeveel pannen zijn er op het fornuis? Twee.', 'How many pans are there on the cooker? Two.'],
     handdoek: ['Ik heb geen schone handdoek. Waar zijn ze?', 'I have no clean towel. Where are they?'],
-    zeep: ['Er is geen zeep in de badkamer, maar er zijn twee handdoeken.', 'There is no soap in the bathroom, but there are two towels.'],
+    zeep: ['Er is geen zeep in de badkamer, maar er zijn twee handdoeken.', 'There is no soap in the bathroom, but there are two towels.', ['In de badkamer is er geen zeep, maar er zijn twee handdoeken.']],
     wasmachine: ['De wasmachine is kapot en Lotte gaat naar de winkel.', 'The washing machine is broken and Lotte goes to the shop.'],
     vuilnisbak: ['De vuilnisbak in de keuken is vol en vuil.', 'The rubbish bin in the kitchen is full and dirty.'],
     doos: ['In de doos zijn drie boeken en een oude radio.', 'In the box there are three books and an old radio.'],

@@ -71,7 +71,7 @@ export default {
     hark: ['Met de hark maakt Lotte het pad schoon.', 'With the rake Lotte cleans the path.'],
     gieter: ['Noor draagt de gieter, maar hij is te zwaar voor haar.', 'Noor carries the watering can, but it is too heavy for her.'],
     schep: ['Waar is de schep die ik gisteren heb gekocht?', 'Where is the spade that I bought yesterday?'],
-    tuinslang: ['Als het niet regent, geven wij de tuin water met de tuinslang.', 'When it doesn\'t rain, we water the garden with the hose.'],
+    tuinslang: ['Als het niet regent, geven wij de tuin water met de tuinslang.', 'When it doesn\'t rain, we water the garden with the hose.', ['Wanneer het niet regent, geven wij de tuin water met de tuinslang.']],
     bloempot: ['De bloempotten op het balkon zijn van oma.', 'The flowerpots on the balcony are grandma\'s.'],
     maaien: ['Wie maait het gras als wij op vakantie zijn?', 'Who mows the grass when we are on holiday?'],
     plukken: ['Pluk de appels niet, want zij zijn nog groen!', 'Don\'t pick the apples, because they are still green!'],

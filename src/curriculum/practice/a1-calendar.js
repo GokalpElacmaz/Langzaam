@@ -64,7 +64,7 @@ export default {
     januari: ['In januari is er sneeuw en het kind speelt buiten.', 'In January there is snow and the child plays outside.'],
     februari: ['In februari is het donker in de ochtend.', 'In February it is dark in the morning.'],
     maart: ['In maart is het weer niet warm en niet koud.', 'In March the weather is not warm and not cold.'],
-    april: ['Gaan jullie in april met de trein naar Brussel?', 'Are you going to Brussels by train in April?'],
+    april: ['Gaan jullie in april met de trein naar Brussel?', 'Are you (plural) going to Brussels by train in April?'],
     mei: ['In mei eten wij op het balkon in de zon.', 'In May we eat on the balcony in the sun.'],
     juni: ['Mijn zus is in juni achttien jaar.', 'My sister turns eighteen in June.'],
     juli: ['In juli is de school gesloten en het kind speelt.', 'In July the school is closed and the child plays.'],

@@ -71,7 +71,7 @@ export default {
     zelfs: ['Het was zo koud dat zelfs de hond binnen bleef.', 'It was so cold that even the dog stayed inside.'],
     vooral: ['Zij leest graag, vooral als het regent.', 'She likes reading, especially when it rains.'],
     meestal: ['Hoewel hij meestal op tijd is, was hij vandaag te laat.', 'Although he is usually on time, he was late today.'],
-    precies: ['De trein vertrekt precies om acht uur, dus wij moeten op tijd zijn.', 'The train leaves at exactly eight, so we have to be on time.'],
+    precies: ['De trein vertrekt precies om acht uur, dus wij moeten op tijd zijn.', 'The train leaves at exactly eight, so we have to be on time.', ['De trein vertrekt om precies acht uur, dus wij moeten op tijd zijn.', 'De trein vertrekt om acht uur precies, dus wij moeten op tijd zijn.', 'De trein vertrekt precies om acht uur, dus moeten wij op tijd zijn.', 'De trein vertrekt om precies acht uur, dus moeten wij op tijd zijn.']],
     ooit: ['Het is het mooiste huis dat ik ooit heb gezien.', 'It is the most beautiful house I have ever seen.'],
     telkens: ['Telkens als hij de film ziet, moet hij lachen.', 'Every time he sees the film, he has to laugh.'],
     opnieuw: ['Nadat de taart was mislukt, begon zij opnieuw.', 'After the cake had failed, she started again.'],

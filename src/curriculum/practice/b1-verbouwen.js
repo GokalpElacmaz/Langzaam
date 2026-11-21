@@ -62,7 +62,7 @@ export default {
     tegel: ['Hoeveel tegels heeft u nodig voor de keuken?', 'How many tiles do you need for the kitchen?'],
     lekkage: ['De lekkage kwam van een kapotte leiding.', 'The leak came from a broken pipe.'],
     radiator: ['Zet de radiator maar hoger, het is koud.', 'Just turn the radiator up, it is cold.'],
-    renoveren: ['Het is goedkoper om te renoveren dan om een nieuw huis te kopen.', 'It is cheaper to renovate than to buy a new house.'],
+    renoveren: ['Het is goedkoper om te renoveren dan om een nieuw huis te kopen.', 'It is cheaper to renovate than to buy a new house.', ['Het is goedkoper om te renoveren dan een nieuw huis te kopen.', 'Het is goedkoper te renoveren dan een nieuw huis te kopen.']],
     verbouwen: ['Ik verbouw liever niet, want het is te duur.', 'I\'d rather not renovate, because it is too expensive.'],
     schakelaar: ['Waar is de schakelaar van het licht in de gang?', 'Where is the switch for the light in the hall?'],
     leiding: ['De loodgieter vervangt de oude leiding onder de wastafel.', 'The plumber replaces the old pipe under the washbasin.'],

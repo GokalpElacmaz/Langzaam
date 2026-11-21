@@ -76,7 +76,7 @@ export default [
       { en: 'to mean', answer: 'betekenen' },
       { en: 'the meaning', answer: 'de betekenis' },
       { en: 'the habit', answer: 'de gewoonte' },
-      { en: 'the decision', answer: 'het besluit' },
+      { en: 'the decision (the formal word, also of a council)', answer: 'het besluit' },
       { en: 'to prevent', answer: 'voorkomen' },
       { en: 'to discuss, to consult', answer: 'overleggen' },
       { en: 'to undertake', answer: 'ondernemen' },

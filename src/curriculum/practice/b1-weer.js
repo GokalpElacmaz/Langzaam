@@ -71,7 +71,7 @@ export default {
     mistig: ['Het is vandaag mistiger dan gisteren.', 'It is foggier today than yesterday.'],
     stormachtig: ['Op een stormachtige dag blijft de boot in de haven.', 'On a stormy day the boat stays in the harbour.'],
     zonneschijn: ['Na een week regen is er weer zonneschijn.', 'After a week of rain there is sunshine again.'],
-    bui: ['Ik ben in een bui naar huis gelopen en nu ben ik nat.', 'I walked home in a shower and now I am wet.'],
+    bui: ['Ik ben in een bui naar huis gelopen en nu ben ik nat.', 'I walked home in a shower and now I am wet.', ['Ik ben in een bui naar huis gelopen en ik ben nu nat.']],
     onweersbui: ['Na de onweersbui is het minder warm.', 'After the thunderstorm it is less hot.'],
     weerman: ['De weerman heeft gezegd dat het morgen mistig is.', 'The weatherman said that it will be foggy tomorrow.'],
     zomertijd: ['Met de zomertijd moeten wij een uur vroeger opstaan.', 'With summer time we have to get up an hour earlier.'],

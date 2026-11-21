@@ -83,9 +83,20 @@ Each lesson moves through **Words → Grammar → Combine → Read → Write**:
 Most answers are typed, and the share rises from 60% in lesson 1 to 80–90% later. Capitals and punctuation
 never matter; spelling does. jij/je, zij/ze and wij/we are interchangeable as the subject, two verbs at the end
 of a dependent clause may come in either order, and a translation may put its time phrase in front or after the
-verb. A wrong answer marks the words to check. After a mistake you can reveal the answers, but you then type them
-in yourself; if you are sure your answer is right, “I think my answer is correct” counts it and lists it in your
-notebook for review.
+verb. In a dictation a number may be typed in figures or in words (1914, negentienveertien). Sentence tiles accept the
+same word orders as a typed translation, unless the page asks for one order. A wrong answer marks the words to check.
+After a mistake you can reveal the answers, but you then type them in yourself; if you are sure your answer is right,
+“I think my answer is correct” counts it and lists it in your notebook for review.
+
+**Enter always checks the page** and never starts a new line: a sentence box wraps and grows with its text. Only the
+boxes that have an answer are checked; an empty box is left alone and is not a mistake until you ask for the answers.
+After a check the cursor moves to the next open box, and once the page is right it waits on “Turn the page”, so the
+next Enter turns it. On tile, choice and picture pages Enter checks too, and 1, 2, 3 choose a picture. In a dictation
+Esc plays the recording again. The free-writing page of a speaking and writing lesson is the one place where Enter
+is a line break.
+
+A word recalled from its English meaning gets a distinguishing cue where two course words share a gloss
+(`src/curriculum/recall-cues.js`: “town hall (of a city)” / “town hall (of a municipality)”).
 
 All drill pages use one answer format at a time: missing words, complete sentences, word recall/translation, conjugation, or dictation.
 Vocabulary gaps include the missing noun's article: `___ is klein.` expects `Het balkon`. The prompt must
@@ -97,8 +108,9 @@ All published lessons are unlocked, preserving the user's chosen access setting;
 Adding practice lessons preserves existing lesson and page IDs and saved progress.
 Progress is saved in this browser's `localStorage` (`langzaam-v2`). There is no account or sync.
 Every answer records an encounter for each word in it. For example, “woont” counts for *wonen*.
-Correct first attempts schedule a word for 10 minutes, then 1, 3, 7 and 14 days later. A mistake makes it
-due again straight away. **Review** turns due words back into typed sentence tasks drawn from lessons you
+Correct first attempts schedule a word for 10 minutes, then 1, 3, 7 and 14 days later. A mistake makes the words
+that were wrong due again straight away: in a typed sentence those are the words missing from the answer, not every
+word of the sentence. **Review** turns due words back into typed sentence tasks drawn from lessons you
 have opened, including conjugation rows like “jij ___ (wonen)”. The scheduler is deterministic, with no AI in it.
 
 ## Content, validation, agents

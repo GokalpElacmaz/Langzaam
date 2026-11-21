@@ -60,7 +60,7 @@ export default {
   ],
   thirdExamples: {
     hypotheek: ['Zonder hypotheek kunnen Sofie en Jonas geen huis kopen.', 'Without a mortgage Sofie and Jonas can\'t buy a house.'],
-    makelaar: ['De makelaar die ons het huis toonde, krijgt een deel van de prijs.', 'The estate agent who showed us the house gets part of the price.'],
+    makelaar: ['De makelaar die ons het huis toonde, krijgt een deel van de prijs.', 'The estate agent who showed us the house gets part of the price.', ['De makelaar die ons het huis liet zien, krijgt een deel van de prijs.', 'De makelaar die het huis aan ons toonde, krijgt een deel van de prijs.', 'De makelaar die het huis aan ons liet zien, krijgt een deel van de prijs.']],
     huurder: ['De huurder die boven ons woont, is heel stil.', 'The tenant who lives above us is very quiet.'],
     notaris: ['De akte wordt door de notaris gelezen.', 'The deed is read by the notary.'],
     koopwoning: ['Hoewel een koopwoning duur is, wil Jonas niet meer huren.', 'Although a house to buy is expensive, Jonas doesn\'t want to rent any more.'],

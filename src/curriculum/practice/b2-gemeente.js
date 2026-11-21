@@ -73,7 +73,7 @@ export default {
     kinderbijslag: ['Kinderbijslag wordt voor elk kind betaald.', 'Child benefit is paid for every child.'],
     uitkering: ['Hoewel hij een uitkering krijgt, zoekt hij werk.', 'Although he gets benefit, he is looking for work.'],
     ziekenfonds: ['Bij welk ziekenfonds ben jij?', 'Which health insurance fund are you with?'],
-    volgnummer: ['Zodra je volgnummer op het scherm staat, mag je naar het loket.', 'As soon as your number is on the screen, you may go to the counter.'],
+    volgnummer: ['Zodra je volgnummer op het scherm staat, mag je naar het loket.', 'As soon as your number is on the screen, you may go to the counter.', ['Zodra je volgnummer op het scherm staat, mag je naar het loket gaan.']],
     termijn: ['Na de termijn kan je niets meer aanvragen.', 'After the deadline you can\'t apply for anything any more.'],
     vergunning: ['Voor het feest op straat hebben wij een vergunning gevraagd.', 'We asked for a permit for the street party.'],
     geboorteakte: ['De geboorteakte wordt door de gemeente gemaakt.', 'The birth certificate is made by the council.'],

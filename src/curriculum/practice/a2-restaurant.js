@@ -63,7 +63,7 @@ export default {
     voorgerecht: ['Lotte kiest een voorgerecht, omdat zij veel honger heeft.', 'Lotte chooses a starter, because she is very hungry.'],
     hoofdgerecht: ['Bram neemt geen hoofdgerecht, omdat hij moe is.', 'Bram does not take a main course, because he is tired.'],
     nagerecht: ['Wil jij een nagerecht? Ja, als het lekker is.', 'Do you want a dessert? Yes, if it is tasty.'],
-    soep: ['Lotte vraagt of de soep warm is, want het is koud buiten.', 'Lotte asks whether the soup is hot, because it is cold outside.'],
+    soep: ['Lotte vraagt of de soep warm is, want het is koud buiten.', 'Lotte asks whether the soup is hot, because it is cold outside.', ['Lotte vraagt of de soep warm is, want het is buiten koud.', 'Lotte vraagt of de soep warm is, want buiten is het koud.', 'Lotte vraagt of de soep warm is, omdat het buiten koud is.']],
     salade: ['In de zomer eet Bram graag een salade met kip.', 'In summer Bram likes to eat a salad with chicken.'],
     saus: ['Ik hoop dat de saus niet koud is.', 'I hope that the sauce is not cold.'],
     olie: ['Bram kookt de vis in een pan met olie.', 'Bram cooks the fish in a pan with oil.'],

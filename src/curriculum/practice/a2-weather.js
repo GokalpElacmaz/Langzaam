@@ -66,7 +66,7 @@ export default {
     hemel: ['Na het onweer is de hemel weer blauw.', 'After the thunderstorm the sky is blue again.'],
     ster: ['In het bos zie je meer sterren dan in de stad.', 'In the forest you see more stars than in the city.'],
     maan: ['Noor denkt dat de maan van kaas is.', 'Noor thinks that the moon is made of cheese.'],
-    weerbericht: ['Ik heb het weerbericht niet gelezen en nu heb ik geen regenjas.', 'I didn\'t read the weather forecast and now I have no raincoat.'],
+    weerbericht: ['Ik heb het weerbericht niet gelezen en nu heb ik geen regenjas.', 'I didn\'t read the weather forecast and now I have no raincoat.', ['Ik heb het weerbericht niet gelezen en ik heb nu geen regenjas.']],
     graad: ['In de zomer is het hier vaak dertig graden.', 'In summer it is often thirty degrees here.'],
     hitte: ['Oma blijft binnen, omdat de hitte te zwaar is.', 'Grandma stays inside, because the heat is too much.'],
     vorst: ['Bij vorst moet je langzaam fietsen.', 'When there is frost you have to cycle slowly.'],

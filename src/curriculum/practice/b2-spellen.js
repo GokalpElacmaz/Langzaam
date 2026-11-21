@@ -76,9 +76,9 @@ export default {
     schudden: ['Voordat het spel begint, moet je de kaarten goed schudden.', 'Before the game starts, you have to shuffle the cards well.'],
     spelregels: ['De spelregels die in de doos zitten, zijn te ingewikkeld.', 'The rules in the box are too complicated.'],
     gokken: ['Omdat hij te veel gokte, had hij geen geld meer.', 'Because he gambled too much, he had no money left.'],
-    loterij: ['Als ik de loterij zou winnen, zou ik een huis aan zee kopen.', 'If I won the lottery, I would buy a house by the sea.'],
-    strategie: ['Met een slimme strategie kan je ook van een goede speler winnen.', 'With a clever strategy you can also beat a good player.'],
-    tactiek: ['Na de pauze veranderde de trainer de tactiek, en toen won het team.', 'After the break the coach changed tactics, and then the team won.'],
+    loterij: ['Als ik de loterij zou winnen, zou ik een huis aan zee kopen.', 'If I won the lottery, I would buy a house by the sea.', ['Als ik de loterij won, zou ik een huis aan zee kopen.']],
+    strategie: ['Met een slimme strategie kan je ook van een goede speler winnen.', 'With a clever strategy you can also beat a good player.', ['Met een slimme strategie kun je ook van een goede speler winnen.', 'Met een slimme strategie kan je ook winnen van een goede speler.', 'Met een slimme strategie kun je ook winnen van een goede speler.']],
+    tactiek: ['Na de pauze veranderde de trainer de tactiek, en toen won het team.', 'After the break the coach changed tactics, and then the team won.', ['Na de pauze veranderde de trainer van tactiek, en toen won het team.', 'Na de pauze veranderde de trainer de tactiek, en daarna won het team.', 'Na de pauze veranderde de trainer van tactiek, en daarna won het team.', 'De trainer veranderde na de pauze de tactiek, en toen won het team.', 'De trainer veranderde na de pauze van tactiek, en toen won het team.']],
   },
   finalRound: [
     { nl: 'De kaarten ___ door opa geschud.', en: 'The cards are shuffled by grandpa.', cue: 'worden', answer: 'worden' },

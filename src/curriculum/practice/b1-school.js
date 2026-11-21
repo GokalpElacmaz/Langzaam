@@ -56,7 +56,7 @@ export default {
     { nl: 'In de middagpauze zit Noor in de ___.', en: 'In the lunch break Noor sits in the dining hall.', answer: 'refter' },
   ],
   thirdExamples: {
-    kleuterschool: ['Toen Noor nog in de kleuterschool zat, kon zij nog niet lezen.', 'When Noor was still in nursery school, she could not read yet.'],
+    kleuterschool: ['Toen Noor nog in de kleuterschool zat, kon zij nog niet lezen.', 'When Noor was still in nursery school, she could not read yet.', ['Toen Noor nog op de kleuterschool zat, kon zij nog niet lezen.']],
     juf: ['Waarom is de juf vandaag niet op school?', 'Why is the teacher not at school today?'],
     meester: ['De meester geeft ons morgen een dictee, want het is vrijdag.', 'The teacher is giving us a dictation tomorrow, because it is Friday.'],
     speelplaats: ['In de speeltijd is de speelplaats te klein voor de kinderen.', 'At break time the playground is too small for the children.'],

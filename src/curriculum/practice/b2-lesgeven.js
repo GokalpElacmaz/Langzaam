@@ -72,7 +72,7 @@ export default {
     snappen: ['Zodra Tom de formule snapt, gaat alles sneller.', 'As soon as Tom gets the formula, everything goes faster.'],
     inzicht: ['Hoewel Tom snel rekent, mist hij soms inzicht.', 'Although Tom calculates fast, he sometimes lacks insight.'],
     toepassen: ['Je zou de regel eerst op een makkelijke som moeten toepassen.', 'You should first apply the rule to an easy sum.'],
-    vergissen: ['Als je je vergist, is dat niet slecht, want zo leer je.', 'If you make a mistake, that isn\'t bad, because that is how you learn.'],
+    vergissen: ['Als je je vergist, is dat niet slecht, want zo leer je.', 'If you make a mistake, that isn\'t bad, because that is how you learn.', ['Als je je vergist, dan is dat niet slecht, want zo leer je.', 'Als je je vergist, is dat niet slecht, omdat je zo leert.']],
     verbeteren: ['Het huiswerk dat Lotte verbeterde, lag op de tafel.', 'The homework Lotte corrected was lying on the table.'],
     verbetering: ['De verbetering die Lotte ziet, maakt Tom trots.', 'The improvement Lotte sees makes Tom proud.'],
     vooruitgang: ['Door de vooruitgang die Tom maakt, haalt hij nu betere punten.', 'Thanks to the progress Tom is making, he now gets better marks.'],

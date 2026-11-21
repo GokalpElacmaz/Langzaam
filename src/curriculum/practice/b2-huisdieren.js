@@ -59,7 +59,7 @@ export default {
     { nl: 'De kat slaapt. Ze ligt op de bank.', task: 'Describe the cat with the present participle: begin with De slapende kat.', answer: 'De slapende kat ligt op de bank.' },
   ],
   thirdExamples: {
-    huisdier: ['Als je een huisdier hebt, moet je elke dag voor hem zorgen.', 'If you have a pet, you have to look after it every day.'],
+    huisdier: ['Als je een huisdier hebt, moet je elke dag voor hem zorgen.', 'If you have a pet, you have to look after it every day.', ['Als je een huisdier hebt, dan moet je elke dag voor hem zorgen.', 'Als je een huisdier hebt, moet je er elke dag voor zorgen.']],
     hamster: ['De hamster die Noor kreeg, slaapt tot de avond.', 'The hamster Noor got sleeps until the evening.'],
     cavia: ['Hoewel de cavia klein is, eet hij heel veel.', 'Although the guinea pig is small, it eats a lot.'],
     halsband: ['Omdat de halsband te klein was, kocht Bram een nieuwe.', 'Because the collar was too small, Bram bought a new one.'],

@@ -73,7 +73,7 @@ export default {
     enkel: ['Lotte loopt langzaam, omdat haar enkel nog pijn doet.', 'Lotte walks slowly, because her ankle still hurts.'],
     thermometer: ['Waar is de thermometer? Ik denk dat het kind koorts heeft.', 'Where is the thermometer? I think the child has a fever.'],
     hoesten: ['Het kind blijft thuis, omdat het moet hoesten.', 'The child stays at home, because it keeps coughing.'],
-    niezen: ['Als ik in de lente in de tuin ben, moet ik niezen.', 'When I am in the garden in spring, I have to sneeze.'],
+    niezen: ['Als ik in de lente in de tuin ben, moet ik niezen.', 'When I am in the garden in spring, I have to sneeze.', ['Wanneer ik in de lente in de tuin ben, moet ik niezen.']],
     ademen: ['Bram moet langzaam ademen, zegt de dokter.', 'Bram has to breathe slowly, says the doctor.'],
     verzetten: ['Kan ik mijn afspraak naar maandag verzetten?', 'Can I move my appointment to Monday?'],
   },

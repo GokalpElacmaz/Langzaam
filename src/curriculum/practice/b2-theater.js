@@ -66,7 +66,7 @@ export default {
     komedie: ['Wij gingen naar een komedie, omdat wij wilden lachen.', 'We went to a comedy, because we wanted to laugh.'],
     tragedie: ['Na de tragedie was iedereen stil.', 'After the tragedy everyone was quiet.'],
     musical: ['De musical die wij zagen, had prachtige liedjes.', 'The musical we saw had beautiful songs.'],
-    opera: ['Als je van muziek houdt, zou je eens naar de opera moeten gaan.', 'If you love music, you should go to the opera some time.'],
+    opera: ['Als je van muziek houdt, zou je eens naar de opera moeten gaan.', 'If you love music, you should go to the opera some time.', ['Als je van muziek houdt, zou je een keer naar de opera moeten gaan.']],
     ballet: ['Toen zij klein was, deed zij elke week aan ballet.', 'When she was little, she did ballet every week.'],
     coulissen: ['Achter de coulissen werd er hard gewerkt.', 'Backstage people worked hard.'],
     schmink: ['Omdat het licht zo sterk is, dragen de acteurs schmink.', 'Because the light is so strong, the actors wear make-up.'],

@@ -1,8 +1,8 @@
 import Illustration from './Illustration.jsx';
-import React, { Fragment } from 'react';
+import React, { Fragment, useLayoutEffect, useRef } from 'react';
 import { Check, X } from 'lucide-react';
-import { AudioButton } from './audio.jsx';
-import { images, itemModel } from './content.js';
+import { AudioButton, useAudio } from './audio.jsx';
+import { images, itemModel, missedWords } from './content.js';
 import { answerDiff, isAccepted } from './curriculum/answers.js';
 import { isDisputed } from './disputes.js';
 
@@ -29,10 +29,41 @@ export function Rich({ text }) {
 
 export const imageAlt = (key) => images[key] || 'an illustration';
 
-export { itemModel };
+export { itemModel, missedWords };
 export function checkItem(item, value, step) {
   const model = itemModel(item, step);
   return isAccepted(value, item, model) || isDisputed(model.answer, value);
+}
+
+/**
+ * One answer box. Enter always checks the page and never starts a new line: a sentence box wraps and grows with
+ * its text instead, and a gap widens as you type. In a dictation Esc plays the recording again.
+ */
+function AnswerField({ sentence, gap, value, onChange, replay, className, ...rest }) {
+  const ref = useRef(null);
+  const fit = () => {
+    if (!sentence || !ref.current) return;
+    ref.current.style.height = 'auto';
+    ref.current.style.height = `${ref.current.scrollHeight + 2}px`;
+  };
+  useLayoutEffect(fit, [sentence, value]);
+  // The text wraps differently when the box changes width (a rotated phone, a resized window).
+  useLayoutEffect(() => {
+    if (!sentence || !ref.current || typeof ResizeObserver === 'undefined') return undefined;
+    let width = ref.current.offsetWidth;
+    const observer = new ResizeObserver(() => { if (ref.current && ref.current.offsetWidth !== width) { width = ref.current.offsetWidth; fit(); } });
+    observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, [sentence]);
+  function onKeyDown(event) {
+    if (event.nativeEvent.isComposing || event.keyCode === 229) return;
+    if (event.key === 'Enter') { event.preventDefault(); event.currentTarget.form?.requestSubmit(); }
+    else if (event.key === 'Escape' && replay) { event.preventDefault(); replay(); }
+  }
+  const Field = sentence ? 'textarea' : 'input';
+  return <Field ref={ref} rows={sentence ? 1 : undefined} className={className} lang="nl" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck="false" enterKeyHint="done"
+    value={value} onChange={(event) => onChange(event.target.value.replace(/\s*[\r\n]+\s*/gu, ' '))} onKeyDown={onKeyDown}
+    style={gap ? { width: `${Math.max(12, value.length + 2)}ch` } : undefined} {...rest} />;
 }
 
 /** The learner's own words, with those that differ from the nearest accepted answer marked. */
@@ -52,16 +83,9 @@ export function DrillItem({ item, step = {}, index, value, onChange, status, rev
   const { kind, choices, answer, spoken, task } = itemModel(item, step);
   const locked = status === 'correct';
   const inputId = `${step.id || 'review'}-item-${index}`;
-  const width = '12ch';
-  const Input = step.responseLines ? 'textarea' : 'input';
-  function edit(event) {
-    onChange(event.target.value);
-    if (step.responseLines) {
-      event.target.style.height = 'auto';
-      event.target.style.height = `${event.target.scrollHeight + 2}px`;
-    }
-  }
-  const input = (className = '', extra = {}) => <Input id={inputId} rows={step.responseLines} className={`drill-input ${className} ${status || ''}`} lang="nl" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck="false" value={value} disabled={locked} onChange={edit} autoFocus={autoFocus} {...extra} />;
+  const { speak } = useAudio();
+  const input = (className = '', extra = {}) => <AnswerField id={inputId} className={`drill-input ${className} ${status || ''}`} value={value} disabled={locked} onChange={onChange} autoFocus={autoFocus}
+    replay={kind === 'listen' ? () => speak(item.listen) : undefined} {...extra} />;
   const buttons = choices && <div className="drill-choices" role="group" aria-label="Choose an answer">{choices.map(choice => <button type="button" key={choice} lang="nl" className={`word-token ${value === choice ? 'selected' : ''} ${locked && value === choice ? 'correct' : ''}`} aria-pressed={value === choice} disabled={locked} onClick={() => onChange(choice)}>{choice}</button>)}</div>;
   const mark = status && <span className={`drill-mark ${status}`} aria-label={status === 'correct' ? 'Correct' : 'Not yet right'}>{status === 'correct' ? <Check size={14} /> : <X size={14} />}</span>;
 
@@ -78,12 +102,12 @@ export function DrillItem({ item, step = {}, index, value, onChange, status, rev
     {item.image && <Illustration className="drill-image" image={item.image} alt={imageAlt(item.image)} />}
     <div className="drill-body">
       {kind === 'listen' && <div className="drill-listen"><AudioButton text={item.listen} label="Play" className="audio-wide" conceal={!locked} />{locked && <span lang="nl">{item.listen}</span>}</div>}
-      {kind === 'cloze' && <p className="drill-sentence" lang="nl">{item.nl.split('___')[0]}{choices ? <span className="blank-word">{value || '…'}</span> : <label className="inline-blank"><span className="sr-only">Missing word</span>{input('inline', { style: { width } })}</label>}{item.nl.split('___')[1]}{item.cue && <span className="drill-cue">({item.cue})</span>}</p>}
+      {kind === 'cloze' && <p className="drill-sentence" lang="nl">{item.nl.split('___')[0]}{choices ? <span className="blank-word">{value || '…'}</span> : <label className="inline-blank"><span className="sr-only">Missing word</span>{input('inline', { gap: true })}</label>}{item.nl.split('___')[1]}{item.cue && <span className="drill-cue">({item.cue})</span>}</p>}
       {kind === 'transform' && <p className="drill-sentence" lang="nl">{item.nl} <AudioButton text={item.nl} />{item.cue && <span className="drill-cue">{item.cue}</span>}</p>}
       {kind === 'translate' && <p className="drill-english">{item.en}</p>}
       {item.en && kind !== 'translate' && (kind === 'cloze' || translations) && <p className="drill-gloss">{item.en}</p>}
       {task && kind !== 'cloze' && <span className="drill-task">{task}</span>}
-      {choices && kind !== 'row' ? buttons : kind !== 'cloze' && <label className="block-answer"><span className="sr-only">{kind === 'translate' ? 'Dutch translation' : kind === 'listen' ? 'What you hear' : 'Your answer'}</span>{input('block', { placeholder: kind === 'translate' ? 'In Dutch…' : kind === 'listen' ? 'Type what you hear…' : 'Your answer…' })}</label>}
+      {choices && kind !== 'row' ? buttons : kind !== 'cloze' && <label className="block-answer"><span className="sr-only">{kind === 'translate' ? 'Dutch translation' : kind === 'listen' ? 'What you hear' : 'Your answer'}</span>{input('block', { sentence: true, placeholder: kind === 'translate' ? 'In Dutch…' : kind === 'listen' ? 'Type what you hear… (Esc plays it again)' : 'Your answer…' })}</label>}
       {typed && value.trim().includes(' ') && <Diff {...{ item, step, value }} />}
       {revealed && status === 'wrong' && <p className="drill-reveal">Answer: <b lang="nl">{answer}</b></p>}
       {typed && onDispute && kind !== 'listen' && <button type="button" className="subtle-link dispute-link" onClick={onDispute}>I think my answer is correct</button>}

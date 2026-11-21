@@ -72,7 +72,7 @@ export default {
     scheren: ['Zondag scheer ik me niet.', 'On Sunday I don\'t shave.'],
     scheermes: ['Bram heeft zijn scheermes thuis vergeten.', 'Bram forgot his razor at home.'],
     deodorant: ['Lotte doet deodorant in haar tas voor na het sporten.', 'Lotte puts deodorant in her bag for after sport.'],
-    wastafel: ['De wastafel in de badkamer is kapot en nu bellen wij de loodgieter.', 'The washbasin in the bathroom is broken and now we are calling the plumber.'],
+    wastafel: ['De wastafel in de badkamer is kapot en nu bellen wij de loodgieter.', 'The washbasin in the bathroom is broken and now we are calling the plumber.', ['De wastafel in de badkamer is kapot en wij bellen nu de loodgieter.']],
     washandje: ['Oma wast het gezicht van de baby met een warm washandje.', 'Grandma washes the baby\'s face with a warm washcloth.'],
     badjas: ['In het hotel mag je de witte badjas gebruiken.', 'In the hotel you may use the white bathrobe.'],
     parfum: ['Bram vindt het parfum van Lotte lekker.', 'Bram likes Lotte\'s perfume.'],

@@ -50,7 +50,7 @@ export default {
   ],
   thirdExamples: {
     reis: ['De reis naar Spanje is mooi, maar het vliegtuig is vol.', 'The trip to Spain is lovely, but the plane is full.'],
-    reizen: ['In de zomer reizen Bram en Lotte met de trein naar Gent.', 'In summer Bram and Lotte travel to Ghent by train.'],
+    reizen: ['In de zomer reizen Bram en Lotte met de trein naar Gent.', 'In summer Bram and Lotte travel to Ghent by train.', ['In de zomer reizen Bram en Lotte naar Gent met de trein.']],
     vakantie: ['Heb jij in augustus vakantie, of moet je werken?', 'Do you have a holiday in August, or do you have to work?'],
     zee: ['Op zaterdag fietsen wij naar zee. Het weer is mooi.', 'On Saturday we cycle to the sea. The weather is beautiful.'],
     strand: ['Het kind speelt elke dag op het strand.', 'The child plays on the beach every day.'],
@@ -63,7 +63,7 @@ export default {
     koffer: ['Lotte kan de grote koffer niet dragen.', 'Lotte cannot carry the big suitcase.'],
     bagage: ['Wij wachten op het vliegveld op onze bagage.', 'We wait at the airport for our luggage.'],
     perron: ['Het kind wacht met de koffers op het perron.', 'The child waits with the suitcases on the platform.'],
-    vertrek: ['Het vertrek is om zeven uur: wij moeten om zes uur op het station zijn.', 'Departure is at seven o\'clock: we have to be at the station at six.'],
+    vertrek: ['Het vertrek is om zeven uur: wij moeten om zes uur op het station zijn.', 'Departure is at seven o\'clock: we have to be at the station at six.', ['Het vertrek is om zeven uur: wij moeten om zes uur in het station zijn.', 'Het vertrek is om zeven uur: om zes uur moeten wij op het station zijn.', 'Het vertrek is om zeven uur: om zes uur moeten wij in het station zijn.']],
     aankomst: ['Hoe laat is de aankomst in Brussel?', 'What time is the arrival in Brussels?'],
     vertraging: ['Heeft de bus vertraging? Ja, twintig minuten.', 'Is the bus delayed? Yes, twenty minutes.'],
     reserveren: ['Lotte wil op zaterdag een tafel in het restaurant reserveren.', 'Lotte wants to book a table in the restaurant on Saturday.'],

@@ -67,7 +67,7 @@ export default {
     vlecht: ['De vlecht die oma maakte, is heel mooi.', 'The plait grandma made is very pretty.'],
     baard: ['Hoewel hij pas twintig is, heeft hij al een baard.', 'Although he is only twenty, he already has a beard.'],
     snor: ['Toen hij jong was, had opa een grote snor.', 'When he was young, grandpa had a big moustache.'],
-    gel: ['Elke ochtend doet hij gel in zijn haar, voordat hij naar school gaat.', 'Every morning he puts gel in his hair before he goes to school.'],
+    gel: ['Elke ochtend doet hij gel in zijn haar, voordat hij naar school gaat.', 'Every morning he puts gel in his hair before he goes to school.', ['Elke ochtend doet hij gel in zijn haar, voor hij naar school gaat.', 'Elke morgen doet hij gel in zijn haar, voordat hij naar school gaat.', 'Elke morgen doet hij gel in zijn haar, voor hij naar school gaat.']],
     haarlak: ['Er werd zo veel haarlak gebruikt dat het haar hard werd.', 'So much hairspray was used that the hair went hard.'],
     krultang: ['Als je de krultang te lang gebruikt, wordt je haar droog.', 'If you use the curling iron too long, your hair gets dry.'],
     uitgroei: ['Na zes weken zie je de uitgroei van de haarverf.', 'After six weeks you see the roots growing out from the dye.'],

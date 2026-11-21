@@ -32,9 +32,9 @@ export const coreFinalChallenges = {
       change('De boeken liggen op tafel. Lotte heeft de boeken gekocht.', 'Join with a relative clause after De boeken and replace op tafel with daar.', 'De boeken die Lotte heeft gekocht, liggen daar.', 'flat', ['De boeken die Lotte gekocht heeft, liggen daar.']),
       change('Jij hangt de spiegel boven de wastafel.', 'Use the perfect, add al, and ask a yes/no question.', 'Heb jij de spiegel al boven de wastafel gehangen?', 'flat'),
     ], [
-      say('Yesterday we put the boxes under the stairs because the bedroom was full.', 'Gisteren hebben wij de dozen onder de trap gezet omdat de slaapkamer vol was.', 'flat'),
+      say('Yesterday we put the boxes under the stairs because the bedroom was full.', 'Gisteren hebben wij de dozen onder de trap gezet omdat de slaapkamer vol was.', 'flat', ['Wij hebben de dozen gisteren onder de trap gezet omdat de slaapkamer vol was.']),
       say('The picture that my aunt has given me hangs between the window and the cupboard.', 'Het schilderij dat mijn tante mij heeft gegeven, hangt tussen het raam en de kast.', 'flat', ['Het schilderij dat mijn tante mij gegeven heeft, hangt tussen het raam en de kast.']),
-      say('If you move to the flat, I will help you put the books on the shelf. (one person; use zullen helpen and leggen)', 'Als jij naar het appartement verhuist, zal ik jou helpen de boeken op de plank te leggen.', 'flat'),
+      say('If you move to the flat, I will help you put the books on the shelf. (one person; use zullen helpen and leggen)', 'Als jij naar het appartement verhuist, zal ik jou helpen de boeken op de plank te leggen.', 'flat', ['Als jij naar het appartement verhuist, zal ik je helpen de boeken op de plank te leggen.']),
     ],
   ],
   'hoeveel-kost': [
@@ -43,7 +43,7 @@ export const coreFinalChallenges = {
       change('Ik leen tweehonderd euro. Ik wil de waarborg betalen.', 'Join with omdat and change ik to wij throughout.', 'Wij lenen tweehonderd euro omdat wij de waarborg willen betalen.', 'money'),
       change('Jij huurt een appartement voor 750 euro.', 'Use the perfect, add per maand, and ask a yes/no question.', 'Heb jij een appartement voor 750 euro per maand gehuurd?', 'flat'),
     ], [
-      say('On the first of October Tom must pay the rent, but he has only saved five hundred euros. (write the date and amount in words)', 'Op één oktober moet Tom de huur betalen, maar hij heeft maar vijfhonderd euro gespaard.', 'money'),
+      say('On the first of October Tom must pay the rent, but he has only saved five hundred euros. (write the date and amount in words)', 'Op één oktober moet Tom de huur betalen, maar hij heeft maar vijfhonderd euro gespaard.', 'money', ['Tom moet op één oktober de huur betalen, maar hij heeft maar vijfhonderd euro gespaard.', 'Tom moet de huur op één oktober betalen, maar hij heeft maar vijfhonderd euro gespaard.']),
       say('I have paid two bills, but my sister has paid three. (replace the repeated bills with er)', 'Ik heb twee rekeningen betaald, maar mijn zus heeft er drie betaald.', 'money'),
       say('If the owner asks for a higher amount, we will look for a cheaper flat.', 'Als de eigenaar een hoger bedrag vraagt, zullen wij een goedkoper appartement zoeken.', 'flat'),
     ],
@@ -76,7 +76,7 @@ export const coreFinalChallenges = {
       change('Jij moet deze groenten snijden.', 'Say that it is not necessary: use hoeven, and begin with vandaag.', 'Vandaag hoef jij deze groenten niet te snijden.', 'market'),
       change('Die tomaten zijn goedkoper. Lotte koopt die tomaten.', 'Make the price a reason with omdat and replace the second die tomaten with ze.', 'Lotte koopt ze omdat die tomaten goedkoper zijn.', 'market'),
     ], [
-      say('While Bram cuts these vegetables, Lotte goes to the market to buy the fish that we need.', 'Terwijl Bram deze groenten snijdt, gaat Lotte naar de markt om de vis te kopen die wij nodig hebben.', 'market'),
+      say('While Bram cuts these vegetables, Lotte goes to the market to buy the fish that we need.', 'Terwijl Bram deze groenten snijdt, gaat Lotte naar de markt om de vis te kopen die wij nodig hebben.', 'market', ['Terwijl Bram deze groenten snijdt, gaat Lotte naar de markt om de vis die wij nodig hebben, te kopen.']),
       say('You do not have to bring those eggs because I have already bought six. (one person; use er for the repeated eggs)', 'Jij hoeft die eieren niet mee te brengen omdat ik er al zes heb gekocht.', 'market', ['Jij hoeft die eieren niet mee te brengen omdat ik er al zes gekocht heb.']),
       say('Although the soup is hotter than yesterday, we can eat it without waiting. (use zonder te)', 'Hoewel de soep warmer is dan gisteren, kunnen wij haar eten zonder te wachten.', 'market', ['Hoewel de soep warmer is dan gisteren, kunnen wij die eten zonder te wachten.']),
     ],

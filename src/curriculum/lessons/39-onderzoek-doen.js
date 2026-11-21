@@ -504,7 +504,7 @@ export default [
       { en: 'The survey carried out in October had twenty questions.', answer: 'De in oktober uitgevoerde enquête had twintig vragen.' },
       { en: 'The data show that the rent is rising.', answer: 'Uit de gegevens blijkt dat de huur stijgt.' },
       { en: 'It turns out that the hypothesis is right.', answer: 'Het blijkt dat de hypothese klopt.' },
-      { en: 'It is striking that there are almost no cheap rooms in the centre.', answer: 'Het valt op dat er bijna geen goedkope koten in het centrum zijn.' },
+      { en: 'It is striking that there are almost no cheap rooms in the centre.', answer: 'Het valt op dat er bijna geen goedkope koten in het centrum zijn.', accept: ['Het valt op dat er in het centrum bijna geen goedkope koten zijn.'] },
       { en: 'It is assumed that the rent will rise further.', answer: 'Er wordt aangenomen dat de huur verder stijgt.', accept: ['Er wordt aangenomen dat de huur nog verder stijgt.', 'Er wordt aangenomen dat de huur verder zal stijgen.'] },
       { en: 'How many tables are there? There are three of them.', answer: 'Hoeveel tabellen zijn er? Er zijn er drie.' },
       { en: 'Lotte thinks about it every day.', answer: 'Lotte denkt er elke dag aan.' },

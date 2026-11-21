@@ -3,10 +3,11 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, RotateCcw, Eye, Headphones, Sprout, BookOpen } from 'lucide-react';
 import { grammarPoints, lessons, voiceFor, wordById, wordsIn } from './content.js';
 import { completeStep, completeLesson, lessonPosition, setLessonPosition } from './learning.js';
-import { isAnswerCorrect, seededShuffle, tokenize } from './curriculum/text.js';
+import { seededShuffle, tokenize } from './curriculum/text.js';
+import { isAccepted } from './curriculum/answers.js';
 import { names } from './curriculum/plan.js';
 import { AudioButton, PlayAllButton, useAudio } from './audio.jsx';
-import { DrillItem, Rich, checkItem, imageAlt, itemModel } from './Exercises.jsx';
+import { DrillItem, Rich, checkItem, imageAlt, itemModel, missedWords } from './Exercises.jsx';
 import { Speak, StudioComplete, Write } from './Studio.jsx';
 import { addDispute } from './disputes.js';
 
@@ -48,6 +49,28 @@ function ExercisePage({ step, lesson, preferences, encounter, next, back, skip, 
   const [done, setDone] = useState(!['picture', 'arrange', 'drill', 'reading'].includes(step.type));
   const [skippable, setSkippable] = useState(false);
   useEffect(() => { if (['observe', 'story', 'grammar'].includes(step.type)) encounter(step.wordIds, null, `exposure:${step.id}`); }, [step.id]);
+  // Once a page is solved the cursor waits on “Turn the page”, so the next Enter turns it.
+  const turn = useRef(null);
+  const solved = useRef(done);
+  useEffect(() => { if (done && !solved.current) turn.current?.focus({ preventScroll: true }); solved.current = done; }, [done]);
+  // Enter always checks the page (answer boxes do it themselves); with nothing left to check it turns the page.
+  // A focused button keeps its own Enter, except the tiles, choices and pictures of the exercise.
+  const act = useRef(null);
+  act.current = (event) => {
+    if (event.key !== 'Enter' || event.repeat || event.isComposing || event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
+    const target = event.target;
+    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName) || target.isContentEditable || document.querySelector('.modal-backdrop')) return;
+    const form = document.getElementById(`check-${step.id}`);
+    const answer = Boolean(form?.contains(target) && target.closest('.word-token, .picture-option'));
+    if (target.closest('button, a, summary, audio, video') && !answer) return;
+    event.preventDefault();
+    if (done) next(); else form?.requestSubmit();
+  };
+  useEffect(() => {
+    const onKey = (event) => act.current(event);
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, []);
   const props = { step, lesson, preferences, encounter, onDone: () => setDone(true), onStuck: () => setSkippable(true) };
   if (step.type === 'complete') return lesson.track === 'studio' ? <StudioComplete {...{ step, lesson, next, back, navigate }} /> : <Complete {...{ step, lesson, next, back }} />;
   return <section className="exercise-page">
@@ -61,7 +84,7 @@ function ExercisePage({ step, lesson, preferences, encounter, next, back, skip, 
     {step.type === 'reading' && <Reading {...props} />}
     {step.type === 'speak' && <Speak step={step} lesson={lesson} preferences={preferences} />}
     {step.type === 'write' && <Write step={step} lesson={lesson} preferences={preferences} />}
-    <div className="reader-bottom"><button className="text-link" disabled={!back} onClick={back}><ArrowLeft size={16} /> Previous page</button><span className="reader-bottom-note">{['speak', 'write'].includes(step.type) ? 'Take your time; this page is yours.' : done ? 'Say it out loud once more before you move on.' : 'Mistakes are part of the practice.'}</span>{done ? <button className="primary-button" onClick={next}>Turn the page <ArrowRight size={17} /></button> : <span className="reader-actions">{skippable ? <button className="secondary-button" onClick={next}>Move on anyway</button> : skip && <button className="text-link" onClick={skip}>Skip this page <ArrowRight size={16} /></button>}<button className="primary-button" type="submit" form={`check-${step.id}`}>Check my answers <Check size={17} /></button></span>}</div>
+    <div className="reader-bottom"><button className="text-link" disabled={!back} onClick={back}><ArrowLeft size={16} /> Previous page</button><span className="reader-bottom-note">{['speak', 'write'].includes(step.type) ? 'Take your time; this page is yours.' : done ? 'Say it out loud once more before you move on.' : 'Mistakes are part of the practice.'}</span>{done ? <button ref={turn} className="primary-button" onClick={next}>Turn the page <ArrowRight size={17} /></button> : <span className="reader-actions">{skippable ? <button className="secondary-button" onClick={next}>Move on anyway</button> : skip && <button className="text-link" onClick={skip}>Skip this page <ArrowRight size={16} /></button>}<button className="primary-button" type="submit" form={`check-${step.id}`}>Check my answers <Check size={17} /></button></span>}</div>
   </section>;
 }
 
@@ -124,12 +147,14 @@ function Reading({ step, lesson, preferences, encounter, onDone, onStuck }) {
   </div>;
 }
 
-function Feedback({ status, explanation, wrongCount, total, onReveal, revealed }) {
+function Feedback({ status, explanation, wrongCount, total, correctCount = 0, onReveal, revealed }) {
   if (!status) return null;
   const correct = status === 'correct';
+  // Nothing marked wrong: the page was checked with boxes still empty.
+  const unfinished = !correct && wrongCount === 0;
   return <div className={`answer-feedback ${correct ? 'correct' : 'retry'}`} role="status"><span className="feedback-icon">{correct ? <Check size={19} /> : <RotateCcw size={19} />}</span><div>
-    <strong>{correct ? 'Correct.' : total > 1 ? `${wrongCount} of ${total} still need work.` : 'Not yet.'}</strong>
-    <p>{correct ? explanation || 'Read it once more, out loud.' : revealed ? 'The answers are shown. Type them in yourself — writing them is how they stick.' : 'Look at the marked answers again: verb ending, article, word order.'}</p>
+    <strong>{correct ? 'Correct.' : unfinished ? correctCount ? `${correctCount} of ${total} correct so far.` : 'Nothing to check yet.' : total > 1 ? `${wrongCount} of ${total} still need work.` : 'Not yet.'}</strong>
+    <p>{correct ? explanation || 'Read it once more, out loud.' : revealed ? 'The answers are shown. Type them in yourself — writing them is how they stick.' : unfinished ? 'Empty boxes are left alone. Enter checks what you have typed.' : 'Look at the marked answers again: verb ending, article, word order.'}</p>
     {!correct && !revealed && <button type="button" className="subtle-link" onClick={onReveal}>Show me the answers</button>}
   </div></div>;
 }
@@ -147,6 +172,17 @@ function Picture({ step, encounter, onDone, onStuck }) {
     if (correct) { encounter(step.wordIds, revealed || missed.current ? null : true, `passed:${step.id}`); onDone(); }
     else if (!missed.current) { missed.current = true; encounter(step.wordIds, false, `missed:${step.id}:${Date.now()}`); }
   }
+  // 1, 2, 3 … choose a picture; Enter checks.
+  const solved = status === 'correct';
+  useEffect(() => {
+    function onKey(event) {
+      const choice = step.choices[Number(event.key) - 1];
+      if (!choice || solved || event.metaKey || event.ctrlKey || event.altKey || ['INPUT', 'TEXTAREA'].includes(event.target.tagName) || document.querySelector('.modal-backdrop')) return;
+      setSelected(choice.image); setStatus(null);
+    }
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [step.id, solved]);
   return <form id={`check-${step.id}`} onSubmit={check}>
     {step.listen ? <div className="listening-player"><AudioButton text={step.nl} label="Listen to the sentence" className="audio-wide" conceal={status !== 'correct'} />{status === 'correct' && <p className="transcript" lang="nl">{step.nl}</p>}</div>
       : <div className="sentence-prompt"><span lang="nl">{step.nl}</span><AudioButton text={step.nl} /></div>}
@@ -165,7 +201,10 @@ function Arrange({ step, encounter, onDone, onStuck }) {
   function check(e) {
     e.preventDefault();
     if (arranged.length !== needed || status === 'correct') return;
-    const correct = isAnswerCorrect(arranged.map(i => tokens[i]).join(' '), step.nl, step.accept);
+    // The checker of typed translations: any accepted word order that these tiles can build. A page that asks
+    // for one order (“Today, first”) keeps it.
+    const ordered = /\b(first|start|begin)\b/iu.test(`${step.title} ${step.instruction || ''}`);
+    const correct = isAccepted(arranged.map(i => tokens[i]).join(' '), step, { kind: 'translate', answer: step.nl, task: ordered ? 'begin' : '' });
     setStatus(correct ? 'correct' : 'wrong');
     if (correct) { encounter(step.wordIds, revealed || missed.current ? null : true, `passed:${step.id}`); onDone(); }
     else if (!missed.current) { missed.current = true; encounter(step.wordIds, false, `missed:${step.id}:${Date.now()}`); }
@@ -189,19 +228,42 @@ function Drill({ step, lesson, preferences, encounter, onDone, onStuck, onResolv
   const [checked, setChecked] = useState(false);
   const missed = useRef(new Set());
   const allCorrect = statuses.every(s => s === 'correct');
+  const wordsOf = (i) => wordsIn(...[itemModel(step.items[i], step).spoken, step.items[i].nl, step.items[i].listen, step.items[i].answer].filter(Boolean));
+  const progressId = (i) => step.items[i].progressId || `${step.id}:${i}`;
+  const box = (i) => document.getElementById(`${step.id}-item-${i}`);
+  /** Put the cursor in the next box that still needs an answer, starting after `from`. */
+  function focusOpen(list, from = -1) {
+    const order = [...list.keys()].map((i) => (i + from + 1) % list.length);
+    const target = order.find((i) => list[i] !== 'correct' && box(i));
+    if (target !== undefined) requestAnimationFrame(() => box(target)?.focus());
+  }
+  /** Check the boxes that have an answer. An empty box is not a mistake: it stays as it is. */
   function check(e) {
     e.preventDefault();
     if (allCorrect) return;
-    const next = step.items.map((item, i) => statuses[i] === 'correct' ? 'correct' : values[i].trim() ? (checkItem(item, values[i], step) ? 'correct' : 'wrong') : 'wrong');
+    const active = step.items.findIndex((_, i) => box(i) && box(i) === document.activeElement);
+    const next = step.items.map((item, i) => statuses[i] === 'correct' || !values[i].trim() ? statuses[i] : checkItem(item, values[i], step) ? 'correct' : 'wrong');
     next.forEach((status, i) => {
-      if (statuses[i] === 'correct') return;
-      const words = wordsIn(...[itemModel(step.items[i], step).spoken, step.items[i].nl, step.items[i].listen, step.items[i].answer].filter(Boolean));
-      const progressId = step.items[i].progressId || `${step.id}:${i}`;
-      if (status === 'correct') encounter(words, revealed || missed.current.has(i) ? null : true, `passed:${progressId}`);
-      else if (!missed.current.has(i)) { missed.current.add(i); encounter(words, false, `missed:${progressId}:${Date.now()}`); }
+      if (statuses[i] === 'correct' || !values[i].trim()) return;
+      if (status === 'correct') encounter(wordsOf(i), revealed || missed.current.has(i) ? null : true, `passed:${progressId(i)}`);
+      // Only the words that were wrong go back to review, not every word of the sentence.
+      else if (!missed.current.has(i)) { missed.current.add(i); encounter(missedWords(step.items[i], values[i], step, wordsOf(i)), false, `missed:${progressId(i)}:${Date.now()}`); }
     });
     setStatuses(next); setChecked(true); onResolve?.(next, revealed);
     if (next.every(s => s === 'correct')) onDone();
+    // Stay in a box that is wrong; from a correct one, move on to the next open box.
+    else if (active < 0 || next[active] === 'correct') focusOpen(next, active);
+  }
+  /** Asking for the answers gives up on every box that is not right yet. */
+  function reveal() {
+    const next = statuses.map(s => s === 'correct' ? s : 'wrong');
+    next.forEach((status, i) => {
+      if (status === 'correct' || missed.current.has(i)) return;
+      missed.current.add(i);
+      encounter(wordsOf(i), false, `missed:${progressId(i)}:${Date.now()}`);
+    });
+    setStatuses(next); setRevealed(true); onStuck(); onResolve?.(next, true);
+    focusOpen(next);
   }
   /** The learner overrules the checker: count it as right, and keep it for the author to review. */
   function dispute(i) {
@@ -211,15 +273,14 @@ function Drill({ step, lesson, preferences, encounter, onDone, onStuck, onResolv
       prompt: item.en || item.nl || '', task: model.task || '', expected: model.answer, given: values[i].trim() });
     const next = statuses.map((s, j) => j === i ? 'correct' : s);
     setStatuses(next); onResolve?.(next, revealed);
-    if (next.every(s => s === 'correct')) onDone();
+    if (next.every(s => s === 'correct')) onDone(); else focusOpen(next, i);
   }
   const wrong = statuses.filter(s => s === 'wrong').length;
-  const firstOpen = statuses.findIndex(s => s !== 'correct');
   return <form id={`check-${step.id}`} onSubmit={check} className={`drill ${step.layout === 'table' ? 'drill-table' : ''} ${step.responseLines ? 'drill-messages' : ''}`} noValidate>
     {step.image && <Illustration className="drill-hero" image={step.image} alt={imageAlt(step.image)} />}
     {step.layout === 'table' && step.verb && <div className="drill-table-head" lang="nl">{step.verb}{step.verbEn && <small>{step.verbEn}</small>}</div>}
-    <div className="drill-items">{step.items.map((item, i) => <DrillItem key={i} {...{ item, step, index: i, value: values[i], status: statuses[i], revealed, translations: preferences.translations }} onDispute={() => dispute(i)} autoFocus={i === 0 && !item.listen && !step.choices && !item.choices} onChange={value => { setValues(v => v.map((old, j) => j === i ? value : old)); setStatuses(s => s.map((old, j) => j === i && old === 'wrong' ? null : old)); }} />)}</div>
-    {checked && <Feedback status={allCorrect ? 'correct' : 'wrong'} explanation={step.explanation} total={step.items.length} wrongCount={wrong || statuses.filter(s => s !== 'correct').length} revealed={revealed} onReveal={() => { setRevealed(true); onStuck(); onResolve?.(statuses, true); document.getElementById(`${step.id}-item-${firstOpen}`)?.focus(); }} />}
+    <div className="drill-items">{step.items.map((item, i) => <DrillItem key={i} {...{ item, step, index: i, value: values[i], status: statuses[i], revealed, translations: preferences.translations }} onDispute={() => dispute(i)} autoFocus={i === 0 && !step.choices && !item.choices} onChange={value => { setValues(v => v.map((old, j) => j === i ? value : old)); setStatuses(s => s.map((old, j) => j === i && old === 'wrong' ? null : old)); }} />)}</div>
+    {checked && <Feedback status={allCorrect ? 'correct' : 'wrong'} explanation={step.explanation} total={step.items.length} wrongCount={wrong} correctCount={statuses.filter(s => s === 'correct').length} revealed={revealed} onReveal={reveal} />}
   </form>;
 }
 

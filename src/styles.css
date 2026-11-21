@@ -142,7 +142,7 @@
 @media(max-width:700px){.story-line>.vocabulary-illustration{width:47px;height:45px}.picture-option>.vocabulary-illustration{min-height:99px}.story-scene.vocabulary-illustration{height:170px}}
 
 /* Cumulative messages remain readable while learners edit several clauses. */
-textarea.drill-input.block{resize:vertical;min-height:5.4em;line-height:1.6;white-space:pre-wrap}
+textarea.drill-input.block{display:block;resize:none;overflow:hidden;line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:600px){
   .drill-messages .drill-item{display:grid;grid-template-columns:64px minmax(0,1fr);position:relative}
   .drill-messages .drill-body{display:contents}

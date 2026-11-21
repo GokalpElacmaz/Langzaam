@@ -57,7 +57,7 @@ export default {
   ],
   thirdExamples: {
     bos: ['Toen wij klein waren, speelden wij elke zondag in het bos.', 'When we were little, we played in the woods every Sunday.'],
-    rivier: ['Vorige zomer zat Bram elke dag met een boek bij de rivier.', 'Last summer Bram sat by the river with a book every day.'],
+    rivier: ['Vorige zomer zat Bram elke dag met een boek bij de rivier.', 'Last summer Bram sat by the river with a book every day.', ['Vorige zomer zat Bram elke dag bij de rivier met een boek.', 'Vorige zomer zat Bram elke dag met een boek aan de rivier.', 'Vorige zomer zat Bram elke dag aan de rivier met een boek.']],
     berg: ['Op vakantie liepen Bram en Lotte naar een hoge berg.', 'On holiday Bram and Lotte walked up a high mountain.'],
     eiland: ['Vroeger woonde opa op een klein eiland bij de kust.', 'In the past grandpa lived on a small island near the coast.'],
     landschap: ['Het landschap in de herfst is mooier dan in de zomer.', 'The landscape in autumn is more beautiful than in summer.'],

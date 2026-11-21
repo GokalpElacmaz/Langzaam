@@ -64,7 +64,7 @@ export default {
     uitglijden: ['Opa gleed uit in de badkamer.', 'Grandpa slipped in the bathroom.'],
     breken: ['Bij het voetbal brak Bram zijn arm.', 'Playing football Bram broke his arm.'],
     verstuiken: ['Bij het basketbal verstuikte Noor haar vinger.', 'Playing basketball Noor sprained her finger.'],
-    brandwond: ['Zij had een brandwond, omdat zij de ovenschotel zonder ovenwant had genomen.', 'She had a burn, because she had taken the oven dish without an oven glove.'],
+    brandwond: ['Zij had een brandwond, omdat zij de ovenschotel zonder ovenwant had genomen.', 'She had a burn, because she had taken the oven dish without an oven glove.', ['Zij had een brandwond, omdat zij zonder ovenwant de ovenschotel had genomen.']],
     brandweer: ['Toen de brandweer kwam, was de kat al uit de boom.', 'When the fire brigade came, the cat was already out of the tree.'],
     sirene: ['Wat is dat? Dat is de sirene van de brandweer.', 'What is that? That is the siren of the fire brigade.'],
     redden: ['De hond had het kind uit het water gered.', 'The dog had saved the child from the water.'],

@@ -23,8 +23,10 @@ const nounForms = new Set(words.filter((word) => word.article).flatMap(allForms)
 // verteld, begrepen). Present forms and particles such as nodig stay out, and so does anything that is also a noun.
 const particles = 'op uit aan mee af in door over terug weg binnen buiten samen na voor toe bij om vast thuis los neer rond tegen achter vrij open dicht kapot schoon bekend kennis plaats deel stil'.split(' ');
 const separable = `(?:${particles.join('|')})?`;
-const participle = new RegExp(`^(?:${separable}ge\\p{L}{2,}|(?:be|ver|ont|her|er|mis)\\p{L}{2,})(?:d|t|en)$`, 'u');
-const verbs = words.filter((word) => /^to /u.test(word.english) && !word.article);
+// gegaan, gedaan, gestaan and their compounds (opgestaan, meegedaan, ontstaan) end in -aan.
+const participle = new RegExp(`^(?:(?:${separable}ge\\p{L}{2,}|(?:be|ver|ont|her|er|mis)\\p{L}{2,})(?:d|t|en)|(?:${separable}ge|be|ver|ont)(?:gaan|daan|staan))$`, 'u');
+// A verb is glossed “to walk”; naar “to (towards)” and te “to (te + infinitive)” are not verbs.
+const verbs = words.filter((word) => /^to \p{L}/u.test(word.english) && !word.article);
 const single = (form) => !/\s/u.test(form) && !nounForms.has(form);
 const infinitives = new Set(verbs.map((word) => word.dutch.toLowerCase()).filter(single));
 const participles = new Set(verbs.flatMap((word) => allForms(word).slice(1).filter((form) => participle.test(form))).filter(single));
@@ -60,7 +62,12 @@ function swapClusters(answer) {
       // The clause needs words between the conjunction and the verbs, and no verb among them:
       // in Zou u dat kunnen herhalen? dat is an object, and the clause is a main clause.
       const inner = tokens.slice(start + 1, n - 2).map(bare);
-      const dependent = start >= 0 && inner.length > 0 && !inner.some((token) => auxiliaries.has(token) || anyVerbForm.has(token));
+      // A sentence that opens with its verb is a main clause; dat, die or wat in it starts a clause only when a
+      // subject follows (Weet jij dat hij komt?), not when it is the object (Zou u dat even kunnen herhalen?).
+      const first = bare(tokens[0] || '');
+      const object = p === 0 && start > 0 && (auxiliaries.has(first) || anyVerbForm.has(first)) && alsoMainClause.has(bare(tokens[start]))
+        && !subjectAt(inner, 0) && !determiners.has(inner[0]);
+      const dependent = start >= 0 && !object && inner.length > 0 && !inner.some((token) => auxiliaries.has(token) || anyVerbForm.has(token));
       // A third verb before the pair (heeft kunnen eten) is a longer cluster: leave its order alone.
       // So is a separable particle (vroeg op moet staan): moving only the verbs would strand it.
       const before = bare(tokens[n - 3] || '');
@@ -128,14 +135,16 @@ function moveTime(normalised) {
   // In maart begint de zomertijd en blijft het langer licht: the front phrase also holds up the second half.
   if (tokens.some((token, k) => token === 'en' && anyVerbForm.has(tokens[k + 1]))) return [];
   const front = timePhrase(tokens, 0);
-  const subject = front && anyVerbForm.has(tokens[front]) ? subjectAt(tokens, front + 1) : 0;
+  // Modals are finite verbs too (Vroeger kon Bram … / Bram kon vroeger …); their English glosses do not start with “to”.
+  const finite = (token) => anyVerbForm.has(token) || auxiliaries.has(token);
+  const subject = front && finite(tokens[front]) ? subjectAt(tokens, front + 1) : 0;
   if (subject && tokens.length > front + 1 + subject && !weak.has(tokens[front + 1 + subject])) {
     const rest = front + 1 + subject;
     return [[...tokens.slice(front + 1, rest), tokens[front], ...tokens.slice(0, front), ...tokens.slice(rest)].join(' ')];
   }
   // After the verb, toen and dan can also start a clause (toen ze kwam), so they only move from the front.
   const first = subjectAt(tokens, 0);
-  const verb = first && anyVerbForm.has(tokens[first]) ? first : -1;
+  const verb = first && finite(tokens[first]) ? first : -1;
   const after = verb > 0 && !['toen', 'dan'].includes(tokens[verb + 1]) && tokens.length > verb + 2 ? timePhrase(tokens, verb + 1) : 0;
   if (after) {
     const rest = verb + 1 + after;
@@ -171,6 +180,46 @@ function pronounVariants(text) {
   return [...new Set(variants)];
 }
 
+const units = 'nul een twee drie vier vijf zes zeven acht negen tien elf twaalf dertien veertien vijftien zestien zeventien achttien negentien'.split(' ');
+const tens = ' twintig dertig veertig vijftig zestig zeventig tachtig negentig'.split(' ');
+const below100 = (n) => n < 20 ? units[n] : `${n % 10 ? `${units[n % 10]}en` : ''}${tens[Math.floor(n / 10) - 1]}`;
+const below1000 = (n) => n < 100 ? below100(n) : `${n >= 200 ? units[Math.floor(n / 100)] : ''}honderd${n % 100 ? below100(n % 100) : ''}`;
+
+/** The ways a number in a dictation is written out, without accents (answers are compared that way):
+ * 450 → vierhonderdvijftig; 1914 → negentienveertien, negentienhonderdveertien, duizend negenhonderdveertien. */
+export function numberWords(digits) {
+  const [whole, decimals] = digits.split(',');
+  if (decimals !== undefined) {
+    const after = decimals.length > 2 || decimals.startsWith('0') ? [...decimals].map((digit) => units[Number(digit)]).join(' ') : below100(Number(decimals));
+    return numberWords(whole).slice(0, 1).map((before) => `${before} komma ${after}`);
+  }
+  const n = Number(whole);
+  if (whole.length > 1 && whole.startsWith('0')) return [];
+  if (n < 1000) return [below1000(n)];
+  if (n > 9999) return [];
+  const [thousands, rest, hundreds, pair] = [Math.floor(n / 1000), n % 1000, Math.floor(n / 100), n % 100];
+  const start = `${thousands > 1 ? units[thousands] : ''}duizend`;
+  const words = rest ? [`${start} ${below1000(rest)}`, `${start}${below1000(rest)}`] : [start];
+  // Years and other four-digit numbers are also read in hundreds or in pairs.
+  if (hundreds % 10) words.push(`${below100(hundreds)}honderd${pair ? below100(pair) : ''}`);
+  if (hundreds % 10 && pair >= 10) words.push(`${below100(hundreds)}${below100(pair)}`, `${below100(hundreds)} ${below100(pair)}`);
+  return words;
+}
+
+/** A dictated number may be typed in figures or in words. */
+function spelledNumbers(text) {
+  let variants = [''];
+  let at = 0;
+  for (const match of text.matchAll(/\d+(?:,\d+)?/gu)) {
+    const options = [match[0], ...numberWords(match[0])];
+    const before = text.slice(at, match.index);
+    variants = variants.length * options.length > 96 ? variants.map((variant) => variant + before + match[0])
+      : variants.flatMap((variant) => options.map((option) => variant + before + option));
+    at = match.index + match[0].length;
+  }
+  return variants.map((variant) => variant + text.slice(at));
+}
+
 const cache = new WeakMap();
 
 /** Every normalised answer accepted for a drill item. `kind` and `task` come from itemModel. */
@@ -179,7 +228,7 @@ export function acceptedAnswers(item, { kind, answer, task } = {}) {
   const authored = [answer ?? item.answer, ...(item.accept || [])].filter((text) => typeof text === 'string');
   const exact = kind === 'listen';
   const ordered = /\b(start|begin)\b/iu.test(task || '');
-  const raw = exact ? authored : authored.flatMap(swapClusters);
+  const raw = exact ? authored.flatMap(spelledNumbers) : authored.flatMap(swapClusters);
   const normalised = raw.flatMap(pronounVariants);
   const moved = !exact && !ordered && kind === 'translate' ? normalised.flatMap(moveTime).flatMap(pronounVariants) : [];
   const result = [...new Set([...normalised, ...moved])];
@@ -213,14 +262,7 @@ function lcs(a, b) {
  */
 export function answerDiff(value, item, model) {
   const given = String(value).trim().split(/\s+/u).filter(Boolean);
-  const keys = given.map(bare);
-  let best = null;
-  for (const option of acceptedAnswers(item, model)) {
-    const target = option.split(' ');
-    const pairs = lcs(keys, target);
-    const score = pairs.length * 2 - target.length - keys.length;
-    if (!best || score > best.score) best = { score, pairs, target };
-  }
+  const best = nearest(given.map(bare), item, model);
   if (!best) return null;
   // Between two matched words, more expected words than written ones means something is missing.
   const out = [];
@@ -232,4 +274,28 @@ export function answerDiff(value, item, model) {
     [givenAt, expectedAt] = [i + 1, j + 1];
   }
   return out;
+}
+
+function nearest(keys, item, model) {
+  let best = null;
+  for (const option of acceptedAnswers(item, model)) {
+    const target = option.split(' ');
+    const pairs = lcs(keys, target);
+    const score = pairs.length * 2 - target.length - keys.length;
+    if (!best || score > best.score) best = { score, pairs, target };
+  }
+  return best;
+}
+
+/**
+ * The words of the nearest accepted answer that a wrong answer lacks, as written by the author (accents kept):
+ * the words the learner did not know. Empty when every expected word is there (only an extra word was typed).
+ */
+export function answerGaps(value, item, model) {
+  const best = nearest(String(value).trim().split(/\s+/u).filter(Boolean).map(bare), item, model);
+  if (!best) return [];
+  const authored = new Map([model?.answer ?? item.answer, ...(item.accept || [])].filter((text) => typeof text === 'string')
+    .flatMap((text) => text.split(/\s+/u)).map((token) => [bare(token), token.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')]));
+  const matched = new Set(best.pairs.map(([, j]) => j));
+  return best.target.filter((_, j) => !matched.has(j)).map((token) => authored.get(token) || token);
 }

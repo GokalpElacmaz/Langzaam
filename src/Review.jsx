@@ -4,7 +4,8 @@ import { formToWord, itemTexts, lessons, wordById, words, wordsIn } from './cont
 import { getDueWords } from './learning.js';
 import { seededShuffle } from './curriculum/text.js';
 import { useAudio } from './audio.jsx';
-import { DrillItem, checkItem } from './Exercises.jsx';
+import { DrillItem, checkItem, missedWords } from './Exercises.jsx';
+import { recallCue } from './curriculum/recall-cues.js';
 
 const SESSION_SIZE = 12;
 
@@ -34,7 +35,7 @@ function buildQueue(state, practice, seed) {
   return getDueWords(state, words).slice(0, SESSION_SIZE).map(word => {
     const entry = seededShuffle(bank.filter(e => e.words.includes(word.id) && !used.has(e.key)), seed + word.id)[0];
     if (entry) { used.add(entry.key); return entry; }
-    return { item: { image: word.image, en: word.english, answer: word.article ? `${word.article} ${word.dutch}` : word.dutch, task: word.article ? 'With its article' : undefined }, key: `word:${word.id}`, words: [word.id] };
+    return { item: { image: word.image, en: recallCue(word), answer: word.article ? `${word.article} ${word.dutch}` : word.dutch, task: word.article ? 'With its article' : undefined }, key: `word:${word.id}`, words: [word.id] };
   });
 }
 
@@ -55,7 +56,8 @@ export default function Review({ state, encounter, navigate }) {
     if (status || (!giveUp && !value.trim())) return;
     const right = !giveUp && checkItem(entry.item, value);
     setStatus(right ? 'correct' : 'wrong');
-    encounter(entry.words, right, `review:${sessionId}:${index}`);
+    // A wrong sentence sends back only the words that were wrong; “show me” sends back all of them.
+    encounter(right || giveUp ? entry.words : missedWords(entry.item, value, {}, entry.words), right, `review:${sessionId}:${index}`);
     setResults(r => ({ right: r.right + Number(right), again: r.again + Number(!right) }));
   }
   function next() { stop(); setIndex(index + 1); setValue(''); setStatus(null); }
@@ -64,9 +66,9 @@ export default function Review({ state, encounter, navigate }) {
 
   return <div className="standard-page review-page page-enter"><div className="eyebrow">FAMILIAR THINGS, MET AGAIN</div><h1>Review.</h1><p className="page-intro">Due words come back inside sentences you have written before.<br />Type every answer; there is no multiple choice here.</p>
     {entry ? <form className="review-card review-sentence" onSubmit={status ? e => { e.preventDefault(); next(); } : check}><div className="review-card-top"><span className="small-caps">{entry.lesson ? `FROM LESSON ${entry.lesson}` : 'WORD RECALL'}</span><span>{index + 1} / {queue.length}</span></div>
-      <div className="drill-items"><DrillItem key={entry.key + index} item={entry.item} index={0} value={value} onChange={v => { if (!status) setValue(v); }} status={status} revealed translations autoFocus={!entry.item.listen} step={{ id: `review-${index}` }} /></div>
+      <div className="drill-items"><DrillItem key={entry.key + index} item={entry.item} index={0} value={value} onChange={v => { if (!status) setValue(v); }} status={status} revealed translations autoFocus step={{ id: `review-${index}` }} /></div>
       {status === 'wrong' && <p className="review-note">It will come back sooner. Say the correct answer out loud once, then move on.</p>}
-      {status ? <button type="submit" className="primary-button full-width">{index + 1 === queue.length ? 'Finish the review' : 'Next'}<ArrowRight size={17} /></button> : <><button className="primary-button full-width" type="submit" disabled={!value.trim()}>Check <Check size={17} /></button><button type="button" className="subtle-link" onClick={e => check(e, true)}>I don’t know yet — show me</button></>}
+      {status ? <button key="next" type="submit" autoFocus className="primary-button full-width">{index + 1 === queue.length ? 'Finish the review' : 'Next'}<ArrowRight size={17} /></button> : <><button className="primary-button full-width" type="submit" disabled={!value.trim()}>Check <Check size={17} /></button><button type="button" className="subtle-link" onClick={e => check(e, true)}>I don’t know yet — show me</button></>}
     </form>
       : <div className="review-start"><div className="review-icon"><RotateCcw size={30} strokeWidth={1.3} /></div><h2>{due.length ? `${due.length} ${due.length === 1 ? 'word is' : 'words are'} due.` : encountered.length ? 'Nothing is due right now.' : 'First, a lesson.'}</h2><p>{due.length ? `Up to ${SESSION_SIZE} sentences, chosen for the words you are about to forget.` : encountered.length ? 'Your next review unlocks as time passes. You can still practise a mixed set now; it will not move your schedule forward.' : 'Your review fills as you work through the book.'}</p>{due.length ? <button className="primary-button" onClick={() => start()}>Start the review <ArrowRight size={17} /></button> : encountered.length ? <button className="primary-button" onClick={() => start(true)}>Practise a mixed set <ArrowRight size={17} /></button> : <button className="primary-button" onClick={() => navigate('book')}>Open the book <ArrowRight size={17} /></button>}<div className="review-explanation">Words return after 10 minutes, then 1, 3, 7 and 14 days.<br />A missed word is due again immediately.</div></div>}</div>;
 }

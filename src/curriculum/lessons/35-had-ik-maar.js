@@ -77,7 +77,7 @@ export default [
       { en: 'the mistake', answer: 'de fout' },
       { en: 'the mistakes', answer: 'de fouten' },
       { en: 'a pity', answer: 'jammer' },
-      { en: 'the decision', answer: 'de beslissing' },
+      { en: 'the decision (the everyday word)', answer: 'de beslissing' },
       { en: 'to doubt', answer: 'twijfelen' },
       { en: 'to dare', answer: 'durven' },
       { en: 'the offer', answer: 'het aanbod' },
@@ -440,7 +440,7 @@ export default [
     items: [
       { en: 'If the journalist had read the article again, he would have seen the mistake.', answer: 'Als de journalist het artikel nog eens had gelezen, had hij de fout gezien.', accept: ['Als de journalist het artikel nog eens had gelezen, zou hij de fout hebben gezien.'] },
       { en: 'If only the paper had asked for the source!', answer: 'Had de krant maar naar de bron gevraagd!' },
-      { en: 'Should you read news about student rooms, think of the interview with Lotte.', answer: 'Mocht je nieuws over koten lezen, denk dan aan het interview met Lotte.' },
+      { en: 'Should you read news about student rooms, think of the interview with Lotte.', answer: 'Mocht je nieuws over koten lezen, denk dan aan het interview met Lotte.', accept: ['Mocht je nieuws over koten lezen, denk aan het interview met Lotte.'] },
       { en: 'If the city had reported the message, everyone would have known it.', answer: 'Als de stad het bericht had gemeld, had iedereen het geweten.', accept: ['Als de stad het bericht had gemeld, zou iedereen het hebben geweten.'] },
       { en: 'If the owners had not claimed that the rooms were cheap, Lotte would not have done research.', answer: 'Als de eigenaars niet hadden beweerd dat de koten goedkoop waren, had Lotte geen onderzoek gedaan.', accept: ['Als de eigenaars niet hadden beweerd dat de koten goedkoop waren, zou Lotte geen onderzoek hebben gedaan.'] },
       { en: 'Lotte doesn’t regret the interview, but the article could have been better.', answer: 'Lotte heeft geen spijt van het interview, maar het artikel had beter kunnen zijn.' },

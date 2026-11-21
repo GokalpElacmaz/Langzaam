@@ -65,7 +65,7 @@ export default {
     voogd: ['De voogd die voor het kind zorgt, is zijn oom.', 'The guardian who looks after the child is his uncle.'],
     pleeggezin: ['In het pleeggezin waar hij woont, zijn nog drie kinderen.', 'In the foster family where he lives there are three more children.'],
     pleegkind: ['Zodra het pleegkind er was, was het huis vol lawaai.', 'As soon as the foster child was there, the house was full of noise.'],
-    stiefvader: ['Hoewel hij haar echte vader niet is, houdt zij veel van haar stiefvader.', 'Although he is not her real father, she loves her stepfather very much.'],
+    stiefvader: ['Hoewel hij haar echte vader niet is, houdt zij veel van haar stiefvader.', 'Although he is not her real father, she loves her stepfather very much.', ['Hoewel hij niet haar echte vader is, houdt zij veel van haar stiefvader.', 'Hoewel hij haar echte vader niet is, houdt zij heel veel van haar stiefvader.', 'Hoewel hij niet haar echte vader is, houdt zij heel veel van haar stiefvader.']],
     stiefmoeder: ['De stiefmoeder van Sofie is jonger dan haar vader.', 'Sofie\'s stepmother is younger than her father.'],
     halfbroer: ['Mijn halfbroer woont bij zijn vader in Gent.', 'My half-brother lives with his father in Ghent.'],
     alimentatie: ['Na de scheiding werd er alimentatie betaald.', 'After the divorce child support was paid.'],

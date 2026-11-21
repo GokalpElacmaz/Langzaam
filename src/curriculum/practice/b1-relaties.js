@@ -70,7 +70,7 @@ export default {
     zoenen: ['In België zoen je een goede vriend op de wang.', 'In Belgium you kiss a good friend on the cheek.'],
     omhelzen: ['De moeder omhelsde haar kind op het station.', 'The mother hugged her child at the station.'],
     ontmoeting: ['Wouter vertelt ons over hun ontmoeting in de trein.', 'Wouter tells us about their meeting on the train.'],
-    samenwonen: ['Hebben jullie voor het huwelijk al samengewoond?', 'Did you already live together before the wedding?'],
+    samenwonen: ['Hebben jullie voor het huwelijk al samengewoond?', 'Did you (plural) already live together before the wedding?'],
     schoonmoeder: ['Elke zondag eten wij bij mijn schoonmoeder.', 'Every Sunday we eat at my mother-in-law\'s.'],
     getuige: ['Lotte vraagt haar beste vriendin als getuige.', 'Lotte asks her best friend to be her witness.'],
     trouwring: ['Opa draagt zijn trouwring al vijftig jaar.', 'Grandpa has worn his wedding ring for fifty years.'],

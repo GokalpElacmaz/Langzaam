@@ -78,7 +78,7 @@ export default {
     biografie: ['In de biografie van de kunstenaar staat dat hij arm was.', 'The artist\'s biography says that he was poor.'],
     spannend: ['Het verhaal wordt spannender, als het donker wordt.', 'The story gets more exciting when it gets dark.'],
     fantasie: ['Zonder fantasie kan je geen sprookje schrijven.', 'Without imagination you can\'t write a fairy tale.'],
-    einde: ['Voordat ik het einde las, wist ik al wie de dief was.', 'Before I read the ending, I already knew who the thief was.'],
+    einde: ['Voordat ik het einde las, wist ik al wie de dief was.', 'Before I read the ending, I already knew who the thief was.', ['Voor ik het einde las, wist ik al wie de dief was.']],
   },
   finalRound: [
     { nl: 'De roman ___ in vijf talen vertaald.', cue: 'worden', en: 'The novel is being translated into five languages.', answer: 'wordt' },

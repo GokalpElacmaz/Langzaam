@@ -603,7 +603,7 @@ export default [
       { en: 'Mrs Janssens is the woman Bram is writing to.', answer: 'Mevrouw Janssens is de vrouw aan wie Bram schrijft.' },
       { en: 'In his CV there is everything he has learnt.', answer: 'In zijn cv staat alles wat hij geleerd heeft.', accept: ['In zijn cv staat alles wat hij heeft geleerd.'] },
       { en: 'Dear Mrs Janssens, I am applying for the position of engineer.', answer: 'Geachte mevrouw Janssens, ik solliciteer voor de functie van ingenieur.', accept: ['Geachte mevrouw Janssens, ik solliciteer naar de functie van ingenieur.'] },
-      { en: 'Please find my CV attached; I hope to hear from you.', answer: 'In de bijlage vindt u mijn cv; ik hoop van u te horen.' },
+      { en: 'Please find my CV attached; I hope to hear from you.', answer: 'In de bijlage vindt u mijn cv; ik hoop van u te horen.', accept: ['U vindt mijn cv in de bijlage; ik hoop van u te horen.'] },
       { en: 'Bram has five years of experience, but he has no experience with bikes.', answer: 'Bram heeft vijf jaar ervaring, maar hij heeft geen ervaring met fietsen.' },
       { en: 'The vacancy describes a team that Bram would like to work with.', answer: 'De vacature beschrijft een team waarmee Bram graag zou werken.', accept: ['De vacature beschrijft een team waar Bram graag mee zou werken.'] },
       { en: 'Is there anything you would like to ask? (formal)', answer: 'Is er iets wat u wilt vragen?', accept: ['Is er iets wat u wil vragen?', 'Is er iets wat u zou willen vragen?'] },

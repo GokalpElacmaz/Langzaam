@@ -57,7 +57,7 @@ export default {
     leraar: ['Onze leraar spreekt Nederlands en een beetje Engels.', 'Our teacher speaks Dutch and a little English.'],
     leerling: ['Elke leerling moet een schrift en een pen hebben.', 'Every pupil must have a notebook and a pen.'],
     student: ['Noor is student en zij woont in Leuven.', 'Noor is a student and she lives in Leuven.'],
-    les: ['Om negen uur begint de les en om twaalf uur stopt zij.', 'The lesson begins at nine o\'clock and stops at twelve o\'clock.'],
+    les: ['Om negen uur begint de les en om twaalf uur stopt zij.', 'The lesson begins at nine o\'clock and stops at twelve o\'clock.', ['Om negen uur begint de les en zij stopt om twaalf uur.', 'Om negen uur begint de les en om twaalf uur stopt hij.', 'Om negen uur begint de les en hij stopt om twaalf uur.']],
     cursus: ['Lotte wil een cursus Engels doen in de avond.', 'Lotte wants to do an English course in the evening.'],
     huiswerk: ['In de avond maakt Noor haar huiswerk in de keuken.', 'In the evening Noor does her homework in the kitchen.'],
     oefening: ['In de les doen wij een oefening met de computer.', 'In class we do an exercise with the computer.'],

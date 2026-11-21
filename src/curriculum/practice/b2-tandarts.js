@@ -75,9 +75,9 @@ export default {
     bijziend: ['Omdat hij bijziend is, mag hij niet zonder bril rijden.', 'Because he is short-sighted, he may not drive without glasses.'],
     verziend: ['Oma is verziend, dus zij leest met een bril.', 'Grandma is long-sighted, so she reads with glasses.'],
     kleurenblind: ['Wie kleurenblind is, ziet de wereld anders.', 'Whoever is colour-blind sees the world differently.'],
-    oogdruppels: ['Na het werk achter de computer doe ik oogdruppels in mijn ogen.', 'After working at the computer I put eye drops in my eyes.'],
+    oogdruppels: ['Na het werk achter de computer doe ik oogdruppels in mijn ogen.', 'After working at the computer I put eye drops in my eyes.', ['Na het werken achter de computer doe ik oogdruppels in mijn ogen.', 'Na het werk aan de computer doe ik oogdruppels in mijn ogen.', 'Na het werken aan de computer doe ik oogdruppels in mijn ogen.', 'Ik doe na het werk achter de computer oogdruppels in mijn ogen.']],
     zicht: ['Na de operatie was zijn zicht veel beter.', 'After the operation his eyesight was much better.'],
-    loep: ['Met de loep die opa kreeg, kan hij weer de krant lezen.', 'With the magnifying glass grandpa got, he can read the paper again.'],
+    loep: ['Met de loep die opa kreeg, kan hij weer de krant lezen.', 'With the magnifying glass grandpa got, he can read the paper again.', ['Met de loep die opa kreeg, kan hij de krant weer lezen.', 'Met de loep die opa kreeg, kan hij opnieuw de krant lezen.', 'Met de loep die opa kreeg, kan hij de krant opnieuw lezen.']],
     brillenglas: ['Omdat het brillenglas kapot is, ziet hij alles wazig.', 'Because the lens is broken, he sees everything blurred.'],
   },
   finalRound: [

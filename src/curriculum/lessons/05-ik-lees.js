@@ -559,7 +559,7 @@ export default [
     instruction: 'Here is the answer. Write the question that asks for it, with the question word given.',
     items: [
       { nl: 'Lotte leest een boek.', task: 'Ask with “wat”', answer: 'Wat leest Lotte?' },
-      { nl: 'Lotte leest een boek.', task: 'Ask with “wat”', answer: 'Wat leest Lotte?' },
+      { nl: 'Bram eet brood.', task: 'Ask with “wat”', answer: 'Wat eet Bram?' },
       { nl: 'Lotte drinkt graag thee.', task: 'Ask with “wat” — keep “graag”', answer: 'Wat drinkt Lotte graag?' },
       { nl: 'Lotte leest graag op de bank.', task: 'Ask with “waar” — keep “graag”', answer: 'Waar leest Lotte graag?' },
       { nl: 'De sleutel is in de tas.', task: 'Ask with “waar”', answer: 'Waar is de sleutel?' },

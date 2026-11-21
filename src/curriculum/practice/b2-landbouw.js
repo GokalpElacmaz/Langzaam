@@ -73,11 +73,11 @@ export default {
     stro: ['Het stro dat in de schuur ligt, is voor de paarden.', 'The straw in the barn is for the horses.'],
     oogstmachine: ['De oogstmachine werd door de boer van de buren geleend.', 'The combine harvester was borrowed by the neighbours\' farmer.'],
     korenveld: ['Als ik een schilder was, zou ik het korenveld schilderen.', 'If I were a painter, I would paint the wheat field.'],
-    melkmachine: ['Voordat er een melkmachine was, werden de koeien met de hand gemolken.', 'Before there was a milking machine, the cows were milked by hand.'],
+    melkmachine: ['Voordat er een melkmachine was, werden de koeien met de hand gemolken.', 'Before there was a milking machine, the cows were milked by hand.', ['Voor er een melkmachine was, werden de koeien met de hand gemolken.']],
     boerderijwinkel: ['In de boerderijwinkel is de melk beter dan in de winkel.', 'In the farm shop the milk is better than in the shop.'],
     zuivel: ['Zuivel wordt op de boerderij gemaakt.', 'Dairy products are made on the farm.'],
     landbouw: ['Zonder landbouw zouden wij niets te eten hebben.', 'Without agriculture we would have nothing to eat.'],
-    kuiken: ['Zodra het kuiken uit het ei komt, loopt het achter de kip.', 'As soon as the chick comes out of the egg, it walks behind the hen.'],
+    kuiken: ['Zodra het kuiken uit het ei komt, loopt het achter de kip.', 'As soon as the chick comes out of the egg, it walks behind the hen.', ['Zodra het kuiken uit het ei komt, loopt het achter de kip aan.']],
     biggetje: ['Het biggetje dat in de modder speelt, is vuil.', 'The piglet playing in the mud is dirty.'],
   },
   finalRound: [

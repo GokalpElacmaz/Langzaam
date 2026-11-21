@@ -63,7 +63,7 @@ export default {
     courgette: ['Op de markt kost een courgette maar één euro.', 'At the market a courgette costs only one euro.'],
     aubergine: ['Lotte heeft gisteren een aubergine in de oven gemaakt.', 'Yesterday Lotte made an aubergine in the oven.'],
     broccoli: ['Noor eet geen broccoli, maar zij eet graag erwten.', 'Noor does not eat broccoli, but she likes peas.'],
-    bloemkool: ['Heb jij een bloemkool op de markt gezien? Nee, ze zijn op.', 'Did you see a cauliflower at the market? No, they are sold out.'],
+    bloemkool: ['Heb jij een bloemkool op de markt gezien? Nee, ze zijn op.', 'Did you see a cauliflower at the market? No, they are sold out.', ['Heb jij op de markt een bloemkool gezien? Nee, ze zijn op.']],
     spinazie: ['Spinazie is gezond, maar het kind vindt het niet lekker.', 'Spinach is healthy, but the child does not like it.'],
     champignon: ['In de pan is een grote champignon.', 'There is a big mushroom in the pan.'],
     druif: ['De kat heeft een druif op de vloer gevonden.', 'The cat has found a grape on the floor.'],

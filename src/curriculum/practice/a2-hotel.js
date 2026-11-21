@@ -65,7 +65,7 @@ export default {
     overnachting: ['Wij betalen negentig euro voor een overnachting met ontbijt.', 'We pay ninety euros for a night with breakfast.'],
     ontbijt: ['Wil jij het ontbijt op de kamer of in het restaurant?', 'Do you want breakfast in the room or in the restaurant?'],
     buffet: ['Bij het buffet wil het kind elke taart proeven.', 'At the buffet the child wants to taste every cake.'],
-    identiteitskaart: ['Waar is mijn identiteitskaart? Ik denk dat hij in de kluis is.', 'Where is my identity card? I think it is in the safe.'],
+    identiteitskaart: ['Waar is mijn identiteitskaart? Ik denk dat hij in de kluis is.', 'Where is my identity card? I think it is in the safe.', ['Waar is mijn identiteitskaart? Ik denk dat zij in de kluis is.', 'Waar is mijn identiteitskaart? Ik denk dat hij in de kluis zit.', 'Waar is mijn identiteitskaart? Ik denk dat zij in de kluis zit.']],
     sleutelkaart: ['De deur gaat niet open: misschien is mijn sleutelkaart kapot.', 'The door does not open: maybe my key card is broken.'],
     shampoo: ['Mag ik een fles shampoo? In onze badkamer is er geen.', 'May I have a bottle of shampoo? There is none in our bathroom.'],
     haardroger: ['Lotte vraagt een haardroger, want haar haar is nat.', 'Lotte asks for a hairdryer, because her hair is wet.'],

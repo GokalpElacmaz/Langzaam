@@ -57,7 +57,7 @@ export default {
   ],
   thirdExamples: {
     slaapzak: ['Mijn slaapzak is te dun voor een koude nacht in de bergen.', 'My sleeping bag is too thin for a cold night in the mountains.'],
-    luchtbed: ['Het luchtbed van Tom is kapot en nu slaapt hij op het gras.', 'Tom\'s air mattress is broken and now he sleeps on the grass.'],
+    luchtbed: ['Het luchtbed van Tom is kapot en nu slaapt hij op het gras.', 'Tom\'s air mattress is broken and now he sleeps on the grass.', ['Het luchtbed van Tom is kapot en hij slaapt nu op het gras.']],
     zaklamp: ['Bram nam zijn zaklamp, want het was al donker.', 'Bram took his torch, because it was already dark.'],
     kampvuur: ['Gisteren zaten wij lang bij het kampvuur.', 'Yesterday we sat by the campfire for a long time.'],
     wandelschoenen: ['Ik heb mijn wandelschoenen thuis vergeten.', 'I have forgotten my hiking boots at home.'],
@@ -68,7 +68,7 @@ export default {
     muggen: ['In de nacht kwamen de muggen in de tent.', 'In the night the mosquitoes came into the tent.'],
     insect: ['Noor kijkt naar een klein insect op een blad.', 'Noor is looking at a small insect on a leaf.'],
     kampeerder: ['Een oude kampeerder heeft ons met de tent geholpen.', 'An old camper helped us with the tent.'],
-    tentstok: ['Bram heeft een tentstok vergeten, en nu staat de tent niet goed.', 'Bram has forgotten a tent pole, and now the tent is not standing properly.'],
+    tentstok: ['Bram heeft een tentstok vergeten, en nu staat de tent niet goed.', 'Bram has forgotten a tent pole, and now the tent is not standing properly.', ['Bram heeft een tentstok vergeten, en de tent staat nu niet goed.', 'Bram is een tentstok vergeten, en nu staat de tent niet goed.', 'Bram is een tentstok vergeten, en de tent staat nu niet goed.']],
     haring: ['Waar zijn de haringen? Ik zie ze niet.', 'Where are the tent pegs? I can\'t see them.'],
     gasvuurtje: ['Op het gasvuurtje maakt Lotte soep voor ons.', 'Lotte makes soup for us on the camping stove.'],
     veldfles: ['Neem twee veldflessen mee, want het is warm.', 'Take two water bottles, because it is hot.'],

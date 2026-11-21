@@ -572,7 +572,7 @@ export default [
     items: [
       { en: 'The station is being renewed, and a new bridge is being built.', answer: 'Het station wordt vernieuwd, en er wordt een nieuwe brug gebouwd.', accept: ['Het station wordt vernieuwd, en een nieuwe brug wordt gebouwd.'] },
       { en: 'Lotte’s bike was stolen outside the library.', answer: 'De fiets van Lotte werd voor de bibliotheek gestolen.' },
-      { en: 'The thief was filmed by a camera, but nobody knows who he is.', answer: 'De dief werd door een camera gefilmd, maar niemand weet wie hij is.' },
+      { en: 'The thief was filmed by a camera, but nobody knows who he is.', answer: 'De dief werd door een camera gefilmd, maar niemand weet wie hij is.', accept: ['De dief werd gefilmd door een camera, maar niemand weet wie hij is.'] },
       { en: 'Work goes on on the building site all day.', answer: 'Er wordt de hele dag op de werf gewerkt.', accept: ['Op de werf wordt de hele dag gewerkt.'] },
       { en: 'When was your bike stolen? (formal)', answer: 'Wanneer werd uw fiets gestolen?' },
       { en: 'Lotte had locked her bike, but the lock was old.', answer: 'Lotte had haar fiets afgesloten, maar het slot was oud.' },

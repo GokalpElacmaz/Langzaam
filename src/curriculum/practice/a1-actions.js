@@ -62,7 +62,7 @@ export default {
     halen: ['Nu haalt Bram een fles water in de keuken.', 'Now Bram is getting a bottle of water in the kitchen.'],
     pakken: ['Ik pak mijn tas en ik ga naar het station.', 'I take my bag and I go to the station.'],
     tekenen: ['Met een groen potlood tekent het kind een boom.', 'With a green pencil the child draws a tree.'],
-    wandelen: ['Wandelen jullie vandaag in het park of in de stad?', 'Are you walking in the park or in the city today?'],
+    wandelen: ['Wandelen jullie vandaag in het park of in de stad?', 'Are you (plural) walking in the park or in the city today?'],
     muziek: ['In de trein luistert Lotte altijd naar muziek.', 'On the train Lotte always listens to music.'],
     radio: ['In de keuken luistert Bram naar de radio en hij kookt.', 'In the kitchen Bram listens to the radio and he cooks.'],
     televisie: ['Kijk jij nooit televisie? Nee, ik lees graag.', 'Do you never watch television? No, I like to read.'],

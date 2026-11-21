@@ -72,7 +72,7 @@ export default {
     helling: ['Op de helling fietst Bram langzamer dan Lotte.', 'On the slope Bram cycles more slowly than Lotte.'],
     top: ['Toen wij op de top waren, aten wij onze boterhammen.', 'When we were at the summit, we ate our sandwiches.'],
     kloof: ['Over de kloof ligt een smalle brug.', 'A narrow bridge lies across the gorge.'],
-    baai: ['De boten blijven in de baai, want het waait hard op zee.', 'The boats stay in the bay, because it is very windy at sea.'],
+    baai: ['De boten blijven in de baai, want het waait hard op zee.', 'The boats stay in the bay, because it is very windy at sea.', ['De boten blijven in de baai, want op zee waait het hard.', 'De boten blijven in de baai, omdat het hard waait op zee.', 'De boten blijven in de baai, omdat het op zee hard waait.']],
     schiereiland: ['Op het schiereiland is maar één weg.', 'There is only one road on the peninsula.'],
     polder: ['In de polder fietsen wij tegen de wind.', 'In the polder we cycle against the wind.'],
     vlakte: ['Op de grote vlakte zie je de horizon heel goed.', 'On the big plain you can see the horizon very well.'],

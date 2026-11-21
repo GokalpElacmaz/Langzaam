@@ -61,7 +61,7 @@ export default {
     software: ['De software waarmee Bram werkt, is nieuw.', 'The software Bram works with is new.'],
     app: ['De app waarmee ik de bus zie, werkt niet meer.', 'The app I use to see the bus doesn\'t work any more.'],
     update: ['Na de update werkt de printer weer.', 'After the update the printer works again.'],
-    virus: ['Klik niet op die link, want er zit misschien een virus in.', 'Don\'t click on that link, because there may be a virus in it.'],
+    virus: ['Klik niet op die link, want er zit misschien een virus in.', 'Don\'t click on that link, because there may be a virus in it.', ['Klik niet op die link, want misschien zit er een virus in.', 'Klik niet op die link, omdat er misschien een virus in zit.']],
     klikken: ['Waar moet ik klikken om te betalen?', 'Where do I have to click to pay?'],
     stekker: ['Haal de stekker uit het stopcontact, voordat je de lamp vervangt.', 'Pull the plug out of the socket before you replace the lamp.'],
     account: ['Zonder account kunt u de app niet gebruiken.', 'Without an account you cannot use the app.'],

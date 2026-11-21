@@ -59,7 +59,7 @@ export default {
     { nl: 'Ik heb het woord niet goed gespeld.', task: 'Turn it into a regret: Had ik … maar …!', answer: 'Had ik het woord maar goed gespeld!' },
   ],
   thirdExamples: {
-    uitspraak: ['Hoewel zijn grammatica goed is, is zijn uitspraak nog moeilijk te begrijpen.', 'Although his grammar is good, his pronunciation is still hard to understand.'],
+    uitspraak: ['Hoewel zijn grammatica goed is, is zijn uitspraak nog moeilijk te begrijpen.', 'Although his grammar is good, his pronunciation is still hard to understand.', ['Hoewel zijn grammatica goed is, is zijn uitspraak nog steeds moeilijk te begrijpen.', 'Hoewel zijn grammatica goed is, is zijn uitspraak nog altijd moeilijk te begrijpen.']],
     vertaler: ['De vertaler die dit boek vertaalde, kreeg een prijs.', 'The translator who translated this book won a prize.'],
     grammatica: ['Als je de grammatica kent, kan je betere zinnen maken.', 'If you know the grammar, you can make better sentences.'],
     werkwoord: ['Na omdat staat het werkwoord aan het einde van de zin.', 'After omdat the verb comes at the end of the sentence.'],
@@ -69,7 +69,7 @@ export default {
     synoniem: ['Voor elk woord dat hij leert, zoekt Karim een synoniem.', 'For every word he learns, Karim looks for a synonym.'],
     letterlijk: ['Als je een zin letterlijk vertaalt, begrijpt niemand hem.', 'If you translate a sentence literally, nobody understands it.'],
     figuurlijk: ['Zij zei dat hij een beer was, maar dat was figuurlijk bedoeld.', 'She said he was a bear, but that was meant figuratively.'],
-    afkorting: ['De afkorting die de dokter op het papier schreef, begreep ik niet.', 'I didn\'t understand the abbreviation the doctor wrote on the paper.'],
+    afkorting: ['De afkorting die de dokter op het papier schreef, begreep ik niet.', 'I didn\'t understand the abbreviation the doctor wrote on the paper.', ['Ik begreep de afkorting niet die de dokter op het papier schreef.', 'Ik begreep de afkorting die de dokter op het papier schreef niet.']],
     vloeiend: ['Na drie jaar in Gent sprak zij vloeiend Nederlands.', 'After three years in Ghent she spoke fluent Dutch.'],
     woordenschat: ['Wie veel leest, heeft een grotere woordenschat.', 'Whoever reads a lot has a bigger vocabulary.'],
     klinker: ['Een korte klinker klinkt anders dan een lange.', 'A short vowel sounds different from a long one.'],

@@ -66,7 +66,7 @@ export default {
     dakterras: ['Op ons dakterras zie je het belfort.', 'From our roof terrace you can see the belfry.'],
     bouwstijl: ['Welke bouwstijl vind jij het mooiste?', 'Which architectural style do you find the most beautiful?'],
     gotisch: ['In de gotische kathedraal is het licht en hoog.', 'In the Gothic cathedral it is light and high.'],
-    modern: ['Ik woon liever in een modern huis dan in een oud huis.', 'I\'d rather live in a modern house than in an old house.'],
+    modern: ['Ik woon liever in een modern huis dan in een oud huis.', 'I\'d rather live in a modern house than in an old house.', ['Ik zou liever in een modern huis wonen dan in een oud huis.', 'Ik zou liever in een modern huis dan in een oud huis wonen.']],
     wolkenkrabber: ['Tom werkt in een wolkenkrabber met vijftig verdiepingen.', 'Tom works in a skyscraper with fifty floors.'],
     koepel: ['De koepel die je ziet, is van een oude kerk.', 'The dome you see belongs to an old church.'],
     zuil: ['Noor staat achter een dikke zuil.', 'Noor is standing behind a thick column.'],
@@ -77,7 +77,7 @@ export default {
     restaureren: ['Het schilderij wordt in het museum gerestaureerd.', 'The painting is being restored in the museum.'],
     beeldhouwer: ['Het standbeeld werd door een beeldhouwer uit Gent gemaakt.', 'The statue was made by a sculptor from Ghent.'],
     binnenplaats: ['De binnenplaats waar de kinderen spelen, is stil.', 'The courtyard where the children play is quiet.'],
-    glasraam: ['Het glasraam dat in de oorlog kapot ging, werd na de oorlog vervangen.', 'The stained-glass window that broke in the war was replaced after the war.'],
+    glasraam: ['Het glasraam dat in de oorlog kapot ging, werd na de oorlog vervangen.', 'The stained-glass window that broke in the war was replaced after the war.', ['Het glasraam dat in de oorlog kapot ging, werd vervangen na de oorlog.']],
     bouwvergunning: ['Zonder bouwvergunning mag je geen dakterras bouwen.', 'Without a building permit you are not allowed to build a roof terrace.'],
   },
   finalRound: [

@@ -1,6 +1,7 @@
 import { buildFinalChallenges } from './final-challenges.js';
 import { practiceGoals } from '../levels.js';
 import { seededShuffle, tokenize } from '../text.js';
+import { recallCue } from '../recall-cues.js';
 
 const groups = (items, size = 5) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
 const head = (word) => [word.article, word.dutch].filter(Boolean).join(' ');
@@ -103,7 +104,7 @@ function buildSequencedLesson(module, reviewWords) {
   });
   groups(batches.flatMap(batch => batch.map(entry => ({ en: entry.word.english, image: entry.word.image, answer: head(entry.word), choices: seededShuffle(batch.map(e => head(e.word)), entry.word.id) }))), 10)
     .forEach((items, i) => drill('recognise-' + i, 'Choose the Dutch word', items, { part: 'Words', instruction: 'Choose the Dutch word that matches the English meaning. Nouns include their article.' }));
-  groups(seededShuffle(entries, module.id + '-recall-again').map(entry => ({ en: entry.word.english, image: entry.word.image, answer: head(entry.word), task: 'Type the target word. Include de or het for a noun.' })), 10)
+  groups(seededShuffle(entries, module.id + '-recall-again').map(entry => ({ en: recallCue(entry.word), image: entry.word.image, answer: head(entry.word), task: 'Type the target word. Include de or het for a noun.' })), 10)
     .forEach((items, i) => drill('recall-' + i, 'Write the words', items, { part: 'Words', instruction: 'Type the Dutch word from its English meaning. Include de or het for every noun.', grammar }));
 
   // Grammar: the familiar rules, then the authored gaps and rewrites.
@@ -126,7 +127,7 @@ function buildSequencedLesson(module, reviewWords) {
   if (advanced) groups(seededShuffle(entries, module.id + '-first').map(entry => ({ en: entry.examples[0].en, answer: entry.examples[0].nl, accept: entry.examples[0].accept })), 10)
     .forEach((items, i) => drill('first-' + i, 'The first sentences, in Dutch', items, { part: 'Combine', instruction: 'You met these sentences with the words. Now write each one in Dutch.', grammar }));
   groups(reviewWords, 10).forEach((batch, i) => drill('review-' + i, 'Bring earlier words back', batch.map((word) => ({
-    en: word.english, answer: head(word), task: 'Recall the earlier Dutch word, with its article if it has one.',
+    en: recallCue(word), answer: head(word), task: 'Recall the earlier Dutch word, with its article if it has one.',
   })), { part: 'Combine', instruction: 'These words come from earlier lessons. Retrieve them before looking back.' }));
   const tiles = text => tokenize(text).map(token => token.toLowerCase()).sort().join(' ');
   const arrange = (id, example, title, instruction) => add(id, { part: 'Combine', type: 'arrange', title, instruction, ...example,
@@ -238,13 +239,13 @@ function buildDrillLesson(module, reviewWords) {
   }));
   const recall = seededShuffle(module.entries, module.id + '-recall-again');
   [
-    ...groups(recall.map(entry => ({ en: entry.word.english, answer: head(entry.word), task: 'Type the target word. Include de or het for a noun.' })), 10),
+    ...groups(recall.map(entry => ({ en: recallCue(entry.word), answer: head(entry.word), task: 'Type the target word. Include de or het for a noun.' })), 10),
     ...groups(recall.map(entry => cloze(entry, entry.examples[1])), 10),
   ].forEach((items, i) => drill('recall-' + i, i < wordPages ? 'Recall the word and its article' : 'Recall the missing phrase', items, {
     part: 'Mix and remember', instruction: i < wordPages ? 'Type the Dutch word from its English meaning. Include de or het for every noun.' : gapInstruction, grammar,
   }));
   groups(reviewWords, 10).forEach((batch, i) => drill('review-' + i, 'Bring earlier words back', batch.map((word) => ({
-    en: word.english, answer: head(word), task: 'Recall the earlier Dutch word, with its article if it has one.',
+    en: recallCue(word), answer: head(word), task: 'Recall the earlier Dutch word, with its article if it has one.',
   })), { instruction: 'These words come from earlier lessons. Retrieve them before looking back.' }));
   // Optional authored contexts allow smaller or trickier topics extra retrieval.
   groups(module.extraTranslations || [], 10).forEach((items, i) => drill('extra-translate-' + i, 'Use the words again', items, {

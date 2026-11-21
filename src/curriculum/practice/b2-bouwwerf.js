@@ -59,7 +59,7 @@ export default {
     { nl: 'Ik heb de hijskraan niet op tijd gehuurd.', task: 'Turn it into a regret: Had ik … maar …!', answer: 'Had ik de hijskraan maar op tijd gehuurd!' },
   ],
   thirdExamples: {
-    bouwwerf: ['Omdat de bouwwerf naast de school ligt, horen de kinderen veel lawaai.', 'Because the building site is next to the school, the children hear a lot of noise.'],
+    bouwwerf: ['Omdat de bouwwerf naast de school ligt, horen de kinderen veel lawaai.', 'Because the building site is next to the school, the children hear a lot of noise.', ['Omdat de bouwwerf naast de school is, horen de kinderen veel lawaai.']],
     bouwvakker: ['De bouwvakkers die ons huis bouwen, beginnen om zeven uur.', 'The builders who are building our house start at seven.'],
     voorman: ['Zodra de voorman komt, beginnen de arbeiders te werken.', 'As soon as the foreman arrives, the workers start working.'],
     metselaar: ['Hoewel de metselaar snel werkt, is de muur nog niet klaar.', 'Although the bricklayer works fast, the wall isn\'t finished yet.'],

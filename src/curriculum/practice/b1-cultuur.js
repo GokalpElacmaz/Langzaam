@@ -67,7 +67,7 @@ export default {
     podium: ['Na het optreden springt de zanger van het podium.', 'After the gig the singer jumps off the stage.'],
     zaal: ['Er zitten vierhonderd mensen in de zaal.', 'There are four hundred people in the hall.'],
     orkest: ['Mijn tante speelt viool in het orkest van Gent.', 'My aunt plays the violin in the Ghent orchestra.'],
-    dirigent: ['De dirigent is boos op het orkest, want zij spelen te snel.', 'The conductor is angry with the orchestra, because they play too fast.'],
+    dirigent: ['De dirigent is boos op het orkest, want zij spelen te snel.', 'The conductor is angry with the orchestra, because they play too fast.', ['De dirigent is boos op het orkest, omdat zij te snel spelen.']],
     zanger: ['Ken jij de naam van die zanger?', 'Do you know the name of that singer?'],
     zangeres: ['Lotte heeft een foto van de zangeres gemaakt.', 'Lotte took a photo of the singer.'],
     optreden: ['Wij hebben al lang op het optreden gewacht.', 'We have been waiting for the gig for a long time.'],

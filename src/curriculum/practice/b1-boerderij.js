@@ -21,7 +21,7 @@ export default {
     w('graan', 'het', 'grain', ['Het graan ligt in de schuur.', 'The grain is in the barn.'], ['Van graan maak je brood.', 'You make bread from grain.'], {}),
     w('tarwe', 'de', 'wheat', ['De tarwe is geel.', 'The wheat is yellow.'], ['Op deze akker groeit tarwe.', 'Wheat grows in this field.'], {}),
     w('maïs', 'de', 'maize; corn', ['De koeien eten maïs.', 'The cows eat maize.'], ['De maïs is hoger dan Bram.', 'The maize is taller than Bram.'], {}),
-    w('weide', 'de', 'meadow; pasture', ['De koeien staan in de weide.', 'The cows are in the meadow.'], ['Achter de boerderij liggen drie weiden.', 'There are three meadows behind the farm.'], { forms: ['weiden'] }),
+    w('weide', 'de', 'meadow; pasture', ['De koeien staan in de weide.', 'The cows are in the meadow.', ['De koeien staan in het weiland.']], ['Achter de boerderij liggen drie weiden.', 'There are three meadows behind the farm.'], { forms: ['weiden'] }),
     w('hooi', 'het', 'hay', ['Het hooi is voor de winter.', 'The hay is for the winter.'], ['De paarden eten hooi.', 'The horses eat hay.'], {}),
     w('melken', null, 'to milk', ['De boerin melkt de koeien.', 'The farmer’s wife milks the cows.'], ['Om zes uur waren de koeien al gemolken.', 'At six o’clock the cows had already been milked.'], { forms: ['melkt', 'gemolken', 'melkte'] }),
     w('mest', 'de', 'manure', ['Naast de schuur ligt mest.', 'There is manure next to the barn.'], ['De mest is goed voor de akker.', 'Manure is good for the field.'], {}),

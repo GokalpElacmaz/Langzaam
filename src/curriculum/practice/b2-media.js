@@ -74,7 +74,7 @@ export default {
     fotograaf: ['De fotograaf mocht geen foto\'s maken in de rechtbank.', 'The photographer wasn\'t allowed to take photos in the court.'],
     uitzending: ['Tijdens de uitzending ging het licht uit.', 'During the broadcast the light went out.'],
     zender: ['Op deze zender zie je veel sport.', 'On this channel you see a lot of sport.'],
-    presentator: ['De presentator die elke avond om acht uur praat, is heel grappig.', 'The presenter who talks every evening at eight is very funny.'],
+    presentator: ['De presentator die elke avond om acht uur praat, is heel grappig.', 'The presenter who talks every evening at eight is very funny.', ['De presentator die elke avond om acht praat, is heel grappig.']],
     kijker: ['Zodra de uitzending begint, sturen de kijkers berichten.', 'As soon as the broadcast starts, the viewers send messages.'],
     luisteraar: ['Een luisteraar belde om een liedje te vragen.', 'A listener called to ask for a song.'],
     tijdschrift: ['Het tijdschrift dat oma leest, gaat over tuinen.', 'The magazine grandma reads is about gardens.'],

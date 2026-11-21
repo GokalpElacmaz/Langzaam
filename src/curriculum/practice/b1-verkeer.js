@@ -75,7 +75,7 @@ export default {
     tanken: ['Waar kunnen wij hier tanken?', 'Where can we fill up here?'],
     wegenwerken: ['Na de wegenwerken is de weg beter.', 'After the roadworks the road is better.'],
     kilometer: ['Hoeveel kilometer is het nog naar de zee?', 'How many kilometres is it still to the sea?'],
-    verkeersbord: ['Het verkeersbord zegt dat je hier niet sneller dan dertig mag rijden.', 'The road sign says that you may not drive faster than thirty here.'],
+    verkeersbord: ['Het verkeersbord zegt dat je hier niet sneller dan dertig mag rijden.', 'The road sign says that you may not drive faster than thirty here.', ['Het verkeersbord zegt dat je hier niet sneller mag rijden dan dertig.']],
   },
   finalRound: [
     { nl: 'Tom ___ de flitspaal niet gezien.', cue: 'hebben', en: 'Tom had not seen the speed camera.', answer: 'had' },

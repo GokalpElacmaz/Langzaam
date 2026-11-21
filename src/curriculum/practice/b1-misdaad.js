@@ -58,7 +58,7 @@ export default {
   thirdExamples: {
     misdaad: ['Na de misdaad werd de man gearresteerd.', 'After the crime the man was arrested.'],
     inbreker: ['De inbreker die de laptop had gestolen, werd gevonden.', 'The burglar who had stolen the laptop was found.'],
-    inbraak: ['Na de inbraak werd er een nieuw slot op de deur gezet.', 'After the break-in a new lock was put on the door.'],
+    inbraak: ['Na de inbraak werd er een nieuw slot op de deur gezet.', 'After the break-in a new lock was put on the door.', ['Na de inbraak werd een nieuw slot op de deur gezet.', 'Er werd na de inbraak een nieuw slot op de deur gezet.']],
     overval: ['Bij de overval werd niemand gewond.', 'Nobody was injured in the robbery.'],
     diefstal: ['De diefstal werd door een camera gefilmd.', 'The theft was filmed by a camera.'],
     rechter: ['De verdachte moet morgen voor de rechter komen.', 'The suspect has to appear before the judge tomorrow.'],

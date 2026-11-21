@@ -75,7 +75,7 @@ export default {
     gram: ['Doe vijftig gram suiker in het deeg.', 'Put fifty grams of sugar in the dough.'],
     liter: ['Voor de soep heb je twee liter water nodig.', 'For the soup you need two litres of water.'],
     snijplank: ['Waar is de snijplank? Ik wil een appel schillen.', 'Where is the chopping board? I want to peel an apple.'],
-    waterkoker: ['De waterkoker is kapot en nu maak ik thee in een pan.', 'The kettle is broken and now I am making tea in a pan.'],
+    waterkoker: ['De waterkoker is kapot en nu maak ik thee in een pan.', 'The kettle is broken and now I am making tea in a pan.', ['De waterkoker is kapot en ik maak nu thee in een pan.']],
   },
   finalRound: [
     { nl: '___ de appels met een klein mes!', cue: 'schillen', en: 'Peel the apples with a small knife!', answer: 'Schil' },

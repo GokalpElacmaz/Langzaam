@@ -61,7 +61,7 @@ export default {
     eiwit: ['Voor de taart moet het eiwit gemengd worden.', 'For the cake the egg white has to be mixed.'],
     vet: ['Hoeveel vet zit er in deze kaas?', 'How much fat is there in this cheese?'],
     calorie: ['Hoeveel calorieën zitten er in een pannenkoek?', 'How many calories are there in a pancake?'],
-    dieet: ['Nadat Tom een maand op dieet was geweest, voelde hij zich beter.', 'After Tom had been on a diet for a month, he felt better.'],
+    dieet: ['Nadat Tom een maand op dieet was geweest, voelde hij zich beter.', 'After Tom had been on a diet for a month, he felt better.', ['Nadat Tom een maand lang op dieet was geweest, voelde hij zich beter.']],
     vegetarisch: ['Het vegetarische restaurant is het beste van de stad.', 'The vegetarian restaurant is the best in town.'],
     biologisch: ['Is deze melk biologisch?', 'Is this milk organic?'],
     volkoren: ['In de winkel is het volkoren brood al op.', 'In the shop the wholemeal bread has already sold out.'],

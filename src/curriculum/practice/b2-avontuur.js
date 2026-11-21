@@ -63,7 +63,7 @@ export default {
     kameel: ['De kameel waarop Tom reed, was heel koppig.', 'The camel Tom rode was very stubborn.'],
     zandstorm: ['Toen de zandstorm kwam, bleven zij in de tent.', 'When the sandstorm came, they stayed in the tent.'],
     canyon: ['Tom liep twee dagen door de canyon.', 'Tom walked through the canyon for two days.'],
-    savanne: ['Hoewel het op de savanne warm was, droeg Tom een lange broek.', 'Although it was hot on the savannah, Tom wore long trousers.'],
+    savanne: ['Hoewel het op de savanne warm was, droeg Tom een lange broek.', 'Although it was hot on the savannah, Tom wore long trousers.', ['Hoewel het warm was op de savanne, droeg Tom een lange broek.']],
     vlot: ['Het vlot dat zij hadden gebouwd, ging snel kapot.', 'The raft they had built soon broke.'],
     kano: ['In de kano zaten twee backpackers.', 'Two backpackers sat in the canoe.'],
     kajak: ['Een kajak is sneller dan een kano.', 'A kayak is faster than a canoe.'],
@@ -78,7 +78,7 @@ export default {
     backpacker: ['Een backpacker die Tom in het hostel ontmoette, kwam uit Spanje.', 'A backpacker Tom met in the hostel came from Spain.'],
     gletsjer: ['Was ik maar op die gletsjer!', 'If only I were on that glacier!'],
     safari: ['Tijdens de safari zagen zij twintig olifanten.', 'During the safari they saw twenty elephants.'],
-    reisgids: ['In de reisgids die Tom las, staat dat het hostel goedkoop is.', 'The guidebook Tom read says that the hostel is cheap.'],
+    reisgids: ['In de reisgids die Tom las, staat dat het hostel goedkoop is.', 'The guidebook Tom read says that the hostel is cheap.', ['De reisgids die Tom las, zegt dat het hostel goedkoop is.']],
   },
   finalRound: [
     { nl: 'Tom ___ drie maanden in de woestijn.', cue: 'blijven', en: 'Tom stayed in the desert for three months.', answer: 'bleef' },

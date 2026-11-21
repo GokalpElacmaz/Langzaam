@@ -61,7 +61,7 @@ export default {
     kraag: ['Het hemd met de witte kraag is mooier dan het blauwe.', 'The shirt with the white collar is prettier than the blue one.'],
     knoop: ['Mijn jas heeft een nieuwe knoop nodig.', 'My coat needs a new button.'],
     rits: ['Mijn oude jas is warmer, maar de rits is kapot.', 'My old coat is warmer, but the zip is broken.'],
-    zak: ['Waar is mijn telefoon? Ik denk dat hij in mijn zak is.', 'Where is my phone? I think it is in my pocket.'],
+    zak: ['Waar is mijn telefoon? Ik denk dat hij in mijn zak is.', 'Where is my phone? I think it is in my pocket.', ['Waar is mijn telefoon? Ik denk dat hij in mijn zak zit.']],
     stof: ['De blauwe stof is mooier, maar de groene is goedkoper.', 'The blue fabric is prettier, but the green one is cheaper.'],
     katoen: ['In de zomer draagt Bram liever katoen dan wol.', 'In summer Bram prefers to wear cotton rather than wool.'],
     wol: ['Oma koopt groene wol, omdat zij een trui wil maken.', 'Grandma buys green wool, because she wants to make a sweater.'],

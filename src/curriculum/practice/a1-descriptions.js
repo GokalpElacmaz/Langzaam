@@ -61,7 +61,7 @@ export default {
     zwak: ['Lotte is ziek: zij is moe en zwak.', 'Lotte is ill: she is tired and weak.'],
     dik: ['In de winter draagt Noor een dikke trui en een warme sjaal.', 'In winter Noor wears a thick sweater and a warm scarf.'],
     dun: ['In de zomer draagt Bram een dun hemd.', 'In summer Bram wears a thin shirt.'],
-    breed: ['Bij het station is de straat breed en er is veel verkeer.', 'At the station the street is wide and there is a lot of traffic.'],
+    breed: ['Bij het station is de straat breed en er is veel verkeer.', 'At the station the street is wide and there is a lot of traffic.', ['Bij het station is de straat breed en is er veel verkeer.']],
     smal: ['Wij wonen in een oud huis in een smalle straat.', 'We live in an old house in a narrow street.'],
     zwaar: ['De doos is zwaar: er zijn twintig boeken in.', 'The box is heavy: there are twenty books in it.'],
     boos: ['Lotte is boos: haar fiets is kapot.', 'Lotte is angry: her bike is broken.'],

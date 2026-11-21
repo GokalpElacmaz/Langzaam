@@ -603,7 +603,7 @@ export default [
     items: [
       { en: 'What are you waiting for? — For the train to Brussels.', answer: 'Waar wacht jij op? Op de trein naar Brussel.', accept: ['Waar wacht je op? Op de trein naar Brussel.', 'Waarop wacht jij? Op de trein naar Brussel.', 'Waarop wacht je? Op de trein naar Brussel.'] },
       { en: 'Who are you thinking about? — About my sister in Ghent.', answer: 'Aan wie denk jij? Aan mijn zus in Gent.', accept: ['Aan wie denk je? Aan mijn zus in Gent.'] },
-      { en: 'Tom has taken care of the patients all night, and now he is tired.', answer: 'Tom heeft de hele nacht voor de patiënten gezorgd, en nu is hij moe.' },
+      { en: 'Tom has taken care of the patients all night, and now he is tired.', answer: 'Tom heeft de hele nacht voor de patiënten gezorgd, en nu is hij moe.', accept: ['Tom heeft de hele nacht voor de patiënten gezorgd, en hij is nu moe.', 'De hele nacht heeft Tom voor de patiënten gezorgd, en nu is hij moe.', 'De hele nacht heeft Tom voor de patiënten gezorgd, en hij is nu moe.'] },
       { en: 'I love you, and I am proud of you.', answer: 'Ik hou van jou, en ik ben trots op jou.', accept: ['Ik houd van jou, en ik ben trots op jou.', 'Ik hou van je, en ik ben trots op je.', 'Ik houd van je, en ik ben trots op je.'] },
       { en: 'The concert? I’m looking forward to it, but Bram doesn’t feel like it.', answer: 'Het concert? Ik heb er zin in, maar Bram heeft er geen zin in.' },
       { en: 'Lotte is interested in languages, and she likes talking about them.', answer: 'Lotte interesseert zich voor talen, en zij praat er graag over.', accept: ['Lotte interesseert zich voor talen, en ze praat er graag over.'] },
