@@ -1,20 +1,28 @@
 import Illustration from './Illustration.jsx';
-import React, { useEffect, useLayoutEffect, useState } from 'react';
-import { ArrowRight, ArrowLeft, BookOpen, Leaf, RotateCcw, Library, Map, Settings, Check, LockKeyhole, ChevronRight, Volume2, Sprout, Menu, X, Download, Search, Headphones, Clock3, NotebookPen, Mic } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowRight, ArrowLeft, BookOpen, Leaf, RotateCcw, Library, Map, Settings, Check, LockKeyhole, ChevronRight, Volume2, Sprout, Menu, X, Download, Upload, Search, Headphones, Clock3, NotebookPen, Mic } from 'lucide-react';
 import { lessons, publishedLessons, volumeCoverage, volumes, levelCoverage, vocabularyGoal, words, wordById } from './content.js';
 import { createInitialState, getDueWords, recordEncounter, isLessonUnlocked, collectedForms } from './learning.js';
-import { loadState, saveState, loadPreferences, savePreferences } from './storage.js';
+import { loadProgress, saveProgress, makeBackup, readBackup, loadPreferences, savePreferences } from './storage.js';
+import { loadDisputes, replaceDisputes } from './disputes.js';
 import { AudioProvider, AudioButton, useAudio } from './audio.jsx';
 import Lesson from './Lesson.jsx';
 import Review from './Review.jsx';
 import { Notebook } from './Studio.jsx';
 
 export default function App() {
-  const [state, setState] = useState(loadState);
+  // Progress is read from the browser's database, which answers a moment after the page opens.
+  const [state, setState] = useState(null);
   const [preferences, setPreferences] = useState(loadPreferences);
   const [storageError, setStorageError] = useState(false);
-  useLayoutEffect(() => { setStorageError(!saveState(state)); }, [state]);
+  const current = useRef(null);
+  current.current = state;
+  useEffect(() => { loadProgress().then(setState); }, []);
+  useEffect(() => { if (state) saveProgress(state, (saved) => setStorageError(!saved)); }, [state]);
   useEffect(() => { savePreferences(preferences); }, [preferences]);
+  // For the browser tests and for a look in the console: the progress as it is now.
+  useEffect(() => { globalThis.langzaamProgress = { get: () => current.current }; return () => { delete globalThis.langzaamProgress; }; }, []);
+  if (!state) return <div className="app-loading" aria-busy="true" />;
   return <AudioProvider slow={preferences.slow}><Shell {...{ state, setState, preferences, setPreferences, storageError }} /></AudioProvider>;
 }
 function Shell({ state, setState, preferences, setPreferences, storageError }) {
@@ -101,6 +109,30 @@ function SettingsPanel({ preferences, setPreferences, state, setState, close }) 
     };
     document.addEventListener('keydown', onKey); return () => { document.removeEventListener('keydown', onKey); previous?.focus(); };
   }, []);
-  function download() { const url = URL.createObjectURL(new Blob([JSON.stringify({ progress: state, preferences }, null, 2)], { type: 'application/json' })); const a = document.createElement('a'); a.href = url; a.download = 'langzaam-progress.json'; a.click(); URL.revokeObjectURL(url); }
-  return <div className="modal-backdrop" onClick={close}><section className="settings-panel" id="settings-dialog" tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="settings-title" onClick={e => e.stopPropagation()}><div className="modal-heading"><h2 id="settings-title">Make yourself at home.</h2><button className="icon-button" onClick={close} aria-label="Close settings"><X size={21} /></button></div><p>A few small things to make reading yours.</p><label className="setting-row"><span><strong>Slower audio</strong><small>A gentler speaking pace.</small></span><input type="checkbox" checked={preferences.slow} onChange={e => setPreferences(p => ({ ...p, slow: e.target.checked }))} /></label><label className="setting-row"><span><strong>English underneath</strong><small>Show translations on reading pages.</small></span><input type="checkbox" checked={preferences.translations} onChange={e => setPreferences(p => ({ ...p, translations: e.target.checked }))} /></label><div className="settings-audio"><Volume2 size={18} /><p>Ellen (Belgian Dutch) and Xander (Netherlands Dutch)<br /><small>Two synthetic voices, each with normal and slow recordings. In dialogues every character keeps one voice.</small></p></div><p className="settings-local">Your place and practice history are stored in this browser. They do not sync across devices.</p><button className="secondary-button full-width" onClick={download}><Download size={17} /> Download my progress</button>{reset ? <div className="reset-confirm"><p>Clear all your progress on this device?</p><button onClick={() => { setState(createInitialState()); setReset(false); close(); location.hash = 'book'; }}>Yes, start again</button><button onClick={() => setReset(false)}>Keep my progress</button></div> : <button className="reset-link" onClick={() => setReset(true)}>Start this book again</button>}</section></div>;
+  const [backup, setBackup] = useState(null);
+  const [restoreError, setRestoreError] = useState('');
+  const picker = useRef(null);
+  function download() {
+    const url = URL.createObjectURL(new Blob([makeBackup(state, preferences, loadDisputes())], { type: 'application/json' }));
+    const a = document.createElement('a'); a.href = url; a.download = `langzaam-progress-${new Date().toISOString().slice(0, 10)}.json`; a.click(); URL.revokeObjectURL(url);
+    setPreferences(p => ({ ...p, lastBackupAt: Date.now() }));
+  }
+  /** Read the chosen file and show what is in it; nothing changes until the learner confirms. */
+  async function choose(event) {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+    setReset(false);
+    try { setBackup(readBackup(await file.text())); setRestoreError(''); }
+    catch (error) { setBackup(null); setRestoreError(error.message); }
+  }
+  function restore() {
+    setState(backup.progress);
+    if (backup.preferences) setPreferences(p => ({ ...p, ...backup.preferences }));
+    if (backup.disputes) replaceDisputes(backup.disputes);
+    setBackup(null); close(); location.hash = 'book';
+  }
+  const lessonsDone = (progress) => progress.completedLessons.length;
+  const wordsMet = (progress) => Object.keys(progress.words).length;
+  return <div className="modal-backdrop" onClick={close}><section className="settings-panel" id="settings-dialog" tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="settings-title" onClick={e => e.stopPropagation()}><div className="modal-heading"><h2 id="settings-title">Make yourself at home.</h2><button className="icon-button" onClick={close} aria-label="Close settings"><X size={21} /></button></div><p>A few small things to make reading yours.</p><label className="setting-row"><span><strong>Slower audio</strong><small>A gentler speaking pace.</small></span><input type="checkbox" checked={preferences.slow} onChange={e => setPreferences(p => ({ ...p, slow: e.target.checked }))} /></label><label className="setting-row"><span><strong>English underneath</strong><small>Show translations on reading pages.</small></span><input type="checkbox" checked={preferences.translations} onChange={e => setPreferences(p => ({ ...p, translations: e.target.checked }))} /></label><div className="settings-audio"><Volume2 size={18} /><p>Ellen (Belgian Dutch) and Xander (Netherlands Dutch)<br /><small>Two synthetic voices, each with normal and slow recordings. In dialogues every character keeps one voice.</small></p></div><p className="settings-local">Your place and practice history are stored in this browser. They do not sync across devices, and a browser can clear them: keep a backup file. {preferences.lastBackupAt ? `Last backup: ${new Date(preferences.lastBackupAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.` : 'No backup made yet.'}</p><button className="secondary-button full-width" onClick={download}><Download size={17} /> Download my progress</button><button className="secondary-button full-width" onClick={() => picker.current.click()}><Upload size={17} /> Restore from a backup file</button><input ref={picker} type="file" accept="application/json,.json" hidden aria-label="Backup file" onChange={choose} />{restoreError && <p className="restore-error" role="alert">{restoreError}</p>}{backup && <div className="reset-confirm" role="alertdialog" aria-label="Restore this backup"><p>This backup{backup.savedAt ? ` of ${new Date(backup.savedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}` : ''} has {lessonsDone(backup.progress)} finished {lessonsDone(backup.progress) === 1 ? 'lesson' : 'lessons'} and {wordsMet(backup.progress)} words. It replaces what is in this browser now: {lessonsDone(state)} finished {lessonsDone(state) === 1 ? 'lesson' : 'lessons'} and {wordsMet(state)} words. Recordings and texts in your notebook are not part of a backup and stay as they are.</p><button onClick={restore}>Yes, restore it</button><button onClick={() => setBackup(null)}>Keep what I have</button></div>}{reset ? <div className="reset-confirm"><p>Clear all your progress on this device?</p><button onClick={() => { setState(createInitialState()); setReset(false); close(); location.hash = 'book'; }}>Yes, start again</button><button onClick={() => setReset(false)}>Keep my progress</button></div> : <button className="reset-link" onClick={() => setReset(true)}>Start this book again</button>}</section></div>;
 }

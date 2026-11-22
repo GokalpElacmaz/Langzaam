@@ -30,6 +30,9 @@ export function addDispute(entry) {
   save([{ id: `${Date.now()}-${list.length}`, createdAt: Date.now(), ...entry }, ...list]);
 }
 
+/** Put back the list from a backup file. */
+export function replaceDisputes(list) { save(Array.isArray(list) ? list : []); }
+
 export function removeDispute(id) { save(loadDisputes().filter((entry) => entry.id !== id)); }
 
 export function isDisputed(expected, given) {

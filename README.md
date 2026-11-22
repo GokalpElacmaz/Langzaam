@@ -106,7 +106,11 @@ not repeat the target elsewhere. English translation cues and grammar base-form 
 
 All published lessons are unlocked, preserving the user's chosen access setting; drafts remain unavailable.
 Adding practice lessons preserves existing lesson and page IDs and saved progress.
-Progress is saved in this browser's `localStorage` (`langzaam-v2`). There is no account or sync.
+Progress is saved in this browser's IndexedDB (`langzaam-progress`); a copy that an older version left in
+`localStorage` (`langzaam-v2`) is moved over the first time the app opens, and `localStorage` remains the fallback
+where IndexedDB is not available. There is no account or sync. Settings has **Download my progress** (progress,
+preferences and the answers you marked as correct, as one JSON file) and **Restore from a backup file**, which shows
+what the file holds and asks before it replaces anything. Notebook recordings are not part of a backup.
 Every answer records an encounter for each word in it. For example, “woont” counts for *wonen*.
 Correct first attempts schedule a word for 10 minutes, then 1, 3, 7 and 14 days later. A mistake makes the words
 that were wrong due again straight away: in a typed sentence those are the words missing from the answer, not every

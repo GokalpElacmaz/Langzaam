@@ -107,8 +107,10 @@ test('every later lesson renders and can be solved', async ({ page }) => {
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
   // Mark earlier lessons complete so each lesson unlocks.
+  await page.waitForFunction(() => window.langzaamProgress?.get());
   await page.evaluate(ids => {
-    const state = JSON.parse(localStorage.getItem('langzaam-v2') || 'null') || { version: 2, words: {}, completedSteps: {}, completedLessons: [], processedEvents: {} };
+    // Progress lives in IndexedDB; a state written to localStorage is taken over at the next load.
+    const state = structuredClone(window.langzaamProgress.get());
     state.completedLessons = ids;
     localStorage.setItem('langzaam-v2', JSON.stringify(state));
   }, lessons.slice(0, -1).map(l => l.id));
@@ -342,8 +344,9 @@ for (const width of [375, 1440]) {
     await page.goto('/');
     for (const lesson of publishedLessons.filter(lesson => lesson.track === 'practice')) {
       const challenges = lesson.steps.slice(-3, -1);
+      await page.waitForFunction(() => window.langzaamProgress?.get());
       await page.evaluate(({ id, first }) => {
-        const state = JSON.parse(localStorage.getItem('langzaam-v2'));
+        const state = structuredClone(window.langzaamProgress.get());
         state.positionStepIds = { ...state.positionStepIds, [id]: first };
         localStorage.setItem('langzaam-v2', JSON.stringify(state));
       }, { id: lesson.id, first: challenges[0].id });

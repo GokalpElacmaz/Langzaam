@@ -88,7 +88,8 @@ export function recordEncounter(state, wordIds, correct = null, now = Date.now()
   return {
     ...state,
     words: nextWords,
-    processedEvents: eventId ? { ...state.processedEvents, [eventId]: true } : state.processedEvents,
+    // A mistake or a review attempt has a timestamp in its id and cannot come twice: it is not kept.
+    processedEvents: eventId && !/^(?:missed|review):/u.test(eventId) ? { ...state.processedEvents, [eventId]: true } : state.processedEvents,
   };
 }
 
