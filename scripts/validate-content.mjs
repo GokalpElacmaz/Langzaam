@@ -19,6 +19,7 @@ import { grammarPoints, lessonPlan, words as plannedWords } from '../src/curricu
 import { allowedForms, images, lessons, stepTexts, wordsIn } from '../src/content.js';
 import { tokenize } from '../src/curriculum/text.js';
 import { practiceModules } from '../src/curriculum/practice/index.js';
+import { everydayEntries } from '../src/curriculum/everyday/index.js';
 
 export const RULES = {
   targetsPerLesson: 10,
@@ -157,6 +158,24 @@ lessons.forEach((lesson, index) => {
   for (const id of practice ? [] : earlier) {
     const needed = previous.has(id) ? RULES.minPreviousTargetUses : distant(introducedAt('targets', id)) ? RULES.minDistantTargetUses : RULES.minEarlierTargetUses;
     if ((uses[id] || 0) < needed) fail(lesson.id, `earlier target “${id}” is recycled ${uses[id] || 0}×; needs ${needed}`);
+  }
+  // Everyday words: three examples that each use the word, and no form that already belongs to another word.
+  for (const entry of everydayEntries[lesson.id] || []) {
+    const at = `${lesson.id} everyday “${entry.id}”`;
+    if (!entry.english) fail(at, 'needs an English meaning');
+    if (entry.examples?.length !== 3) { fail(at, 'needs exactly three examples [nl, en]'); continue; }
+    entry.examples.forEach(([nl, en], n) => {
+      if (!nl || !en) fail(at, `example ${n + 1} needs Dutch and English`);
+      else if (!wordsIn(nl).includes(entry.id)) fail(at, `example ${n + 1} “${nl}” does not use a listed form of the word`);
+    });
+    if (new Set(entry.examples.map(([nl]) => nl)).size !== 3) fail(at, 'the three examples must be different sentences');
+    // A clash keeps the entry out of the course (plan.js), so it is not among the planned words then.
+    const mine = plannedWords.find((word) => word.id === entry.id && word.kind === 'extra' && lesson.vocabulary.includes(entry.id) && word.english === entry.english);
+    for (const form of new Set([entry.id, entry.dutch || entry.id, ...(entry.forms || [])])) {
+      const owner = plannedWords.find((word) => word !== mine && [word.id, word.dutch, ...(word.forms || []), ...Object.values(word.laterForms || {}).flat()].some((other) => other.toLowerCase() === String(form).toLowerCase()));
+      if (owner) fail(at, `“${form}” already belongs to the course word “${owner.id}” (${owner.english}); choose another word or leave the form out`);
+    }
+    if (!mine) continue;
   }
   for (const id of lesson.vocabulary) if ((uses[id] || 0) < RULES.minOwnExtraUses) fail(lesson.id, `extra word “${id}” is used ${uses[id] || 0}× in spoken Dutch; needs ${RULES.minOwnExtraUses}`);
   for (const id of lesson.grammar) if ((grammarSteps[id] || 0) < RULES.minOwnGrammarSteps) fail(lesson.id, `grammar “${id}” is practised on ${grammarSteps[id] || 0} pages; needs ${RULES.minOwnGrammarSteps}`);

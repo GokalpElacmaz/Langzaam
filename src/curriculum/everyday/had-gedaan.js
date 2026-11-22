@@ -1,0 +1,80 @@
+// Everyday words folded into core lesson “had-gedaan”. See docs/agent-briefs/everyday-author.md.
+export default [
+  { id: 'zomaar', english: 'just like that; for no reason',
+    examples: [
+      ['Hij ging zomaar weg.', 'He left just like that.'],
+      ['Dat zeg ik niet zomaar.', 'I am not saying that for no reason.'],
+      ['Iemand had zomaar mijn fiets genomen.', 'Someone had taken my bike just like that.'],
+    ] },
+  { id: 'ineens', english: 'all at once; suddenly (also: opeens)', forms: ['opeens'],
+    examples: [
+      ['Ineens was hij weg.', 'All at once he was gone.'],
+      ['Ineens begon het te regenen.', 'All at once it started to rain.'],
+      ['Ineens zag Bram dat hij zijn portemonnee verloren had.', 'All at once Bram saw that he had lost his wallet.',
+        ['Opeens zag Bram dat hij zijn portemonnee verloren had.', 'Plotseling zag Bram dat hij zijn portemonnee verloren had.']],
+    ] },
+  { id: 'eenmaal', english: 'once (as soon as something has happened)',
+    examples: [
+      ['Eenmaal thuis ging hij meteen slapen.', 'Once home, he went to sleep immediately.'],
+      ['Als je eenmaal begint, stop je niet meer.', 'Once you start, you do not stop any more.'],
+      ['Toen Bram eenmaal in de trein zat, zag hij dat hij zijn tas vergeten was.', 'Once Bram was on the train, he saw that he had forgotten his bag.',
+        ['Toen Bram eenmaal in de trein zat, zag hij dat hij zijn tas vergeten had.']],
+    ] },
+  { id: 'alweer', english: 'again (already; yet again)',
+    examples: [
+      ['Het regent alweer.', 'It is raining again.'],
+      ['Is het alweer maandag?', 'Is it Monday again already?'],
+      ['Bram had zich alweer verslapen, en de bus was al weg.', 'Bram had overslept yet again, and the bus was already gone.',
+        ['Bram had zich weer verslapen, en de bus was al weg.']],
+    ] },
+  { id: 'nogmaals', english: 'once again; once more',
+    examples: [
+      ['Nogmaals bedankt!', 'Thanks once again!'],
+      ['Nogmaals sorry voor gisteren.', 'Sorry once again about yesterday.'],
+      ['De vrouw had Bram nogmaals gebeld, maar hij had zijn telefoon niet bij zich.', 'The woman had called Bram once again, but he did not have his phone with him.'],
+    ] },
+  { id: 'sindsdien', english: 'since then; ever since',
+    examples: [
+      ['Sindsdien woont hij in Leuven.', 'Since then he has lived in Leuven.'],
+      ['Ik heb haar sindsdien niet meer gezien.', 'I have not seen her since then.'],
+      ['Jonas was in maart verhuisd, en sindsdien had niemand hem nog gezien.', 'Jonas had moved in March, and since then no one had seen him.',
+        ['Jonas was in maart verhuisd, en sindsdien had niemand hem meer gezien.', 'Jonas was in maart verhuisd, en sindsdien had niemand hem gezien.']],
+    ] },
+  { id: 'ondertussen', english: 'meanwhile; in the meantime',
+    examples: [
+      ['Ondertussen kookt Lotte.', 'Meanwhile Lotte is cooking.'],
+      ['Wacht hier. Ik haal ondertussen de auto.', 'Wait here. In the meantime I will get the car.'],
+      ['Bram zocht zijn portemonnee; ondertussen was de trein al vertrokken.', 'Bram was looking for his wallet; meanwhile the train had already left.'],
+    ] },
+  { id: 'weleens', english: 'ever (at some time); now and then',
+    examples: [
+      ['Ben je weleens in Gent geweest?', 'Have you ever been to Ghent?'],
+      ['Dat gebeurt weleens.', 'That happens now and then.'],
+      ['Lotte vroeg of Bram zijn sleutels weleens verloren had.', 'Lotte asked whether Bram had ever lost his keys.'],
+    ] },
+  { id: 'voorgoed', english: 'for good; for ever',
+    examples: [
+      ['Hij is voorgoed weg.', 'He is gone for good.'],
+      ['Zij blijft voorgoed in Leuven.', 'She is staying in Leuven for good.'],
+      ['Toen Tom na een jaar terug in Leuven was, waren zijn buren voorgoed vertrokken.', 'When Tom was back in Leuven after a year, his neighbours had left for good.'],
+    ] },
+  { id: 'tegenwoordig', english: 'nowadays; these days',
+    examples: [
+      ['Tegenwoordig heeft iedereen een telefoon.', 'Nowadays everyone has a phone.'],
+      ['Waar woon je tegenwoordig?', 'Where do you live these days?'],
+      ['Tegenwoordig schrijft bijna niemand nog een brief; iedereen stuurt een mail.', 'Nowadays almost no one writes a letter any more; everyone sends an e-mail.',
+        ['Tegenwoordig schrijft bijna niemand meer een brief; iedereen stuurt een mail.']],
+    ] },
+  { id: 'zover', english: 'at that point (ben je zover?: are you ready? · het is zover: the time has come)',
+    examples: [
+      ['Ben je zover?', 'Are you ready?'],
+      ['Het is eindelijk zover: morgen vertrekken wij.', 'The time has finally come: we leave tomorrow.'],
+      ['Toen het eindelijk zover was, had Bram zijn ticket verloren.', 'When the time had finally come, Bram had lost his ticket.'],
+    ] },
+  { id: 'onlangs', english: 'recently; not long ago',
+    examples: [
+      ['Ik heb hem onlangs gezien.', 'I saw him recently.'],
+      ['Onlangs was ik in Gent.', 'I was in Ghent recently.'],
+      ['Emma vertelde dat zij onlangs haar baan verloren had.', 'Emma said that she had recently lost her job.'],
+    ] },
+];

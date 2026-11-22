@@ -11,6 +11,7 @@
  */
 
 import vocabulary from './vocabulary/index.js';
+import { everydayEntries } from './everyday/index.js';
 import { practiceModules } from './practice/index.js';
 import { expandCurriculum } from './practice/integrate.js';
 import { studioLessons } from './studio.js';
@@ -1055,8 +1056,22 @@ const coreWords = [
  * unlike targets, they are not recycled by rule. A vocabulary file can also unlock new forms of older
  * words from its lesson on (`forms: { huis: ['huisje'] }`).
  */
-for (const lesson of coreLessonPlan) lesson.vocabulary = (vocabulary[lesson.id]?.words || []).map((word) => word.id);
-const extraWords = coreLessonPlan.flatMap((lesson) => (vocabulary[lesson.id]?.words || []).map((word) => ({ ...word, kind: 'extra' })));
+// Everyday words (src/curriculum/everyday/<lesson-id>.js) are extra vocabulary too: frequent words no topic brought in.
+// An entry whose id or form already belongs to another word is left out here, so a mistake in one file cannot
+// break the course; the validator reports it.
+const formsOf = (word) => [word.dutch || word.id, ...(word.forms || []), ...Object.values(word.laterForms || {}).flat()].map((form) => form.toLowerCase());
+const taken = new Set([...coreWords, ...Object.values(vocabulary).flatMap((file) => file.words || []), ...practiceModules.flatMap((module) => module.entries.map((entry) => entry.word))]
+  .flatMap((word) => [word.id.toLowerCase(), ...formsOf(word)]));
+/** The everyday words of each core lesson that are free to use: { [lessonId]: [entry] }. */
+export const everyday = Object.fromEntries(Object.entries(everydayEntries).map(([lessonId, entries]) => [lessonId, entries.filter((entry) => {
+  const own = [String(entry.id).toLowerCase(), ...formsOf(entry)];
+  if (!entry.id || own.some((form) => taken.has(form))) return false;
+  own.forEach((form) => taken.add(form));
+  return true;
+})]));
+const extrasOf = (lesson) => [...(vocabulary[lesson.id]?.words || []), ...(everyday[lesson.id] || []).map(({ examples, ...word }) => ({ dutch: word.id, ...word }))];
+for (const lesson of coreLessonPlan) lesson.vocabulary = extrasOf(lesson).map((word) => word.id);
+const extraWords = coreLessonPlan.flatMap((lesson) => extrasOf(lesson).map((word) => ({ ...word, kind: 'extra' })));
 const baseWords = [...coreWords, ...extraWords].map((word) => {
   const added = coreLessonPlan.filter((lesson) => vocabulary[lesson.id]?.forms?.[word.id]);
   if (!added.length) return word;

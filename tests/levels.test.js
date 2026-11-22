@@ -23,7 +23,7 @@ test('level goals are cumulative and published coverage excludes drafts and repe
     assert.equal(coverage.lessons, atLevel.length);
     assert.equal(coverage.remaining, Math.max(0, coverage.minWords - seen.size));
   }
-  assert.equal(levelCoverage[0].cumulative, 510);
+  assert.equal(levelCoverage[0].cumulative, 582); // 510 topic words and 72 everyday words
   assert.ok(levelCoverage[1].cumulative >= 1000, 'A2 reaches its minimum cumulative goal');
   // B1 and B2 have reached their minimums; B2 grammar lessons (31–42) are published in order between the practice.
   assert.ok(levelCoverage[2].cumulative >= 2000, 'B1 reaches its minimum cumulative goal');

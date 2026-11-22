@@ -1,0 +1,83 @@
+// Everyday words folded into core lesson “college”. See docs/agent-briefs/everyday-author.md.
+export default [
+  { id: 'technologie', article: 'de', english: 'technology', forms: ['technologieën'],
+    examples: [
+      ['De technologie verandert snel.', 'Technology changes fast.'],
+      ['Jonas weet veel van technologie.', 'Jonas knows a lot about technology.'],
+      ['Het maken van notities gaat sneller met de nieuwe technologie.', 'Taking notes goes faster with the new technology.',
+        ['Met de nieuwe technologie gaat het maken van notities sneller.', 'Notities maken gaat sneller met de nieuwe technologie.']],
+    ] },
+  { id: 'effect', article: 'het', english: 'effect', forms: ['effecten'],
+    examples: [
+      ['Het effect is groot.', 'The effect is big.'],
+      ['Dat medicijn heeft geen effect.', 'That medicine has no effect.'],
+      ['Het sluiten van de bibliotheek had een groot effect op de studenten.', 'The closing of the library had a big effect on the students.'],
+    ] },
+  { id: 'middel', article: 'het', english: 'remedy; means (a way to do something)', forms: ['middelen'],
+    examples: [
+      ['Is er een middel tegen hoofdpijn?', 'Is there a remedy for a headache?'],
+      ['Een taal is een middel om elkaar te begrijpen.', 'A language is a means of understanding each other.'],
+      ['Het maken van een samenvatting is een goed middel om de theorie te begrijpen.', 'Making a summary is a good means of understanding the theory.',
+        ['Een samenvatting maken is een goed middel om de theorie te begrijpen.']],
+    ] },
+  { id: 'optie', article: 'de', english: 'option', forms: ['opties'],
+    examples: [
+      ['Dat is een goede optie.', 'That is a good option.'],
+      ['De tweede optie is goedkoper.', 'The second option is cheaper.'],
+      ['Het huren van een kamer bij ouderen is voor veel jongeren een interessante optie.', 'Renting a room from older people is an interesting option for many young people.',
+        ['Het huren van een kamer bij ouderen is een interessante optie voor veel jongeren.', 'Voor veel jongeren is het huren van een kamer bij ouderen een interessante optie.']],
+    ] },
+  { id: 'organisatie', article: 'de', english: 'organisation', forms: ['organisaties'],
+    examples: [
+      ['Emma werkt voor een grote organisatie.', 'Emma works for a big organisation.'],
+      ['De organisatie zoekt nieuwe mensen.', 'The organisation is looking for new people.'],
+      ['Deze sociale organisatie helpt jongeren bij het zoeken naar een goedkoop kot.', 'This social organisation helps young people with looking for a cheap student room.',
+        ['Deze sociale organisatie helpt jongeren bij het zoeken van een goedkoop kot.']],
+    ] },
+  { id: 'houding', article: 'de', english: 'attitude', forms: ['houdingen'],
+    examples: [
+      ['Haar houding is veranderd.', 'Her attitude has changed.'],
+      ['Ik begrijp zijn houding niet.', 'I do not understand his attitude.'],
+      ['De professor is niet blij met de houding van de slapende student achteraan.', 'The professor is not happy with the attitude of the sleeping student at the back.'],
+    ] },
+  { id: 'zekerheid', article: 'de', english: 'certainty; security (of a job, an income)', forms: ['zekerheden'],
+    examples: [
+      ['Ik wil zekerheid.', 'I want certainty.'],
+      ['Niemand weet het met zekerheid.', 'No one knows it with certainty.'],
+      ['Voor veel jongeren is de zekerheid van een vaste baan belangrijker dan een hoog loon.', 'For many young people the security of a permanent job is more important than a high salary.',
+        ['De zekerheid van een vaste baan is voor veel jongeren belangrijker dan een hoog loon.']],
+    ] },
+  { id: 'aanwezig', english: 'present (there, not absent)', forms: ['aanwezige'],
+    examples: [
+      ['Is iedereen aanwezig?', 'Is everyone present?'],
+      ['De professor is vandaag niet aanwezig.', 'The professor is not present today.'],
+      ['Alle aanwezige studenten kregen na het college een uitgebreide samenvatting.', 'All the students present got a detailed summary after the lecture.',
+        ['Na het college kregen alle aanwezige studenten een uitgebreide samenvatting.']],
+    ] },
+  { id: 'bewust', english: 'aware; deliberate(ly)', forms: ['bewuste'],
+    examples: [
+      ['Ik ben me daarvan bewust.', 'I am aware of that.'],
+      ['Lotte gaat bewust vooraan zitten.', 'Lotte deliberately sits down at the front.'],
+      ['De professor is zich ervan bewust dat niet alle studenten aandachtig luisteren.', 'The professor is aware that not all students listen attentively.'],
+    ] },
+  { id: 'huidig', english: 'current (of this moment)', forms: ['huidige'],
+    examples: [
+      ['De huidige huur is te hoog.', 'The current rent is too high.'],
+      ['Mijn huidige kot is klein.', 'My current student room is small.'],
+      ['De professor zei dat de huidige prijzen veel hoger zijn dan die van twintig jaar geleden.', 'The professor said that the current prices are much higher than those of twenty years ago.'],
+    ] },
+  { id: 'medisch', english: 'medical', forms: ['medische'],
+    examples: [
+      ['Noor heeft medische hulp nodig.', 'Noor needs medical help.'],
+      ['Jonas heeft een medisch probleem.', 'Jonas has a medical problem.'],
+      ['Tijdens het college sprak de professor over de sociale en medische problemen van ouderen.', 'During the lecture the professor spoke about the social and medical problems of older people.',
+        ['De professor sprak tijdens het college over de sociale en medische problemen van ouderen.']],
+    ] },
+  { id: 'menselijk', english: 'human (adjective)', forms: ['menselijke'],
+    examples: [
+      ['Dat is menselijk.', 'That is only human.'],
+      ['Fouten maken is menselijk.', 'Making mistakes is human.'],
+      ['Volgens de professor zijn de meeste ongelukken het gevolg van menselijke fouten.', 'According to the professor most accidents are the consequence of human mistakes.',
+        ['De meeste ongelukken zijn volgens de professor het gevolg van menselijke fouten.']],
+    ] },
+];

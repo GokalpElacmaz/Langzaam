@@ -16,6 +16,7 @@ import { buildPracticeLesson } from './curriculum/practice/build-lesson.js';
 import { addCoreFinalChallenges } from './curriculum/final-challenges.js';
 import { splitDrillPages } from './curriculum/drill-pages.js';
 import { addFlemishPages, flemishPages } from './curriculum/flemish.js';
+import { addEverydayPages } from './curriculum/everyday.js';
 import { addPilotPages } from './curriculum/pilot.js';
 import { buildStudioPages, studioMinutes } from './curriculum/studio.js';
 import lesson1 from './curriculum/lessons/01-wat-is-dit.js';
@@ -165,7 +166,7 @@ export const lessons = lessonPlan.map((plan, lessonIndex) => {
   const studio = plan.track === 'studio';
   const sounds = plan.track === 'sounds';
   const pages = studio ? buildStudioPages(plan) : sounds ? plan.pages
-    : addPilotPages(module ? buildPracticeLesson(module, plan.reviewWordIds.map((id) => wordById[id])) : addFlemishPages(addCoreFinalChallenges(authored[plan.id] || [], plan), plan.id), plan.id);
+    : addPilotPages(module ? buildPracticeLesson(module, plan.reviewWordIds.map((id) => wordById[id])) : addFlemishPages(addEverydayPages(addCoreFinalChallenges(authored[plan.id] || [], plan), plan.id), plan.id), plan.id);
   const steps = splitDrillPages(pages, plan.id).map((step) => {
     const texts = stepTexts(step);
     return { ...step, wordIds: wordsIn(...texts.spoken, ...texts.checked) };

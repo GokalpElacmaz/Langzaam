@@ -1,3 +1,85 @@
 // Lesson 250 · B2 · b2-logica — Als dit, dan dat
-// Reading part not written yet.
-export default null;
+// Reading part: Sanne's summary of her logic tutoring for Friday's maths test, with Bram's comments and one
+// deliberate error in her reasoning to find (Flemish setting, Leuven).
+export default {
+  reading: {
+    type: 'reading', title: 'Samenvatting: logica voor de toets',
+    instruction: 'Before her maths test Sanne writes a summary of what Bram taught her about logic in their tutoring in Leuven, with her own exercises at the end; Bram adds his comments. Read it one section at a time and answer the questions in Dutch: choose where there are buttons, type a full sentence where there is a box. Check the reasoning as you go: one conclusion in it is wrong, and Sanne’s own rule shows why.',
+    paragraphs: [
+      {
+        nl: 'Samenvatting van Sanne voor de toets wiskunde van vrijdag, met opmerkingen van Bram. Bram geeft mij elke woensdag bijles in Leuven. Deze week ging het over logica. Logica gaat niet over getallen of vormen, maar over redeneringen: wanneer kan je een bewering echt afleiden uit een andere? Bram zegt dat de wiskunde begint bij axioma’s: regels die je aanneemt zonder bewijs. Alles wat daarna komt, moet je aantonen. In deze samenvatting staat wat ik geleerd heb, met een voorbeeld bij elk deel.',
+        en: 'Summary by Sanne for Friday’s maths test, with comments by Bram. Bram tutors me every Wednesday in Leuven. This week it was about logic. Logic is not about numbers or shapes, but about reasoning: when can you really derive one claim from another? Bram says that mathematics begins with axioms: rules that you accept without proof. Everything that comes after that, you have to prove. In this summary is what I have learned, with an example for each part.',
+      },
+      {
+        nl: 'Deel één: beweringen en tegenvoorbeelden. Een bewering is een zin die waar of niet waar is. Elk priemgetal is oneven: dat is een bewering. Om te laten zien dat die bewering niet waar is, heb je maar één tegenvoorbeeld nodig. Hier is dat het getal 2: het is een priemgetal, maar het is even. Maar met voorbeelden kan je nooit aantonen dat een bewering voor alle getallen waar is. Ook als ze voor de eerste duizend getallen klopt, kan ze voor het volgende getal fout zijn.',
+        en: 'Part one: claims and counterexamples. A claim is a sentence that is true or not true. Every prime number is odd: that is a claim. To show that this claim is not true, you need only one counterexample. Here that is the number 2: it is a prime number, but it is even. But with examples you can never prove that a claim is true for all numbers. Even if it holds for the first thousand numbers, it can be wrong for the next number.',
+      },
+      {
+        nl: 'Deel twee: verzamelingen. Een verzameling is een groep dingen, bijvoorbeeld getallen. Bram tekende twee cirkels: de verzameling van de even getallen en de verzameling van de priemgetallen. De doorsnede is het deel waar de twee cirkels over elkaar liggen: daar zitten de even getallen die ook een priemgetal zijn. In die doorsnede zit maar één getal, het getal 2. De unie is de verzameling van alle getallen die in minstens één van de twee cirkels zitten. Een deelverzameling ligt helemaal binnen een andere verzameling: de getallen die deelbaar zijn door 4, zijn een deelverzameling van de even getallen.',
+        en: 'Part two: sets. A set is a group of things, for example numbers. Bram drew two circles: the set of the even numbers and the set of the prime numbers. The intersection is the part where the two circles overlap: in it are the even numbers that are also prime numbers. There is only one number in that intersection, the number 2. The union is the set of all numbers that are in at least one of the two circles. A subset lies completely inside another set: the numbers that are divisible by 4 are a subset of the even numbers.',
+      },
+      {
+        nl: 'Deel drie: als dit, dan dat. Een implicatie is een bewering van de vorm: als dit waar is, dan is dat waar. Bijvoorbeeld: als een getal deelbaar is door 4, dan is het even. Dat klopt, want elk getal dat deelbaar is door 4, is ook deelbaar door 2. Maar een implicatie werkt maar in één richting. Als een getal even is, is het daarom nog niet deelbaar door 4: kijk maar naar 6. Twee beweringen zijn equivalent als je de eerste uit de tweede kan afleiden, en de tweede uit de eerste. Een getal is even, en een getal is deelbaar door 2: die twee beweringen zijn equivalent.',
+        en: 'Part three: if this, then that. An implication is a claim of the form: if this is true, then that is true. For example: if a number is divisible by 4, then it is even. That holds, because every number that is divisible by 4 is also divisible by 2. But an implication only works in one direction. If a number is even, that does not make it divisible by 4: just look at 6. Two claims are equivalent if you can derive the first from the second, and the second from the first. A number is even, and a number is divisible by 2: those two claims are equivalent.',
+      },
+      {
+        nl: 'Deel vier: inductie. Met inductie kan je wel aantonen dat iets voor alle getallen waar is. Bram legt het uit met een lange rij stenen: als één steen valt, duwt hij de volgende om. Je moet twee dingen aantonen. Ten eerste: de bewering is waar voor het getal 1. Ten tweede: als ze waar is voor een willekeurig getal, dan is ze ook waar voor het volgende getal. Dan valt de eerste steen, en daarna vallen ze allemaal. Zo hebben we aangetoond dat de som van de eerste oneven getallen altijd een kwadraat is: 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16, en dat gaat altijd zo door.',
+        en: 'Part four: induction. With induction you can prove that something is true for all numbers. Bram explains it with a long row of stones: when one stone falls, it pushes the next one over. You have to prove two things. First: the claim is true for the number 1. Second: if it is true for an arbitrary number, then it is also true for the next number. Then the first stone falls, and after that they all fall. That is how we proved that the sum of the first odd numbers is always a square: 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16, and it always goes on like that.',
+      },
+      {
+        nl: 'Deel vijf: de vierkantswortel van 2. Het moeilijkste deel was het bewijs dat de vierkantswortel van 2 irrationaal is. Bram begon met een aanname: hij nam aan dat de vierkantswortel van 2 wel een breuk is, en dat je die breuk niet eenvoudiger kan schrijven. Uit die aanname kan je afleiden dat de teller even moet zijn, en daarna dat ook de noemer even moet zijn. Maar dan kunnen de teller en de noemer allebei door 2 gedeeld worden, en dan kan je de breuk toch eenvoudiger schrijven. Dat is een tegenspraak. De aanname was dus fout, en de vierkantswortel van 2 is geen breuk.',
+        en: 'Part five: the square root of 2. The hardest part was the proof that the square root of 2 is irrational. Bram started with an assumption: he assumed that the square root of 2 is a fraction after all, and that you cannot write that fraction more simply. From that assumption you can derive that the numerator must be even, and after that that the denominator must be even too. But then the numerator and the denominator can both be divided by 2, and then you can write the fraction more simply after all. That is a contradiction. So the assumption was wrong, and the square root of 2 is not a fraction.',
+      },
+      {
+        nl: 'Deel zes: mijn oefeningen. Opgave 1: als een getal deelbaar is door 6, dan is het deelbaar door 3. Dat is waar, want 6 is 2 keer 3, dus elk getal dat deelbaar is door 6, is ook deelbaar door 3. Opgave 2: elk oneven getal is een priemgetal. Dat is niet waar: 9 is oneven, maar het is geen priemgetal. Opgave 3: uit opgave 1 leid ik af dat ook elk getal dat deelbaar is door 3, deelbaar is door 6. De twee beweringen zijn dus equivalent.',
+        en: 'Part six: my exercises. Exercise 1: if a number is divisible by 6, then it is divisible by 3. That is true, because 6 is 2 times 3, so every number that is divisible by 6 is also divisible by 3. Exercise 2: every odd number is a prime number. That is not true: 9 is odd, but it is not a prime number. Exercise 3: from exercise 1 I derive that every number that is divisible by 3 is also divisible by 6. So the two claims are equivalent.',
+      },
+      {
+        nl: 'Opmerkingen van Bram: een heel goede samenvatting, Sanne. Je uitleg van inductie en van het bewijs over de vierkantswortel van 2 is duidelijk. Maar in opgave 3 staat een fout. Je schrijft dat de twee beweringen equivalent zijn. Dat is niet juist: uit deelbaar door 6 kan je deelbaar door 3 afleiden, maar uit deelbaar door 3 kan je niet deelbaar door 6 afleiden. Het getal 9 is een tegenvoorbeeld: het is deelbaar door 3, maar niet door 6. Je hebt het zelf in deel drie geschreven: een implicatie werkt maar in één richting. Voor volgende week: zoek een bewering over getallen die waar lijkt, maar waarvoor jij een tegenvoorbeeld vindt. Je zei dat logica een soort spel is. Dat klopt, maar dan wel een spel waarin de regels voor iedereen even streng zijn.',
+        en: 'Comments by Bram: a very good summary, Sanne. Your explanation of induction and of the proof about the square root of 2 is clear. But in exercise 3 there is a mistake. You write that the two claims are equivalent. That is not correct: from divisible by 6 you can derive divisible by 3, but from divisible by 3 you cannot derive divisible by 6. The number 9 is a counterexample: it is divisible by 3, but not by 6. You wrote it yourself in part three: an implication only works in one direction. For next week: look for a claim about numbers that seems true, but for which you find a counterexample. You said that logic is a kind of game. That is right, but a game in which the rules are equally strict for everyone.',
+      },
+    ],
+    items: [
+      { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een samenvatting voor een toets', 'een brief van de school', 'een artikel uit de krant'], answer: 'een samenvatting voor een toets' },
+      { paragraph: 0, nl: 'Wat zijn axioma’s, volgens Bram?', answer: 'Regels die je aanneemt zonder bewijs.', accept: ['Regels die je zonder bewijs aanneemt.', 'Axioma’s zijn regels die je aanneemt zonder bewijs.', 'Axioma’s zijn regels die je zonder bewijs aanneemt.', 'Het zijn regels die je aanneemt zonder bewijs.', 'Regels zonder bewijs.'] },
+      { paragraph: 1, nl: 'Kan je met voorbeelden aantonen dat een bewering voor alle getallen waar is?', choices: ['Nee, nooit.', 'Ja, met duizend voorbeelden.', 'Ja, met één voorbeeld.'], answer: 'Nee, nooit.' },
+      { paragraph: 2, nl: 'Welk getal zit in de doorsnede van de even getallen en de priemgetallen?', answer: 'Het getal 2.', accept: ['2.', 'Twee.', 'Alleen het getal 2.', 'Maar één getal: 2.', 'In de doorsnede zit het getal 2.', 'Het getal twee.'] },
+      { paragraph: 2, nl: 'De getallen die deelbaar zijn door 4, zijn een deelverzameling van de even getallen.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Waar' },
+      { paragraph: 3, nl: 'Waarom is een getal dat deelbaar is door 4, ook even?', answer: 'Omdat elk getal dat deelbaar is door 4, ook deelbaar is door 2.', accept: ['Omdat het ook deelbaar is door 2.', 'Omdat het dan ook deelbaar is door 2.', 'Omdat het ook door 2 deelbaar is.', 'Het is ook deelbaar door 2.', 'Elk getal dat deelbaar is door 4, is ook deelbaar door 2.', 'Omdat elk getal dat deelbaar is door 4, ook door 2 deelbaar is.'] },
+      { paragraph: 4, nl: 'Met welk getal begin je bij inductie?', answer: 'Met het getal 1.', accept: ['Het getal 1.', 'Met 1.', '1.', 'Met één.', 'Bij het getal 1.', 'Je begint met het getal 1.'] },
+      { paragraph: 4, nl: 'Waarom spreekt Bram over een rij stenen?', choices: ['Om inductie uit te leggen.', 'Om een verzameling te tekenen.', 'Om een spel te spelen.'], answer: 'Om inductie uit te leggen.' },
+      { paragraph: 5, nl: 'Wat nam Bram aan aan het begin van het bewijs?', answer: 'Dat de vierkantswortel van 2 een breuk is.', accept: ['Dat de vierkantswortel van 2 wel een breuk is.', 'Hij nam aan dat de vierkantswortel van 2 een breuk is.', 'Hij nam aan dat de vierkantswortel van 2 wel een breuk is.', 'Dat de vierkantswortel van 2 een breuk is die je niet eenvoudiger kan schrijven.', 'Dat het een breuk is.', 'Dat de wortel van 2 een breuk is.'] },
+      { paragraph: 5, nl: 'Wat leer je uit de tegenspraak?', choices: ['De aanname was fout.', 'De aanname was juist.', 'Het bewijs is fout.'], answer: 'De aanname was fout.' },
+      { paragraph: 6, nl: 'Welk tegenvoorbeeld geeft Sanne in opgave 2?', answer: 'Het getal 9.', accept: ['9.', 'Negen.', 'Het getal negen.', '9 is oneven, maar het is geen priemgetal.', 'Het getal 9: het is oneven, maar geen priemgetal.'] },
+      { paragraph: 7, nl: 'Hoe vindt Bram de samenvatting?', choices: ['heel goed, met één fout', 'slecht', 'te kort'], answer: 'heel goed, met één fout' },
+      { paragraph: 7, nl: 'Welke fout maakt Sanne?', answer: 'Ze schrijft dat de twee beweringen in opgave 3 equivalent zijn.', accept: ['Zij schrijft dat de twee beweringen in opgave 3 equivalent zijn.', 'Ze schrijft dat de twee beweringen equivalent zijn.', 'Zij schrijft dat de twee beweringen equivalent zijn.', 'Ze schrijft dat elk getal dat deelbaar is door 3, deelbaar is door 6.', 'Ze denkt dat elk getal dat deelbaar is door 3, ook deelbaar is door 6.', 'De twee beweringen zijn niet equivalent.'] },
+      { paragraph: 7, nl: 'Waarom is 9 een tegenvoorbeeld?', answer: 'Omdat 9 deelbaar is door 3, maar niet door 6.', accept: ['Omdat het deelbaar is door 3, maar niet door 6.', 'Het is deelbaar door 3, maar niet door 6.', '9 is deelbaar door 3, maar niet door 6.', 'Omdat het getal 9 deelbaar is door 3, maar niet door 6.', 'Omdat 9 deelbaar is door 3 en niet door 6.'] },
+    ],
+  },
+  dutchOnly: [
+    {
+      type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+      instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+      items: [
+        { nl: 'Hoe heet één voorbeeld dat laat zien dat een bewering niet waar is?', answer: 'het tegenvoorbeeld', accept: ['tegenvoorbeeld', 'een tegenvoorbeeld'] },
+        { nl: 'Hoe heet een regel waarmee de wiskunde begint, en die je zonder bewijs aanneemt?', answer: 'het axioma', accept: ['axioma', 'een axioma'] },
+        { nl: 'Hoe heet het deel waar twee verzamelingen over elkaar liggen?', answer: 'de doorsnede', accept: ['doorsnede', 'een doorsnede'] },
+        { nl: 'Hoe heet een verzameling die helemaal binnen een andere verzameling ligt?', answer: 'de deelverzameling', accept: ['deelverzameling', 'een deelverzameling'] },
+        { nl: 'Hoe heet het als je redenering zegt dat iets waar is en ook niet waar is?', answer: 'de tegenspraak', accept: ['tegenspraak', 'een tegenspraak'] },
+        { nl: 'Hoe heet een bewering van de vorm: als dit waar is, dan is dat waar?', answer: 'de implicatie', accept: ['implicatie', 'een implicatie'] },
+      ],
+    },
+    {
+      type: 'drill', title: 'Zeg het anders',
+      instruction: 'Dutch only. Say each sentence differently, as the task beside it asks. Keep the meaning.',
+      items: [
+        { nl: 'Sanne tekent twee verzamelingen.', task: 'Zeg het in de lijdende vorm, met door', answer: 'Twee verzamelingen worden door Sanne getekend.', accept: ['Twee verzamelingen worden getekend door Sanne.', 'Er worden door Sanne twee verzamelingen getekend.', 'Er worden twee verzamelingen door Sanne getekend.'] },
+        { nl: 'Bram heeft de bewering aangetoond.', task: 'Zeg het in de lijdende vorm, in de voltooide tijd, met door', answer: 'De bewering is door Bram aangetoond.', accept: ['De bewering is aangetoond door Bram.'] },
+        { nl: 'Dit is een bewering. Sanne vindt er een tegenvoorbeeld voor.', task: 'Zeg het in één zin, met waarvoor', answer: 'Dit is een bewering waarvoor Sanne een tegenvoorbeeld vindt.', accept: ['Dit is een bewering waar Sanne een tegenvoorbeeld voor vindt.'] },
+        { nl: 'Bram zegt: „Een implicatie werkt maar in één richting.”', task: 'Zeg het anders, met Bram zegt dat …', answer: 'Bram zegt dat een implicatie maar in één richting werkt.' },
+        { nl: 'De bewering klopt voor de eerste duizend getallen. Ze is toch niet waar.', task: 'Zeg het in één zin, met hoewel', answer: 'Hoewel de bewering voor de eerste duizend getallen klopt, is ze toch niet waar.', accept: ['Hoewel de bewering voor de eerste duizend getallen klopt, is ze niet waar.', 'Hoewel de bewering klopt voor de eerste duizend getallen, is ze toch niet waar.', 'Hoewel de bewering klopt voor de eerste duizend getallen, is ze niet waar.', 'De bewering is toch niet waar, hoewel ze voor de eerste duizend getallen klopt.', 'De bewering is niet waar, hoewel ze voor de eerste duizend getallen klopt.'] },
+        { nl: 'Als de vierkantswortel van 2 een breuk is, krijg je een tegenspraak.', task: 'Zeg het anders, met zou: het is niet echt zo', answer: 'Als de vierkantswortel van 2 een breuk zou zijn, zou je een tegenspraak krijgen.', accept: ['Als de vierkantswortel van 2 een breuk was, zou je een tegenspraak krijgen.', 'Als de vierkantswortel van 2 een breuk zou zijn, kreeg je een tegenspraak.'] },
+      ],
+    },
+  ],
+};

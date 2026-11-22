@@ -1,0 +1,83 @@
+// Everyday words folded into core lesson “betoog”. See docs/agent-briefs/everyday-author.md.
+export default [
+  { id: 'men', english: 'one; people in general (formal)',
+    examples: [
+      ['Men zegt dat Leuven duur is.', 'People say that Leuven is expensive.'],
+      ['In een betoog schrijft men geen spreektaal.', 'In an essay one does not write spoken language.'],
+      ['Mocht men meer koten bouwen, dan zou de huur wellicht dalen.', 'Should one build more student rooms, the rent would perhaps go down.',
+        ['Mocht men meer koten bouwen, dan zou de huur misschien dalen.']],
+    ] },
+  { id: 'wiens', english: 'whose',
+    examples: [
+      ['Wiens fiets is dit?', 'Whose bike is this?'],
+      ['Wiens idee was dat?', 'Whose idea was that?'],
+      ['De eigenaar wiens kot Lotte huurt, beweert dat de prijs normaal is.', 'The owner whose student room Lotte rents claims that the price is normal.'],
+    ] },
+  { id: 'ieder', english: 'every; each (like elk)', forms: ['iedere'],
+    examples: [
+      ['Ieder mens is anders.', 'Every person is different.'],
+      ['Iedere student heeft recht op een kot.', 'Every student has a right to a student room.'],
+      ['Aangezien iedere alinea één reden geeft, is het betoog van Lotte zeer helder.', 'Since every paragraph gives one reason, Lotte’s essay is very clear.',
+        ['Aangezien elke alinea één reden geeft, is het betoog van Lotte zeer helder.']],
+    ] },
+  { id: 'allerlei', english: 'all kinds of',
+    examples: [
+      ['Bram heeft allerlei ideeën.', 'Bram has all kinds of ideas.'],
+      ['In de winkel liggen allerlei boeken.', 'There are all kinds of books in the shop.'],
+      ['De eigenaars geven allerlei redenen voor de hoge huur, maar Lotte weerlegt ze allemaal.', 'The owners give all kinds of reasons for the high rent, but Lotte refutes them all.'],
+    ] },
+  { id: 'degene', english: 'the one (who); the person (who)', forms: ['degenen'],
+    examples: [
+      ['Degene die wint, krijgt een prijs.', 'The one who wins gets a prize.'],
+      ['Wie is degene die dit geschreven heeft?', 'Who is the one who wrote this?'],
+      ['Degenen die de huur niet kunnen betalen, moeten naast het studeren werken.', 'Those who cannot pay the rent have to work alongside their studies.',
+        ['Degenen die de huur niet kunnen betalen, moeten werken naast het studeren.']],
+    ] },
+  { id: 'zulke', english: 'such (zulke fouten: such mistakes)',
+    examples: [
+      ['Zulke fouten maakt iedereen.', 'Everyone makes such mistakes.'],
+      ['Ik hou niet van zulke films.', 'I do not like such films.'],
+      ['Lotte beweert dat zulke hoge prijzen niet normaal zijn voor een kleine kamer.', 'Lotte claims that such high prices are not normal for a small room.',
+        ['Lotte beweert dat zulke hoge prijzen voor een kleine kamer niet normaal zijn.']],
+    ] },
+  { id: 'zichzelf', english: 'himself / herself / themselves (stressed zich)',
+    examples: [
+      ['Bram lacht om zichzelf.', 'Bram laughs at himself.'],
+      ['Emma kent zichzelf goed.', 'Emma knows herself well.'],
+      ['Lotte is nooit tevreden over zichzelf, hoewel haar teksten zeer goed zijn.', 'Lotte is never satisfied with herself, although her texts are very good.',
+        ['Lotte is nooit tevreden met zichzelf, hoewel haar teksten zeer goed zijn.']],
+    ] },
+  { id: 'via', english: 'via; through (by way of)',
+    examples: [
+      ['We rijden via Brussel.', 'We are driving via Brussels.'],
+      ['Lotte vond haar kot via een vriendin.', 'Lotte found her student room through a friend.'],
+      ['Lotte stuurt het betoog via mail naar haar docent, aangezien hij vandaag thuis werkt.', 'Lotte sends the essay to her lecturer via e-mail, since he is working at home today.',
+        ['Lotte stuurt het betoog naar haar docent via mail, aangezien hij vandaag thuis werkt.']],
+    ] },
+  { id: 'vanuit', english: 'from; out of (a place or a point of view)',
+    examples: [
+      ['Ik bel vanuit Gent.', 'I am calling from Ghent.'],
+      ['Vanuit mijn kamer zie je de bibliotheek.', 'From my room you can see the library.'],
+      ['Lotte schrijft haar betoog vanuit het standpunt van de studenten, niet vanuit dat van de eigenaars.', 'Lotte writes her essay from the point of view of the students, not from that of the owners.'],
+    ] },
+  { id: 'vanaf', english: 'from (a moment or place) on; as of',
+    examples: [
+      ['Vanaf morgen is de winkel open.', 'From tomorrow on the shop is open.'],
+      ['Vanaf maandag heeft Lotte geen les meer.', 'From Monday on Lotte has no more classes.'],
+      ['Vanaf volgend jaar betalen studenten nog meer, aangezien de huur opnieuw stijgt.', 'From next year on students will pay even more, since the rent is rising again.',
+        ['Vanaf volgend jaar betalen studenten nog meer, aangezien de huur weer stijgt.', 'Vanaf volgend jaar zullen studenten nog meer betalen, aangezien de huur opnieuw stijgt.']],
+    ] },
+  { id: 'langs', english: 'along; past (going by)',
+    examples: [
+      ['We lopen langs het water.', 'We are walking along the water.'],
+      ['Bram fietst elke dag langs de bibliotheek.', 'Bram cycles past the library every day.'],
+      ['Doordat de bus niet meer langs de universiteit rijdt, komen veel studenten te laat.', 'Because the bus no longer goes past the university, many students arrive late.'],
+    ] },
+  { id: 'wellicht', english: 'perhaps; possibly (formal for misschien)',
+    examples: [
+      ['Wellicht heeft hij gelijk.', 'Perhaps he is right.'],
+      ['Het wordt wellicht nog duurder.', 'It will perhaps get even more expensive.'],
+      ['De overheid zal wellicht pas iets doen wanneer het probleem nog groter is.', 'The government will perhaps only do something when the problem is even bigger.',
+        ['De overheid zal wellicht pas iets doen als het probleem nog groter is.']],
+    ] },
+];

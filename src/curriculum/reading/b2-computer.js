@@ -1,3 +1,80 @@
 // Lesson 192 · B2 · b2-computer — De toepassing crasht
-// Reading part not written yet.
-export default null;
+// Reading part: the programmers' incident report to the library in Gent after the app crashed for a day (Flemish setting).
+export default {
+  reading: {
+    type: 'reading', title: 'Verslag van de storing',
+    instruction: 'Two days after the library’s app crashed, Wouter’s team in Gent sends the library this report: what happened, why, how it was fixed and what changes now. Read it one section at a time and answer in Dutch: choose where there are buttons, type a full sentence where there is a box. Watch the times and figures, and the difference between what the users must do and what the team will do.',
+    paragraphs: [
+      {
+        nl: 'Gent, 20 november. Verslag van de storing van maandag 18 november. Geachte mevrouw, geachte heer, op maandag 18 november werkte de toepassing van de bibliotheek bijna een hele dag niet. De gebruikers konden online geen boeken zoeken en geen boeken reserveren. In dit verslag leest u wat er juist gebeurd is, waarom het gebeurd is, hoe het probleem werd opgelost en wat wij zullen doen zodat het niet nog eens gebeurt. Het spijt ons dat zoveel mensen een dag niet konden werken met een toepassing die zij elke dag nodig hebben.',
+        en: 'Ghent, 20 November. Report on the outage of Monday 18 November. Dear Madam, dear Sir, on Monday 18 November the library’s app did not work for almost a whole day. Users could not search for books online and could not reserve books. In this report you will read what exactly happened, why it happened, how the problem was solved and what we will do so that it does not happen again. We are sorry that so many people could not work for a day with an app they need every day.',
+      },
+      {
+        nl: 'Wat is er gebeurd? De toepassing wordt elke dag door ongeveer 4 200 mensen gebruikt. Op maandag om 9.10 uur crashte zij voor het eerst. Wie een boek zocht, zag alleen een wit scherm. Tussen 9.10 en 17.00 uur probeerden ongeveer 3 100 gebruikers in te loggen, en 260 van hen hebben ons een mail gestuurd. Veel van die mails kwamen van studenten die voor hun examens boeken nodig hadden. Ook het personeel van de bibliotheek kon niet in de databank zoeken, zodat de boeken aan de balie met de hand op papier gezet moesten worden.',
+        en: 'What happened? The app is used every day by about 4,200 people. On Monday at 9.10 it crashed for the first time. Anyone who looked for a book saw only a white screen. Between 9.10 and 17.00 about 3,100 users tried to log in, and 260 of them sent us an e-mail. Many of those e-mails came from students who needed books for their exams. The library staff could not search the database either, so the books at the desk had to be written down on paper by hand.',
+      },
+      {
+        nl: 'Wat hebben wij gedaan? Om 9.30 uur begon onze programmeur Wouter de fout te zoeken. Eerst heeft hij de server herstart, omdat dat bij een storing vaak helpt. Maar na tien minuten crashte de toepassing weer. Daarna heeft hij de hardware gecontroleerd: de server, de opslag en de verbinding met het internet. Daar was niets mis mee. Ook de databank was in orde: alle 85 000 boeken stonden er nog in, en er was niets verloren.',
+        en: 'What did we do? At 9.30 our programmer Wouter started looking for the fault. First he restarted the server, because that often helps when there is an outage. But after ten minutes the app crashed again. Then he checked the hardware: the server, the storage and the connection to the internet. There was nothing wrong with them. The database was in order too: all 85,000 books were still in it, and nothing had been lost.',
+      },
+      {
+        nl: 'Waar zat de fout? In de middag vond Wouter de bug. Op zondag om 22 uur was er een nieuwe versie van de meest gebruikte browser gekomen. De mails van de gebruikers hielpen hem daarbij: bijna iedereen die ons schreef, had op zondag een update van die browser gekregen. Wouter installeerde de nieuwe versie op zijn eigen laptop en zag toen ook een wit scherm. In die versie werkt de beveiliging anders: de browser stuurt de vragen van de gebruikers niet meer naar een server die hij niet kent. Onze toepassing en onze databank staan op twee verschillende servers. De nieuwe browser zag de tweede server als een risico en stopte de verbinding. Wie een oudere versie van de browser gebruikte, of een andere browser, had geen probleem. Dat verklaart waarom enkele gebruikers ons belden en zeiden dat alles voor hen gewoon werkte.',
+        en: 'Where was the fault? In the afternoon Wouter found the bug. On Sunday at 22.00 a new version of the most widely used browser had come out. The users’ e-mails helped him with this: almost everyone who wrote to us had received an update of that browser on Sunday. Wouter installed the new version on his own laptop and then saw a white screen too. In that version security works differently: the browser no longer sends users’ requests to a server it does not know. Our app and our database are on two different servers. The new browser saw the second server as a risk and stopped the connection. Anyone who used an older version of the browser, or a different browser, had no problem. That explains why a few users phoned us and said that everything just worked for them.',
+      },
+      {
+        nl: 'Hoe werd het opgelost? Wouter heeft de instellingen van de server veranderd, zodat de browser de tweede server nu kent. Daarna heeft hij de toepassing weer aan de databank gekoppeld en alles met drie verschillende browsers getest, op een computer en op een telefoon. Om 17.00 uur werkte de toepassing weer voor iedereen. De gebruikers hoeven zelf niets te doen: zij moeten geen nieuwe versie installeren en hun instellingen niet veranderen.',
+        en: 'How was it solved? Wouter changed the settings of the server, so that the browser now knows the second server. Then he connected the app to the database again and tested everything with three different browsers, on a computer and on a phone. At 17.00 the app worked again for everyone. Users do not have to do anything themselves: they do not need to install a new version or change their settings.',
+      },
+      {
+        nl: 'Wat doen wij nu anders? Achteraf hadden wij de nieuwe versie van de browser eerder moeten testen. De meeste browsers maken een nieuwe versie een maand eerder bekend, zodat er genoeg tijd is. Daarom zal onze toepassing elke keer getest worden voordat een nieuwe versie van een browser komt. Bovendien zal er een kopie van de databank in de cloud bewaard worden. Mocht de server nog eens crashen, dan kunnen de gebruikers toch nog boeken zoeken, ook al kunnen zij dan tijdelijk niets reserveren.',
+        en: 'What are we doing differently now? In hindsight we should have tested the new version of the browser earlier. Most browsers announce a new version a month in advance, so there is enough time. That is why our app will be tested every time before a new version of a browser comes out. Moreover, a copy of the database will be kept in the cloud. Should the server crash again, users will still be able to search for books, even though they will temporarily not be able to reserve anything.',
+      },
+      {
+        nl: 'Tot slot een advies voor de gebruikers. Wie een wit scherm ziet, zou eerst de browser moeten herstarten. Helpt dat niet, dan kunt u ons bellen op 09 234 56 78, van maandag tot vrijdag tussen 8.00 en 18.00 uur. De kosten van deze storing zijn voor ons: u krijgt voor de maand november geen factuur voor het onderhoud. Wij bedanken de gebruikers voor hun geduld en hopen dat u ons blijft vertrouwen. Met vriendelijke groeten, Wouter en het team van programmeurs.',
+        en: 'Finally, a piece of advice for users. Anyone who sees a white screen should first restart the browser. If that does not help, you can call us on 09 234 56 78, Monday to Friday between 8.00 and 18.00. The costs of this outage are ours: you will receive no invoice for maintenance for the month of November. We thank the users for their patience and hope you will continue to trust us. Kind regards, Wouter and the team of programmers.',
+      },
+    ],
+    items: [
+      { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een verslag van een storing', 'een klacht van een gebruiker', 'een stuk in de krant'], answer: 'een verslag van een storing' },
+      { paragraph: 0, nl: 'Voor wie is dit verslag?', choices: ['voor de bibliotheek', 'voor de studenten', 'voor Wouter'], answer: 'voor de bibliotheek' },
+      { paragraph: 1, nl: 'Door hoeveel mensen wordt de toepassing elke dag gebruikt?', answer: 'Door ongeveer 4 200 mensen.', accept: ['Ongeveer 4 200 mensen.', 'Ongeveer 4200 mensen.', 'Door ongeveer 4200 mensen.', '4 200.', '4200.', 'Ongeveer 4 200.', 'Ongeveer 4200.', 'De toepassing wordt door ongeveer 4 200 mensen gebruikt.', 'De toepassing wordt elke dag door ongeveer 4 200 mensen gebruikt.'] },
+      { paragraph: 1, nl: 'Waarom moest het personeel de boeken aan de balie op papier zetten?', answer: 'Omdat het niet in de databank kon zoeken.', accept: ['Het kon niet in de databank zoeken.', 'Omdat het personeel niet in de databank kon zoeken.', 'Het personeel kon niet in de databank zoeken.', 'Omdat zij niet in de databank konden zoeken.', 'Omdat de toepassing niet werkte.', 'Omdat de toepassing gecrasht was.', 'Omdat de toepassing crashte.'] },
+      { paragraph: 2, nl: 'Na de herstart werkte de toepassing weer goed.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Niet waar' },
+      { paragraph: 2, nl: 'Wat heeft Wouter na de herstart gecontroleerd?', answer: 'Hij heeft de hardware gecontroleerd.', accept: ['De hardware.', 'De hardware: de server, de opslag en de verbinding met het internet.', 'De server, de opslag en de verbinding met het internet.', 'Hij heeft de server, de opslag en de verbinding met het internet gecontroleerd.', 'Wouter heeft de hardware gecontroleerd.', 'Hij controleerde de hardware.', 'Daarna heeft hij de hardware gecontroleerd.'] },
+      { paragraph: 3, nl: 'Waarom stopte de nieuwe browser de verbinding?', answer: 'Omdat hij de tweede server als een risico zag.', accept: ['Hij zag de tweede server als een risico.', 'De browser zag de tweede server als een risico.', 'Omdat de browser de tweede server als een risico zag.', 'Omdat hij de tweede server niet kent.', 'Omdat hij de tweede server niet kende.', 'Omdat de browser de tweede server niet kende.', 'Omdat de beveiliging in de nieuwe versie anders werkt.'] },
+      { paragraph: 3, nl: 'Welke gebruikers hadden geen probleem?', choices: ['wie een oudere versie gebruikte', 'wie een telefoon gebruikte', 'wie een mail stuurde'], answer: 'wie een oudere versie gebruikte' },
+      { paragraph: 4, nl: 'Wat moeten de gebruikers zelf doen?', answer: 'Zij hoeven zelf niets te doen.', accept: ['Niets.', 'Zij hoeven niets te doen.', 'De gebruikers hoeven niets te doen.', 'De gebruikers hoeven zelf niets te doen.', 'Zij moeten niets doen.', 'Ze moeten zelf niets doen.', 'Zij moeten zelf niets doen.', 'De gebruikers moeten niets doen.'] },
+      { paragraph: 5, nl: 'Wat vindt het team achteraf?', choices: ['Het had eerder moeten testen.', 'Het had niet genoeg tijd.', 'De browser had moeten waarschuwen.'], answer: 'Het had eerder moeten testen.' },
+      { paragraph: 5, nl: 'Waarom zal er een kopie van de databank in de cloud bewaard worden?', answer: 'Zodat de gebruikers toch nog boeken kunnen zoeken als de server crasht.', accept: ['Zodat de gebruikers nog boeken kunnen zoeken als de server crasht.', 'Zodat de gebruikers toch nog kunnen zoeken als de server crasht.', 'Zodat zij toch nog boeken kunnen zoeken als de server crasht.', 'Zodat de gebruikers toch nog boeken kunnen zoeken.', 'Zodat de gebruikers nog kunnen zoeken.', 'Als de server crasht, kunnen de gebruikers toch nog boeken zoeken.', 'Omdat de gebruikers dan toch nog boeken kunnen zoeken als de server crasht.', 'Zodat de gebruikers toch nog boeken kunnen zoeken als de server nog eens crasht.'] },
+      { paragraph: 5, nl: 'Wat wil ‘Mocht de server nog eens crashen’ hier zeggen?', choices: ['als de server weer crasht', 'de server mag crashen', 'de server crasht nooit meer'], answer: 'als de server weer crasht' },
+      { paragraph: 6, nl: 'Wat zou je eerst moeten doen als je een wit scherm ziet?', answer: 'Ik zou eerst de browser moeten herstarten.', accept: ['De browser herstarten.', 'Eerst de browser herstarten.', 'Je zou eerst de browser moeten herstarten.', 'Je zou de browser eerst moeten herstarten.', 'Ik zou de browser eerst moeten herstarten.', 'Eerst moet je de browser herstarten.', 'Je moet eerst de browser herstarten.', 'Ik moet eerst de browser herstarten.'] },
+      { paragraph: 6, nl: 'Wat krijgt de bibliotheek voor de maand november niet?', answer: 'Zij krijgt geen factuur voor het onderhoud.', accept: ['Een factuur voor het onderhoud.', 'Geen factuur voor het onderhoud.', 'De factuur voor het onderhoud.', 'Een factuur.', 'Geen factuur.', 'De bibliotheek krijgt geen factuur voor het onderhoud.', 'Ze krijgt geen factuur voor het onderhoud.', 'De bibliotheek krijgt voor de maand november geen factuur voor het onderhoud.'] },
+    ],
+  },
+  dutchOnly: [
+    {
+      type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+      instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+      items: [
+        { nl: 'Hoe heet iemand die toepassingen voor de computer programmeert?', answer: 'de programmeur', accept: ['programmeur', 'een programmeur'] },
+        { nl: 'Hoe heet een fout in een toepassing, waardoor zij soms crasht?', answer: 'de bug', accept: ['bug', 'een bug'] },
+        { nl: 'Hoe heet het programma waarmee je op het internet naar websites kijkt?', answer: 'de browser', accept: ['browser', 'een browser'] },
+        { nl: 'Hoe heet het grote systeem op een server waarin alle boeken van de bibliotheek bewaard worden?', answer: 'de databank', accept: ['databank', 'een databank'] },
+        { nl: 'Hoe heet het kleine ding op het scherm waarop je klikt om een toepassing te openen?', answer: 'het icoon', accept: ['icoon', 'een icoon'] },
+        { nl: 'Hoe heet iemand die een toepassing gebruikt?', answer: 'de gebruiker', accept: ['gebruiker', 'een gebruiker'] },
+      ],
+    },
+    {
+      type: 'drill', title: 'Zeg het anders',
+      instruction: 'Dutch only. Say each sentence differently, as the task beside it asks. Keep the meaning.',
+      items: [
+        { nl: 'De programmeur test de nieuwe versie.', task: 'Zeg het in de lijdende vorm, met door', answer: 'De nieuwe versie wordt door de programmeur getest.', accept: ['De nieuwe versie wordt getest door de programmeur.'] },
+        { nl: 'Wij hebben de browser niet getest. Dat was een fout.', task: 'Zeg het in één zin, met hadden … moeten', answer: 'Wij hadden de browser moeten testen.', accept: ['We hadden de browser moeten testen.', 'Wij hadden de browser eerder moeten testen.'] },
+        { nl: 'Dit is de server. Op die server staat de databank.', task: 'Zeg het in één zin, met waarop', answer: 'Dit is de server waarop de databank staat.', accept: ['Dit is de server waar de databank op staat.'] },
+        { nl: 'Wouter heeft de server herstart. Toch crasht de toepassing nog.', task: 'Zeg het in één zin, met hoewel', answer: 'Hoewel Wouter de server herstart heeft, crasht de toepassing nog.', accept: ['Hoewel Wouter de server heeft herstart, crasht de toepassing nog.', 'De toepassing crasht nog, hoewel Wouter de server herstart heeft.', 'De toepassing crasht nog, hoewel Wouter de server heeft herstart.'] },
+        { nl: 'Zet je laptop ’s avonds offline.', task: 'Zeg het als een raad, met je zou … moeten', answer: 'Je zou je laptop ’s avonds offline moeten zetten.', accept: ['Je zou ’s avonds je laptop offline moeten zetten.', '’s Avonds zou je je laptop offline moeten zetten.'] },
+        { nl: 'Als de toepassing crasht, bel dan de programmeur.', task: 'Zeg het anders, met Mocht …', answer: 'Mocht de toepassing crashen, bel dan de programmeur.', accept: ['Mocht de toepassing crashen, bel de programmeur.'] },
+      ],
+    },
+  ],
+};

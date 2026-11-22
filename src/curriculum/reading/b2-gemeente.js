@@ -1,3 +1,86 @@
 // Lesson 171 · B2 · b2-gemeente — Naar het gemeentehuis
-// Reading part not written yet.
-export default null;
+// Reading part: the official letter that Sofie and Jonas get from their new municipality near Gent after they have
+// reported their change of address (Flemish setting).
+const reading = {
+  type: 'reading', title: 'Brief van de gemeente: uw adreswijziging',
+  instruction: 'Sofie and Jonas have moved to a municipality near Gent and have reported their new address. A day later this official letter arrives. Read it one section at a time and answer the questions in Dutch: choose where there are buttons, type a full sentence where there is a box. Watch the time limits, who has to do what, and what the municipality does for them.',
+  paragraphs: [
+    {
+      nl: 'Gemeentehuis, 4 maart. Geachte mevrouw, geachte heer, op 3 maart hebben wij uw aanvraag voor een adreswijziging ontvangen. Welkom in onze gemeente! U hebt uw verhuizing binnen de termijn van acht dagen gemeld, en daarvoor bedanken wij u. Uw domicilie is echter nog niet veranderd: dat gebeurt pas wanneer de twee stappen in deze brief gezet zijn. Lees de brief daarom goed, en bewaar hem.',
+      en: 'Town hall, 4 March. Dear Madam, dear Sir, on 3 March we received your application for a change of address. Welcome to our municipality! You reported your move within the time limit of eight days, and we thank you for that. Your official address has not yet been changed, however: that only happens when the two steps in this letter have been taken. So read the letter carefully, and keep it.',
+    },
+    {
+      nl: 'Stap één: de politie komt kijken. Binnen vijftien dagen belt een agent van de politie bij u aan om te zien of u echt op het nieuwe adres woont. U hoeft daarvoor geen afspraak te maken en u hoeft er niet voor thuis te blijven. Als er niemand thuis is, legt de agent een kaart in uw brievenbus en komt hij een tweede keer. Zorg er wel voor dat uw twee namen op de bel en op de brievenbus staan. Staan zij er niet, dan kan de agent uw adreswijziging niet bevestigen en moet uw aanvraag nog een keer worden gedaan.',
+      en: 'Step one: the police come to look. Within fifteen days a police officer will ring your doorbell to see whether you really live at the new address. You do not need to make an appointment for this and you do not need to stay at home for it. If nobody is at home, the officer puts a card in your letterbox and comes a second time. Do make sure that your two names are on the bell and on the letterbox. If they are not, the officer cannot confirm your change of address and your application has to be made once more.',
+    },
+    {
+      nl: 'Stap twee: u komt naar het gemeentehuis. Zodra de agent uw adres bevestigd heeft, krijgt u van ons een tweede brief. Daarna maakt u op onze website een afspraak. Neem uw identiteitskaart en de pincode van die kaart mee: de ambtenaar zet het nieuwe adres op uw kaart. Dat is in tien minuten klaar en het kost niets. Bent u de pincode vergeten? Dan moet er een nieuwe code worden aangevraagd. Die wordt binnen drie weken met de post naar u gestuurd, en pas daarna kan het adres op uw kaart worden gezet.',
+      en: 'Step two: you come to the town hall. As soon as the officer has confirmed your address, you will get a second letter from us. After that you make an appointment on our website. Bring your identity card and the PIN code of that card: the official puts the new address on your card. That is done in ten minutes and it costs nothing. Have you forgotten the PIN code? Then a new code has to be applied for. It is sent to you by post within three weeks, and only after that can the address be put on your card.',
+    },
+    {
+      nl: 'Attesten en uittreksels. Voor de bank, uw werkgever of de school hebt u soms een attest met uw nieuwe adres nodig. Dat attest vraagt u het snelst aan op onze website: u krijgt het meteen in uw mail, en het kost niets. Ook een uittreksel uit een geboorteakte of een trouwakte kunt u zo aanvragen. U mag ook naar het gemeentehuis komen. Neem dan bij de ingang een volgnummer en wacht tot uw nummer op het scherm komt. Aan het loket betaalt u 5 euro per attest. Op woensdag na de middag en op zaterdag is de wachtrij het langst; op dinsdag en donderdag wacht u gemiddeld minder dan tien minuten.',
+      en: 'Certificates and extracts. For the bank, your employer or the school you sometimes need a certificate with your new address. The quickest way to apply for that certificate is on our website: you get it in your mail at once, and it costs nothing. An extract from a birth certificate or a marriage certificate can be applied for in the same way. You may also come to the town hall. In that case take a queue number at the entrance and wait until your number comes up on the screen. At the counter you pay 5 euros per certificate. On Wednesday afternoon and on Saturday the queue is longest; on Tuesday and Thursday you wait less than ten minutes on average.',
+    },
+    {
+      nl: 'Wat u nog moet melden. De gemeente geeft uw nieuwe adres niet aan iedereen door. Uw ziekenfonds en het kantoor dat de kinderbijslag betaalt, krijgen het van ons. Uw bank, uw werkgever en uw verzekering krijgen het niet: die moet u het adres binnen een maand laten weten. Wie een uitkering krijgt, omdat hij ziek is of geen werk heeft, moet zijn verhuizing binnen acht dagen melden aan het kantoor dat de uitkering betaalt. Wie dat te laat doet, kan een deel van zijn uitkering verliezen.',
+      en: 'What you still have to report. The municipality does not pass your new address on to everyone. Your health insurance fund and the office that pays the child benefit get it from us. Your bank, your employer and your insurance do not: you must let them know the address within a month. Anyone who receives a benefit, because he is ill or has no work, must report his move within eight days to the office that pays the benefit. Anyone who does that too late can lose part of his benefit.',
+    },
+    {
+      nl: 'Uw auto en uw huis. Het adres dat bij uw nummerplaat hoort, wordt door ons veranderd zodra het op uw identiteitskaart staat. Een nieuwe nummerplaat hebt u na een verhuizing niet nodig. Alleen wie een andere auto koopt, vraagt bij zijn verzekering een nummerplaat aan. Om in uw straat te parkeren hebt u geen vergunning nodig. Wilt u uw huis verbouwen of een garage bouwen, dan is er wel een vergunning nodig. Vraag die op tijd aan: de gemeente heeft een termijn van zestig dagen om te antwoorden, en u mag niet met de werken beginnen voor u ons antwoord hebt.',
+      en: 'Your car and your house. The address that belongs to your number plate is changed by us as soon as it is on your identity card. You do not need a new number plate after a move. Only someone who buys another car applies for a number plate through his insurance. You do not need a permit to park in your street. If you want to rebuild your house or build a garage, a permit is needed. Apply for it in good time: the municipality has a time limit of sixty days to answer, and you may not start the works before you have our answer.',
+    },
+    {
+      nl: 'De geboorte van uw kind. In uw aanvraag schreef u dat u binnenkort een baby krijgt. Wij wensen u veel geluk! Een geboorte moet binnen vijftien dagen worden gemeld in de gemeente waar het kind geboren is, dus niet altijd in de gemeente waar u woont. Daar krijgt u de geboorteakte en een attest waarmee de kinderbijslag kan worden aangevraagd. Vergeet ook niet de baby bij uw ziekenfonds in te schrijven.',
+      en: 'The birth of your child. In your application you wrote that you will soon have a baby. We wish you much happiness! A birth must be reported within fifteen days in the municipality where the child was born, so not always in the municipality where you live. There you get the birth certificate and a certificate with which the child benefit can be applied for. Do not forget either to register the baby with your health insurance fund.',
+    },
+    {
+      nl: 'Hebt u nog vragen? Het gemeentehuis is open van maandag tot vrijdag van 9 tot 12.30 uur, op woensdag ook van 14 tot 19 uur en op zaterdag van 9 tot 12 uur. U kunt ons bellen op 09 123 45 67. Wij weten dat er na een verhuizing veel bureaucratie is, en wij helpen u graag. Met vriendelijke groeten, de ambtenaar van het loket voor verhuizingen.',
+      en: 'Do you still have questions? The town hall is open from Monday to Friday from 9 to 12.30, on Wednesday also from 14 to 19 o’clock and on Saturday from 9 to 12 o’clock. You can call us on 09 123 45 67. We know that after a move there is a lot of red tape, and we are glad to help you. Kind regards, the official at the counter for house moves.',
+    },
+  ],
+  items: [
+    { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een brief van de gemeente', 'een brief van de politie', 'een brief van het ziekenfonds'], answer: 'een brief van de gemeente' },
+    { paragraph: 0, nl: 'Is het domicilie van Sofie en Jonas al veranderd?', choices: ['Nee, nog niet.', 'Ja, sinds 3 maart.', 'Ja, sinds de verhuizing.'], answer: 'Nee, nog niet.' },
+    { paragraph: 1, nl: 'Wat doet de agent als er niemand thuis is?', answer: 'Hij legt een kaart in de brievenbus en komt een tweede keer.', accept: ['Hij legt een kaart in de brievenbus.', 'Dan legt hij een kaart in de brievenbus en komt hij een tweede keer.', 'De agent legt een kaart in de brievenbus en komt een tweede keer.', 'Hij legt een kaart in hun brievenbus en komt een tweede keer.', 'Dan legt de agent een kaart in de brievenbus en komt hij een tweede keer.', 'Hij legt een kaart in de brievenbus en komt nog een keer.', 'Dan legt hij een kaart in de brievenbus.', 'Hij komt een tweede keer.'] },
+    { paragraph: 1, nl: 'Wat moet er op de bel en op de brievenbus staan?', answer: 'Hun twee namen.', accept: ['De twee namen.', 'Hun namen.', 'De namen van Sofie en Jonas.', 'De twee namen van Sofie en Jonas.', 'Uw twee namen.', 'Op de bel en op de brievenbus moeten hun twee namen staan.', 'Hun twee namen moeten op de bel en op de brievenbus staan.', 'De namen.'] },
+    { paragraph: 2, nl: 'Wat moeten Sofie en Jonas naar het gemeentehuis meenemen?', answer: 'Hun identiteitskaart en de pincode van die kaart.', accept: ['Hun identiteitskaart en de pincode.', 'De identiteitskaart en de pincode.', 'Hun identiteitskaart en hun pincode.', 'Zij moeten hun identiteitskaart en de pincode meenemen.', 'De identiteitskaart en de pincode van die kaart.', 'Zij moeten hun identiteitskaart en de pincode van die kaart meenemen.', 'Een identiteitskaart en de pincode.'] },
+    { paragraph: 2, nl: 'Wie zijn pincode vergeten is, moet voor de nieuwe code betalen.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Staat er niet' },
+    { paragraph: 3, nl: 'Hoeveel kost een attest aan het loket?', answer: '5 euro.', accept: ['Vijf euro.', '5 euro per attest.', 'Vijf euro per attest.', 'Een attest kost 5 euro.', 'Een attest kost aan het loket 5 euro.', 'Aan het loket kost een attest 5 euro.', 'Aan het loket betaal je 5 euro per attest.', 'Een attest kost vijf euro.'] },
+    { paragraph: 3, nl: 'Op welke dagen wacht je in het gemeentehuis gemiddeld minder dan tien minuten?', answer: 'Op dinsdag en donderdag.', accept: ['Dinsdag en donderdag.', 'Op dinsdag en op donderdag.', 'Op dinsdag en donderdag wacht je gemiddeld minder dan tien minuten.', 'Op dinsdag en donderdag wacht je minder dan tien minuten.', 'Op donderdag en dinsdag.'] },
+    { paragraph: 4, nl: 'Aan wie geeft de gemeente het nieuwe adres door?', answer: 'Aan het ziekenfonds en aan het kantoor dat de kinderbijslag betaalt.', accept: ['Aan het ziekenfonds en het kantoor dat de kinderbijslag betaalt.', 'Het ziekenfonds en het kantoor dat de kinderbijslag betaalt.', 'Aan het ziekenfonds en aan het kantoor van de kinderbijslag.', 'Aan het ziekenfonds en het kantoor van de kinderbijslag.', 'Het ziekenfonds en het kantoor van de kinderbijslag.', 'Aan hun ziekenfonds en aan het kantoor dat de kinderbijslag betaalt.', 'Aan hun ziekenfonds en het kantoor dat de kinderbijslag betaalt.', 'Aan het kantoor dat de kinderbijslag betaalt en aan het ziekenfonds.', 'De gemeente geeft het door aan het ziekenfonds en aan het kantoor dat de kinderbijslag betaalt.'] },
+    { paragraph: 4, nl: 'Wat kan er gebeuren als iemand met een uitkering zijn verhuizing te laat meldt?', choices: ['hij krijgt minder geld', 'hij krijgt een boete', 'hij moet weer verhuizen'], answer: 'hij krijgt minder geld' },
+    { paragraph: 5, nl: 'Waarvoor is er een vergunning nodig?', answer: 'Om het huis te verbouwen of een garage te bouwen.', accept: ['Om je huis te verbouwen of een garage te bouwen.', 'Om uw huis te verbouwen of een garage te bouwen.', 'Om hun huis te verbouwen of een garage te bouwen.', 'Om het huis te verbouwen of om een garage te bouwen.', 'Als je je huis wilt verbouwen of een garage wilt bouwen.', 'Als zij hun huis willen verbouwen of een garage willen bouwen.', 'Om een huis te verbouwen of een garage te bouwen.', 'Voor het verbouwen van het huis of het bouwen van een garage.'] },
+    { paragraph: 5, nl: 'Hoeveel dagen heeft de gemeente om op een aanvraag voor een vergunning te antwoorden?', answer: 'Zestig dagen.', accept: ['60 dagen.', 'Zestig.', '60.', 'De gemeente heeft zestig dagen.', 'De gemeente heeft een termijn van zestig dagen.', 'Een termijn van zestig dagen.', 'De gemeente heeft zestig dagen om te antwoorden.', 'De gemeente heeft 60 dagen.'] },
+    { paragraph: 6, nl: 'Waar moet de geboorte van een kind worden gemeld?', choices: ['in de gemeente waar het geboren is', 'in de gemeente waar de ouders wonen', 'bij het ziekenfonds'], answer: 'in de gemeente waar het geboren is' },
+    { paragraph: 7, nl: 'Wat bedoelt de ambtenaar met “veel bureaucratie”?', choices: ['veel formulieren en loketten', 'veel werk in het nieuwe huis', 'veel kosten voor de verhuizing'], answer: 'veel formulieren en loketten' },
+  ],
+};
+
+const dutchOnly = [
+  {
+    type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+    instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+    items: [
+      { nl: 'Hoe heet het gebouw waar de ambtenaren van de gemeente werken?', answer: 'het gemeentehuis', accept: ['gemeentehuis', 'een gemeentehuis'] },
+      { nl: 'Hoe heet iemand die voor de gemeente werkt, vaak aan een loket?', answer: 'de ambtenaar', accept: ['ambtenaar', 'een ambtenaar'] },
+      { nl: 'Hoe heet het nummer op een stuk papier dat je neemt voor je in de wachtrij gaat staan?', answer: 'het volgnummer', accept: ['volgnummer', 'een volgnummer'] },
+      { nl: 'Hoe heet het geld dat ouders elke maand voor hun kinderen krijgen?', answer: 'de kinderbijslag', accept: ['kinderbijslag'] },
+      { nl: 'Hoe heet de tijd die je krijgt om iets te doen: acht dagen na een verhuizing, zestig dagen voor een antwoord?', answer: 'de termijn', accept: ['termijn', 'een termijn'] },
+      { nl: 'Hoe heet het papier van de gemeente waarop staat waar en wanneer een kind geboren is?', answer: 'de geboorteakte', accept: ['geboorteakte', 'een geboorteakte'] },
+    ],
+  },
+  {
+    type: 'drill', title: 'Zeg het anders',
+    instruction: 'Dutch only. Say each sentence differently, as the task beside it asks. Keep the meaning.',
+    items: [
+      { nl: 'De agent bevestigt het nieuwe adres.', task: 'Zeg het in de lijdende vorm, met door', answer: 'Het nieuwe adres wordt door de agent bevestigd.', accept: ['Het nieuwe adres wordt bevestigd door de agent.'] },
+      { nl: 'Jonas heeft het attest aangevraagd.', task: 'Zeg het in de lijdende vorm, met door', answer: 'Het attest is door Jonas aangevraagd.', accept: ['Het attest is aangevraagd door Jonas.', 'Het attest werd door Jonas aangevraagd.', 'Het attest werd aangevraagd door Jonas.'] },
+      { nl: 'Je moet de vergunning op tijd aanvragen.', task: 'Zeg het in de lijdende vorm, met moet … worden', answer: 'De vergunning moet op tijd worden aangevraagd.', accept: ['De vergunning moet op tijd aangevraagd worden.'] },
+      { nl: 'Dit is het loket. Sofie heeft er het uittreksel gekregen.', task: 'Zeg het in één zin, met waar', answer: 'Dit is het loket waar Sofie het uittreksel heeft gekregen.', accept: ['Dit is het loket waar Sofie het uittreksel gekregen heeft.', 'Dit is het loket, waar Sofie het uittreksel heeft gekregen.', 'Dit is het loket, waar Sofie het uittreksel gekregen heeft.'] },
+      { nl: 'De termijn is kort. Toch vraagt Jonas de nummerplaat te laat aan.', task: 'Zeg het in één zin, met hoewel', answer: 'Hoewel de termijn kort is, vraagt Jonas de nummerplaat te laat aan.', accept: ['Jonas vraagt de nummerplaat te laat aan, hoewel de termijn kort is.', 'Hoewel de termijn kort is, vraagt Jonas de nummerplaat toch te laat aan.', 'Jonas vraagt de nummerplaat te laat aan hoewel de termijn kort is.', 'Jonas vraagt de nummerplaat toch te laat aan, hoewel de termijn kort is.'] },
+      { nl: 'Sofie zei: “Ik heb een volgnummer.”', task: 'Zeg het in de indirecte rede, met zei dat', answer: 'Sofie zei dat zij een volgnummer had.', accept: ['Sofie zei dat ze een volgnummer had.', 'Sofie zei dat zij een volgnummer heeft.', 'Sofie zei dat ze een volgnummer heeft.'] },
+    ],
+  },
+];
+
+export default { reading, dutchOnly };

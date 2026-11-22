@@ -29,9 +29,10 @@ function nounPhraseStart(text, nounStart) {
 }
 
 /** Blank an explicitly taught form, never an arbitrary substring of another word. */
-function cloze(entry, example) {
+export function cloze(entry, example) {
   const forms = [...new Set([entry.word.dutch, ...(entry.word.forms || [])])].sort((a, b) => b.length - a.length);
-  const pattern = new RegExp('(?<![\\p{L}])(' + forms.map(escape).join('|') + ')(?![\\p{L}])', 'iu');
+  // A form may be listed with a straight apostrophe and written with a curly one (pagina's / pagina’s).
+  const pattern = new RegExp('(?<![\\p{L}])(' + forms.map(escape).join('|').replace(/['’]/gu, "['’]") + ')(?![\\p{L}])', 'iu');
   const match = example.nl.match(pattern);
   if (!match) throw new Error('No target form in context: ' + entry.word.id + ' / ' + example.nl);
   let start = entry.word.article ? nounPhraseStart(example.nl, match.index) : match.index;

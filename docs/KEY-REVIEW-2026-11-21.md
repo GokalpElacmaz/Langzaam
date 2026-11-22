@@ -92,3 +92,65 @@ The official spelling is one word; a learner who types it is marked wrong, and t
 - *wanneer* accepted as a conjunction for "when"; the course teaches it only as a question word.
 - *zijn* accepted next to a positional verb where the English says "is" (*staat / is nu in een museum*).
 - *nog steeds* accepted next to *nog altijd*; the phrase itself never appears in the course.
+
+---
+
+# Added 2026-11-22: notes from the reading-text and everyday-word authors
+
+Ninety reading texts (lessons 77–268) and 324 everyday words were written on 21–22 November. The authors flagged
+the following; none of it blocks the validator.
+
+## Story facts that disagree between lessons and the story bible
+
+| Lesson | What the lesson says | What the bible or another lesson says |
+|---|---|---|
+| b2-wetenschap | Tom is Emma's brother | Tom is Lotte's brother |
+| b2-gezin | Sofie is Jonas's girlfriend; Yasmine has one foster child in the story, two in an example | b1-relaties: Sofie marries Wouter |
+| b2-techniek | Lotte is project manager at a robot company | Bram is the engineer, at a bike company |
+| b2-spoor | Lotte commutes from Gent via Brussel to Leuven | Lotte lives in Leuven |
+| b2-gebaren | Max is a person who tells a story | Max is the dog |
+| b2-literatuur | Sarah's shop is in an unnamed city | Sarah is Bram's boss in Leuven |
+| b2-loon | child benefit is mentioned for Bram | Noor is a neighbour's child |
+| b1-emoties (reading) | two Dutch students are called Sanne and Wouter | both names belong to other characters elsewhere |
+| b2-toetsen (reading) | the study counsellor has no name | "mevrouw Claes" is Tom's landlord, so the name was removed |
+
+The reading texts were written to avoid sharpening these (they leave the relation or the name out), so fixing the
+lessons will not break the texts.
+
+## Words the course teaches in one sense only
+
+The validator checks forms, not senses, so a text can use *bank* for a bank although only "bench" was taught. The
+authors mostly avoided the untaught sense, which makes a few texts roundabout: a baking text without *recept* and
+*bloem*, a hairdresser text without *haar* for hair, lengths without *meter*. Adding the second sense to the gloss
+of these words would let later texts use them plainly:
+
+*bank* (bench → also bank), *rekening* (bill → also bank account), *recept* (prescription → also recipe), *bloem*
+(flower → also flour), *haar* (her → also hair), *meter* (gas meter → also metre), *licht* (light, bright → also
+not heavy; the noun), *stof* (fabric → also substance), *wortel* (carrot → also root), *hoek* (corner → also
+angle), *cijfer* (mark → also figure), *breuk* (fraction → also fracture), *zakken* (pockets → also to fail),
+*kloppen* (to be right → also to knock), *druk* (busy → also pressure), *eens* (once → het eens zijn).
+
+## Figures written from memory
+
+Presented as facts in the texts but not checked against a source: the First World War numbers in b2-oorlog, the
+feast-day customs in b1-feestdagen, the dementia figures in b2-brein, the foster-care figures in b2-gezin, the
+neighbour-nuisance survey in b2-buren. Figures inside invented surveys and company reports are consistent within
+each text.
+
+## Deliberate errors
+
+The science and maths reports each contain one planted error for the learner to find, stated in the instruction
+and corrected in the text's closing comment: b2-wetenschap, b2-meetkunde, b2-techniek, b2-programmeren, b2-chemie,
+b2-analyse, b2-beweging, b2-warmte, b2-vectoren, b2-licht, b2-geologie, b2-weerkunde, b2-biologie, b2-logica,
+b2-elektronica, b2-reeksen, b2-moderne, b2-materiaal, onderzoek-doen.
+
+## Everyday words: choices worth a look
+
+- *opeens* is listed as a form of *ineens* rather than as its own word, because the lesson already has *plotseling*.
+- *wijze*, *gedurende*, *briljant*, *positie*, *lokaal*, *type*, *velen*, *achterin*, *spul*, *eng*, *keus*, *komst*,
+  *universum*, *verslaan*, *plaatsen*, *handelen*, *wegens*, *verstoppen*, *genieten*, *jeugd*, *hoi*, *lastig*,
+  *heleboel*, *pop*, *raad*, *geheel*, *enig*, *identificeren* were candidates that were dropped: already in the
+  course, a clash with another word's form, or no natural sentence at that lesson.
+- *morgenavond* and *overmorgen* were added in op-maandag in place of words that need a past tense.
+- Separable verbs (*meedoen, ophouden, opzoeken* …) are shown only as infinitive and participle, the forms the
+  course can recognise as one word.

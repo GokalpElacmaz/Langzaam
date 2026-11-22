@@ -1,0 +1,80 @@
+// Everyday words folded into core lesson “onderzoek-doen”. See docs/agent-briefs/everyday-author.md.
+export default [
+  { id: 'hierheen', english: 'here; this way (to this place)',
+    examples: [
+      ['Kom hierheen!', 'Come here!'],
+      ['De promotor komt morgen hierheen.', 'The supervisor is coming here tomorrow.'],
+      ['Het is vreemd dat er zo weinig studenten hierheen zijn gekomen.', 'It is strange that so few students have come here.'],
+    ] },
+  { id: 'daarheen', english: 'there (to that place)',
+    examples: [
+      ['Ik ga daarheen.', 'I am going there.'],
+      ['Lotte fietst elke week daarheen.', 'Lotte cycles there every week.'],
+      ['De faculteit ligt buiten het centrum, en het is bekend dat er weinig bussen daarheen rijden.', 'The faculty lies outside the centre, and it is well known that few buses go there.'],
+    ] },
+  { id: 'waarheen', english: 'where to (to which place)',
+    examples: [
+      ['Waarheen ga je?', 'Where are you going to?'],
+      ['Waarheen rijdt deze bus?', 'Where is this bus going to?'],
+      ['In de enquête werd gevraagd waarheen de deelnemers na hun opleiding willen verhuizen.', 'In the survey it was asked where the participants want to move to after their degree course.',
+        ['In de enquête werd gevraagd waar de deelnemers na hun opleiding naartoe willen verhuizen.']],
+    ] },
+  { id: 'naartoe', english: 'to (a place; with waar, er, hier, daar)',
+    examples: [
+      ['Waar gaan we naartoe?', 'Where are we going?'],
+      ['Waar gaat deze trein naartoe?', 'Where is this train going?'],
+      ['De promotor geeft morgen een college in Gent en Lotte gaat er met de trein naartoe.', 'The supervisor is giving a lecture in Ghent tomorrow and Lotte is going there by train.',
+        ['De promotor geeft morgen in Gent een college en Lotte gaat er met de trein naartoe.']],
+    ] },
+  { id: 'vandaan', english: 'from (with waar, hier, daar)',
+    examples: [
+      ['Waar kom je vandaan?', 'Where do you come from?'],
+      ['Lotte woont hier niet ver vandaan.', 'Lotte lives not far from here.'],
+      ['In de door Lotte verzamelde gegevens staat ook waar de deelnemers vandaan komen.', 'In the data collected by Lotte it also says where the participants come from.'],
+    ] },
+  { id: 'omhoog', english: 'up; upwards',
+    examples: [
+      ['Kijk omhoog!', 'Look up!'],
+      ['De prijzen gaan omhoog.', 'The prices are going up.'],
+      ['Volgens de in oktober uitgevoerde enquête gaat de huur elk jaar met vijf procent omhoog.', 'According to the survey carried out in October the rent goes up by five per cent every year.',
+        ['Volgens de in oktober uitgevoerde enquête gaat de huur elk jaar vijf procent omhoog.']],
+    ] },
+  { id: 'omlaag', english: 'down; downwards',
+    examples: [
+      ['De prijs gaat omlaag.', 'The price is going down.'],
+      ['Kijk niet omlaag!', 'Do not look down!'],
+      ['Er gingen dit jaar weinig prijzen omlaag: bijna alle koten werden duurder.', 'Few prices went down this year: almost all student rooms became more expensive.'],
+    ] },
+  { id: 'opzij', english: 'aside; to the side',
+    examples: [
+      ['Ga even opzij.', 'Move aside for a moment.'],
+      ['Lotte legt haar laptop opzij.', 'Lotte puts her laptop aside.'],
+      ['Het is voor studenten niet makkelijk om elke maand wat geld opzij te zetten.', 'It is not easy for students to put some money aside every month.',
+        ['Het is niet makkelijk voor studenten om elke maand wat geld opzij te zetten.']],
+    ] },
+  { id: 'dwars', english: 'crosswise (dwars door: right through)',
+    examples: [
+      ['We lopen dwars door het park.', 'We are walking right through the park.'],
+      ['De auto staat dwars op de weg.', 'The car is standing crosswise on the road.'],
+      ['Het is verboden om met de auto dwars door het centrum te rijden.', 'It is forbidden to drive right through the centre by car.'],
+    ] },
+  { id: 'verderop', english: 'further on; further along',
+    examples: [
+      ['De bushalte is verderop.', 'The bus stop is further on.'],
+      ['Twee straten verderop is de huur lager.', 'Two streets further on the rent is lower.'],
+      ['Er wonen veel studenten in deze straat, maar verderop zijn er bijna geen koten.', 'Many students live in this street, but further on there are almost no student rooms.'],
+    ] },
+  { id: 'vlakbij', english: 'very close; right nearby',
+    examples: [
+      ['Het station is vlakbij.', 'The station is very close.'],
+      ['De faculteit ligt vlakbij.', 'The faculty is right nearby.'],
+      ['Er zijn weinig deelnemers die vlakbij wonen: de meeste studenten komen met de fiets of met de bus.', 'There are few participants who live very close: most students come by bike or by bus.',
+        ['Er zijn weinig deelnemers die vlakbij wonen: de meeste studenten komen met de fiets of de bus.']],
+    ] },
+  { id: 'bovenop', english: 'on top',
+    examples: [
+      ['Het boek ligt bovenop.', 'The book is lying on top.'],
+      ['Leg je jas maar bovenop.', 'Just put your coat on top.'],
+      ['Er liggen tien masterproeven op het bureau van de promotor en die van Lotte ligt bovenop.', 'There are ten master’s theses on the supervisor’s desk and Lotte’s is on top.'],
+    ] },
+];

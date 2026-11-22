@@ -1,3 +1,90 @@
 // Lesson 158 · B2 · b2-wetenschap — Emma in het laboratorium
-// Reading part not written yet.
-export default null;
+// Reading part: Emma's report of her experiment with bacteria, with her lecturer's reply (Flemish setting, Gent).
+// The deliberate error: Emma concludes that the blue sap kills the bacteria, but her own counts never go down.
+export default {
+  reading: {
+    type: 'reading', title: 'Verslag: bacteriën in een blauwe vloeistof',
+    instruction: 'Emma writes up the experiment she did in the laboratory in Gent, and her lecturer answers at the end. Read the report one section at a time and answer in Dutch: choose where there are buttons, type a full sentence where there is a box. Check the science as you go: one sentence in the report says more than Emma’s own measurements show.',
+    paragraphs: [
+      {
+        nl: 'Verslag van een experiment: bacteriën in een blauwe vloeistof. Door Emma, student biologie aan de universiteit van Gent, met het antwoord van haar docent. Vraag: groeien bacteriën minder snel als er blauw sap in de vloeistof zit? Dat sap wordt gemaakt uit de bladeren van een plant die in Spanje groeit. De mensen daar leggen de bladeren al eeuwen op wonden die niet beter worden. Hypothese: ik denk dat de bacteriën in de blauwe vloeistof minder snel groeien dan in de gele vloeistof, waar geen sap in zit.',
+        en: 'Report of an experiment: bacteria in a blue liquid. By Emma, biology student at Ghent University, with her lecturer’s reply. Question: do bacteria grow less fast when there is blue sap in the liquid? That sap is made from the leaves of a plant that grows in Spain. People there have been laying the leaves on wounds that do not heal for centuries. Hypothesis: I think the bacteria in the blue liquid grow less fast than in the yellow liquid, which has no sap in it.',
+      },
+      {
+        nl: 'Wat ik gebruik: tien proefbuizen, een gele vloeistof met suiker waarin bacteriën goed groeien, het blauwe sap, een microscoop en een kast waarin het altijd 37 graden is. In elke proefbuis doe ik even veel vloeistof en even veel bacteriën: ongeveer 200 per druppel. In de proefbuizen 6 tot 10 doe ik ook vijf druppels van het blauwe sap, zodat de vloeistof blauw wordt. De proefbuizen 1 tot 5 blijven geel: zo zie ik wat het sap doet. Alle proefbuizen worden in de warme kast gezet. Elke ochtend om negen uur wordt uit elke proefbuis een druppel genomen, en samen met de laborant tel ik onder de microscoop hoeveel bacteriën erin zitten. Het experiment loopt drie weken.',
+        en: 'What I use: ten test tubes, a yellow liquid with sugar in which bacteria grow well, the blue sap, a microscope and a cabinet in which it is always 37 degrees. Into every test tube I put the same amount of liquid and the same number of bacteria: about 200 per drop. Into test tubes 6 to 10 I also put five drops of the blue sap, so that the liquid turns blue. Test tubes 1 to 5 stay yellow: that way I see what the sap does. All the test tubes are placed in the warm cabinet. Every morning at nine o’clock a drop is taken from every test tube, and together with the lab assistant I count under the microscope how many bacteria are in it. The experiment runs for three weeks.',
+      },
+      {
+        nl: 'Metingen, week één. Na één dag zie ik nog niets: in alle proefbuizen zitten ongeveer 200 bacteriën per druppel. Na drie dagen zijn dat er in de gele proefbuizen al 500, en na zeven dagen 1200. In de blauwe proefbuizen blijven het er 200. Eerst dacht ik dat mijn metingen slecht waren. Daarom heb ik alles nog een keer berekend, en de laborant heeft elke meting nog een keer gedaan zonder dat hij mijn cijfers kende. Zijn cijfers waren bijna even hoog als die van mij.',
+        en: 'Measurements, week one. After one day I see nothing yet: in all the test tubes there are about 200 bacteria per drop. After three days there are already 500 in the yellow test tubes, and after seven days 1200. In the blue test tubes the number stays at 200. At first I thought my measurements were bad. So I calculated everything once more, and the lab assistant took every measurement once more without knowing my figures. His figures were almost as high as mine.',
+      },
+      {
+        nl: 'Metingen, week twee en drie. In de gele vloeistof groeien de bacteriën steeds sneller: 2500 per druppel na veertien dagen en 6000 na eenentwintig dagen. De vloeistof is nu niet meer geel, maar bijna wit, en zij is dik geworden. In de blauwe proefbuizen tel ik op dag 21 nog altijd ongeveer 200 bacteriën per druppel: niet meer, maar ook niet minder dan op de eerste dag. Eén meting was anders: in proefbuis 8 zaten er op dag 12 plotseling 900. De laborant wist meteen waarom: het glas onder de microscoop was vuil. Die meting werd niet gebruikt. Wij hebben haar op een schoon glas herhaald, en toen waren het er weer 200.',
+        en: 'Measurements, weeks two and three. In the yellow liquid the bacteria grow faster and faster: 2500 per drop after fourteen days and 6000 after twenty-one days. The liquid is now no longer yellow but almost white, and it has become thick. In the blue test tubes I still count about 200 bacteria per drop on day 21: no more, but also no fewer than on the first day. One measurement was different: in test tube 8 there were suddenly 900 on day 12. The lab assistant knew at once why: the glass under the microscope was dirty. That measurement was not used. We repeated it on a clean glass, and then there were 200 again.',
+      },
+      {
+        nl: 'Wat ik onder de microscoop zie. De cellen uit de gele vloeistof worden groter, en dan komen er uit één cel twee. De cellen uit de blauwe vloeistof zwemmen nog rond, maar er komen er geen nieuwe bij. Het blauwe sap zit niet alleen rond de cellen, maar ook erin: de cellen zijn blauw geworden. Ik weet nog niet welk molecule in het sap dit doet. Niemand kent de formule. Wij weten alleen dat er veel koolstof en waterstof in zit, want dat zit in alles wat van planten komt.',
+        en: 'What I see under the microscope. The cells from the yellow liquid get bigger, and then one cell becomes two. The cells from the blue liquid are still swimming around, but no new ones are added. The blue sap is not only around the cells but also inside them: the cells have turned blue. I do not yet know which molecule in the sap does this. Nobody knows the formula. We only know that there is a lot of carbon and hydrogen in it, because that is in everything that comes from plants.',
+      },
+      {
+        nl: 'Wat moeilijk was. Tellen onder de microscoop is zwaar voor de ogen, en hoe meer bacteriën er zijn, hoe moeilijker het wordt. In week twee en drie moest ik de druppels uit de gele proefbuizen eerst met water mengen, omdat er te veel cellen waren om te tellen. Hoewel wij heel voorzichtig werken, kan er altijd een andere bacterie in een proefbuis komen. Daarom wassen wij onze handen voor elke meting en wordt alles wat wij gebruiken eerst twintig minuten in water van honderd graden gelegd.',
+        en: 'What was difficult. Counting under the microscope is hard on the eyes, and the more bacteria there are, the harder it gets. In weeks two and three I first had to mix the drops from the yellow test tubes with water, because there were too many cells to count. Although we work very carefully, another bacterium can always get into a test tube. That is why we wash our hands before every measurement, and everything we use is first laid in water of a hundred degrees for twenty minutes.',
+      },
+      {
+        nl: 'Wat ik geleerd heb: mijn hypothese was goed. Hoe langer de bacteriën in de kast staan, hoe meer er in de gele vloeistof zitten: na drie weken zijn het er dertig keer meer dan in de blauwe. Het blauwe sap doodt de bacteriën dus. Als dit ook bij andere bacteriën werkt, zou het sap tegen ziektes kunnen helpen, of op wonden die niet beter worden. Het is geen grote ontdekking, maar wel een begin.',
+        en: 'What I have learned: my hypothesis was right. The longer the bacteria stand in the cabinet, the more of them there are in the yellow liquid: after three weeks there are thirty times more than in the blue one. So the blue sap kills the bacteria. If this also works with other bacteria, the sap could help against diseases, or on wounds that do not heal. It is not a great discovery, but it is a beginning.',
+      },
+      {
+        nl: 'Antwoord van de docent: een mooi verslag, Emma. Je werkt voorzichtig, je metingen zijn goed, en het was goed dat je de meting van dag 12 hebt herhaald. Maar één zin in je laatste deel is niet waar. Je schrijft dat het blauwe sap de bacteriën doodt. Dat zeggen je metingen niet: er komen geen bacteriën bij, maar er gaan er ook geen weg. Drie weken lang blijven het er 200 per druppel, en onder de microscoop zie je dat de cellen nog zwemmen. De bacteriën groeien niet meer, maar dood zijn zij niet. Voor een dokter is dat iets heel anders. Voor volgende week: neem een druppel uit proefbuis 8, doe hem in gele vloeistof zonder sap en kijk of de bacteriën weer beginnen te groeien. Zo beginnen de meeste ontdekkingen: niet met een genie, maar met iemand die elke ochtend goed meet.',
+        en: 'The lecturer’s reply: a fine report, Emma. You work carefully, your measurements are good, and it was good that you repeated the measurement of day 12. But one sentence in your last part is not true. You write that the blue sap kills the bacteria. Your measurements do not say that: no bacteria are added, but none disappear either. For three weeks there are still 200 per drop, and under the microscope you see that the cells are still swimming. The bacteria no longer grow, but dead they are not. For a doctor that is something quite different. For next week: take a drop from test tube 8, put it in yellow liquid without sap and see whether the bacteria start to grow again. That is how most discoveries begin: not with a genius, but with someone who measures well every morning.',
+      },
+    ],
+    glossary: [
+      { nl: 'hypothese', en: 'hypothesis (de hypothese): what you expect before you measure' },
+      { nl: 'doodt', en: 'doden: to kill (het doodt)' },
+      { nl: 'dood', en: 'dead' },
+    ],
+    items: [
+      { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een verslag van een experiment', 'een bericht uit de krant', 'een brief aan een dokter'], answer: 'een verslag van een experiment' },
+      { paragraph: 0, nl: 'Waaruit wordt het blauwe sap gemaakt?', answer: 'Uit de bladeren van een plant die in Spanje groeit.', accept: ['Uit de bladeren van een plant.', 'Het wordt gemaakt uit de bladeren van een plant.', 'Het wordt gemaakt uit de bladeren van een plant die in Spanje groeit.', 'Uit bladeren.', 'Uit de bladeren van een plant uit Spanje.', 'Het sap wordt gemaakt uit de bladeren van een plant die in Spanje groeit.', 'Uit een plant die in Spanje groeit.'] },
+      { paragraph: 1, nl: 'Waarom doet Emma geen sap in de proefbuizen 1 tot 5?', choices: ['om te weten wat het sap doet', 'omdat het sap op was', 'omdat de laborant het vroeg'], answer: 'om te weten wat het sap doet' },
+      { paragraph: 2, nl: 'Waarom heeft Emma alles nog een keer berekend?', answer: 'Omdat zij dacht dat haar metingen slecht waren.', accept: ['Zij dacht dat haar metingen slecht waren.', 'Omdat Emma dacht dat haar metingen slecht waren.', 'Omdat zij eerst dacht dat haar metingen slecht waren.', 'Omdat zij dacht dat de metingen slecht waren.', 'Omdat zij dacht dat haar metingen niet goed waren.', 'Zij dacht dat haar metingen niet goed waren.'] },
+      { paragraph: 3, nl: 'Op dag 21 zitten er in de blauwe proefbuizen minder bacteriën dan op de eerste dag.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Niet waar' },
+      { paragraph: 3, nl: 'Waarom werd de meting van dag 12 in proefbuis 8 niet gebruikt?', answer: 'Omdat het glas onder de microscoop vuil was.', accept: ['Het glas onder de microscoop was vuil.', 'Omdat het glas vuil was.', 'Het glas was vuil.', 'Omdat het glas onder de microscoop niet schoon was.', 'Omdat het glas niet schoon was.'] },
+      { paragraph: 4, nl: 'In het blauwe sap zit ook zuurstof.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Staat er niet' },
+      { paragraph: 4, nl: 'Wat doen de cellen uit de blauwe vloeistof nog?', answer: 'Zij zwemmen nog rond.', accept: ['Zij zwemmen nog.', 'Zwemmen.', 'De cellen zwemmen nog rond.', 'De cellen zwemmen nog.', 'Zij zwemmen rond.', 'Zij zwemmen nog rond, maar er komen er geen nieuwe bij.'] },
+      { paragraph: 5, nl: 'Waarom moest Emma de druppels uit de gele proefbuizen met water mengen?', answer: 'Omdat er te veel cellen waren om te tellen.', accept: ['Er waren te veel cellen om te tellen.', 'Omdat er te veel cellen waren.', 'Omdat er te veel bacteriën waren om te tellen.', 'Er waren te veel cellen.', 'Omdat er te veel cellen in zaten om te tellen.', 'Omdat er te veel bacteriën waren.'] },
+      { paragraph: 6, nl: 'Hoeveel keer meer bacteriën zitten er na drie weken in de gele vloeistof dan in de blauwe?', answer: 'Dertig keer meer.', accept: ['Dertig keer.', '30 keer meer.', '30 keer.', 'Er zitten er dertig keer meer in.', 'Dertig keer meer dan in de blauwe.', 'Er zitten dertig keer meer bacteriën in.', 'In de gele vloeistof zitten er dertig keer meer.'] },
+      { paragraph: 7, nl: 'Hoe vindt de docent het verslag?', choices: ['goed, met één probleem', 'slecht', 'te lang'], answer: 'goed, met één probleem' },
+      { paragraph: 7, nl: 'Welke zin van Emma is niet waar?', answer: 'Het blauwe sap doodt de bacteriën.', accept: ['Het blauwe sap doodt de bacteriën dus.', 'Dat het blauwe sap de bacteriën doodt.', 'Zij schrijft dat het blauwe sap de bacteriën doodt.', 'Emma schrijft dat het blauwe sap de bacteriën doodt.', 'Het sap doodt de bacteriën.', 'Dat het sap de bacteriën doodt.', 'Zij schrijft dat het sap de bacteriën doodt.', 'De bacteriën zijn niet dood.', 'Het blauwe sap doodt de bacteriën niet.'] },
+      { paragraph: 7, nl: 'Wat moet Emma volgende week doen?', answer: 'Zij moet een druppel uit proefbuis 8 in gele vloeistof zonder sap doen.', accept: ['Een druppel uit proefbuis 8 in gele vloeistof zonder sap doen.', 'Een druppel uit proefbuis 8 in gele vloeistof doen.', 'Zij moet een druppel uit proefbuis 8 in gele vloeistof doen.', 'Kijken of de bacteriën weer beginnen te groeien.', 'Zij moet kijken of de bacteriën weer beginnen te groeien.', 'Kijken of de bacteriën weer groeien.', 'Een druppel uit proefbuis 8 in gele vloeistof zonder sap doen en kijken of de bacteriën weer beginnen te groeien.', 'Zij moet een druppel uit proefbuis 8 in gele vloeistof zonder sap doen en kijken of de bacteriën weer beginnen te groeien.'] },
+      { paragraph: 7, nl: 'Zo beginnen de meeste ontdekkingen: niet met een genie, maar met iemand die elke ochtend goed meet. Wat bedoelt de docent?', choices: ['Goed meten is het belangrijkste.', 'Emma is een genie.', 'Emma moet later beginnen.'], answer: 'Goed meten is het belangrijkste.' },
+    ],
+  },
+  dutchOnly: [
+    {
+      type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+      instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+      items: [
+        { nl: 'Het is van glas, lang en dun, en in het laboratorium doe je er een vloeistof in. Welk woord is het?', answer: 'de proefbuis', accept: ['proefbuis', 'een proefbuis'] },
+        { nl: 'Hoe heet iemand die in een laboratorium werkt en daar bij de metingen helpt?', answer: 'de laborant', accept: ['laborant', 'een laborant'] },
+        { nl: 'Hoe heet iemand die iets maakt wat er nog niet was: de eerste fiets of de eerste telefoon?', answer: 'de uitvinder', accept: ['uitvinder', 'een uitvinder'] },
+        { nl: 'Water, melk en olie zijn alle drie een … Welk woord is het?', answer: 'de vloeistof', accept: ['vloeistof', 'een vloeistof'] },
+        { nl: 'Alles is ervan gemaakt, en het is heel klein. Een molecule water heeft er drie. Welk woord is het?', answer: 'het atoom', accept: ['atoom', 'een atoom', 'de atomen', 'atomen'] },
+        { nl: 'Hoe heet iemand die veel slimmer is dan bijna alle andere mensen?', answer: 'het genie', accept: ['genie', 'een genie'] },
+      ],
+    },
+    {
+      type: 'drill', title: 'Zeg het anders',
+      instruction: 'Dutch only. Say each sentence differently, as the task beside it asks. Keep the meaning.',
+      items: [
+        { nl: 'Emma mengt de twee vloeistoffen.', task: 'Zeg het in de lijdende vorm, met door', answer: 'De twee vloeistoffen worden door Emma gemengd.', accept: ['De twee vloeistoffen worden gemengd door Emma.'] },
+        { nl: 'De docent las het verslag op vrijdag.', task: 'Zeg het in de lijdende vorm, met door', answer: 'Het verslag werd op vrijdag door de docent gelezen.', accept: ['Het verslag werd door de docent op vrijdag gelezen.', 'Het verslag werd op vrijdag gelezen door de docent.', 'Op vrijdag werd het verslag door de docent gelezen.'] },
+        { nl: 'Het sap komt uit een plant. Die plant groeit in Spanje.', task: 'Zeg het in één zin, met die', answer: 'Het sap komt uit een plant die in Spanje groeit.' },
+        { nl: 'De ontdekking is klein. Toch is Emma blij.', task: 'Zeg het in één zin, met hoewel', answer: 'Hoewel de ontdekking klein is, is Emma blij.', accept: ['Emma is blij, hoewel de ontdekking klein is.', 'Emma is blij hoewel de ontdekking klein is.', 'Hoewel de ontdekking klein is, is Emma toch blij.'] },
+        { nl: 'Als er meer cellen zijn, is het tellen moeilijker.', task: 'Zeg het anders, met hoe … hoe', answer: 'Hoe meer cellen er zijn, hoe moeilijker het tellen is.', accept: ['Hoe meer cellen er zijn, hoe moeilijker is het tellen.', 'Hoe meer cellen er zijn, hoe moeilijker het tellen wordt.', 'Hoe meer cellen, hoe moeilijker het tellen.', 'Hoe meer cellen er zijn, hoe moeilijker het tellen.'] },
+        { nl: 'Misschien helpt het sap op wonden.', task: 'Zeg het anders, met zou … kunnen', answer: 'Het sap zou op wonden kunnen helpen.', accept: ['Het sap zou kunnen helpen op wonden.', 'Op wonden zou het sap kunnen helpen.'] },
+      ],
+    },
+  ],
+};

@@ -1,3 +1,81 @@
 // Lesson 227 · B2 · b2-spoed — Naar de spoed
-// Reading part not written yet.
-export default null;
+// Reading part: the discharge letter Bram gets from the A&E department of a hospital in Leuven. Flemish setting.
+export default {
+  reading: {
+    type: 'reading', title: 'De ontslagbrief van Bram',
+    instruction: 'The morning after his fall, Bram leaves hospital in Leuven with this discharge letter from the A&E department; a copy goes to his GP. Read it one section at a time and answer in Dutch: choose an answer where there are buttons, type a full sentence where there is a box. Watch the practical details (what was found, what to do at home, when to come back) and the reasons the doctor gives.',
+    paragraphs: [
+      {
+        nl: 'Leuven, 15 november. Ontslagbrief van de spoedafdeling, met een kopie voor uw huisarts. Geachte heer, gisteren bent u met een brancard naar onze spoedafdeling gebracht, nadat u tijdens een wedstrijd op het veld gevallen was. U bent één nacht bij ons gebleven, en vandaag mag u naar huis. In deze brief leest u wat er bij ons onderzocht en gedaan is, en wat u de volgende weken thuis moet doen. Bewaar de brief goed: uw huisarts, uw kinesist en uw sportarts zullen hem willen lezen.',
+        en: 'Leuven, 15 November. Discharge letter from the A&E department, with a copy for your GP. Dear Sir, yesterday you were brought to our A&E department on a stretcher, after you had fallen on the pitch during a match. You stayed with us for one night, and today you may go home. In this letter you can read what was examined and done here, and what you have to do at home in the coming weeks. Keep the letter safe: your GP, your physiotherapist and your sports doctor will want to read it.',
+      },
+      {
+        nl: 'Wat wij gevonden hebben. Bij uw aankomst was uw enkel dik en blauw: er was een grote zwelling, en u kon niet op uw voet staan. Eerst werd er een röntgenfoto gemaakt. Daarop was te zien dat er geen bot gebroken is. Daarna werd er een echografie gemaakt, waarop de spieren goed te zien zijn. U hebt een zware verstuiking van de enkel en een kleine scheur in een spier van uw kuit. Bij het vallen hebt u zich ook aan de schouder pijn gedaan: daar gaat het om een verrekking, niet om een scheur.',
+        en: 'What we found. When you arrived your ankle was thick and blue: there was a large swelling, and you could not stand on your foot. First an X-ray was taken. It showed that no bone is broken. Then an ultrasound scan was done, on which the muscles can be seen well. You have a bad sprain of the ankle and a small tear in a muscle of your calf. When you fell you also hurt your shoulder: there it is a strained muscle, not a tear.',
+      },
+      {
+        nl: 'De wond aan uw knie. U had ook een wond aan uw knie. Die is door de chirurg schoongemaakt en gehecht. Daarvoor was geen narcose nodig: u kreeg alleen een verdoving in de knie, en u bent de hele tijd wakker gebleven. De wond moet de eerste vijf dagen droog blijven. Na tien dagen worden de draden door uw huisarts verwijderd. Wordt de wond rood, warm of dik, of doet zij meer pijn, ga dan meteen naar uw huisarts: dat kan een infectie zijn.',
+        en: 'The wound on your knee. You also had a wound on your knee. It was cleaned and stitched by the surgeon. No general anaesthetic was needed for that: you only got an anaesthetic in the knee, and you stayed awake the whole time. The wound must stay dry for the first five days. After ten days the stitches will be removed by your GP. If the wound becomes red, warm or thick, or if it hurts more, go to your GP straight away: that may be an infection.',
+      },
+      {
+        nl: 'Waarom u een nacht bij ons bleef. Omdat u na de wedstrijd duizelig was en veel pijn had, wilden wij u een nacht bij ons houden. Na een bloedafname kreeg u een infuus met water en zout, en een pijnstiller. De uitslag van de bloedafname was normaal. U hebt de nacht in een ziekenhuisbed op onze afdeling doorgebracht, en de verpleegkundigen kwamen elke drie uur kijken hoe het met u ging. Tijdens het bezoekuur heeft een verpleegkundige aan uw partner getoond hoe de zwachtel rond uw enkel moet zitten.',
+        en: 'Why you stayed with us for a night. Because you were dizzy and in a lot of pain after the match, we wanted to keep you with us for a night. After a blood test you were given a drip with water and salt, and a painkiller. The result of the blood test was normal. You spent the night in a hospital bed on our ward, and the nurses came every three hours to see how you were. During visiting hour a nurse showed your partner how the bandage round your ankle should sit.',
+      },
+      {
+        nl: 'Wat u thuis doet. Leg de eerste drie dagen uw voet zo vaak als u kan hoog, op een stoel of op een kussen. Leg vier keer per dag een ijszak op uw enkel, telkens twintig minuten. Leg de ijszak nooit direct op uw huid, maar altijd in een handdoek, zodat uw huid niet beschadigd raakt. Draag de zwachtel de hele dag; ’s nachts hoeft u hem niet te dragen. Loop de eerste week met krukken, en zet niet uw hele gewicht op uw voet. Draag uw arm een week in de mitella, zodat uw schouder kan rusten. Tegen de pijn mag u een pijnstiller nemen, niet meer dan drie keer per dag.',
+        en: 'What you do at home. For the first three days, put your foot up as often as you can, on a chair or on a cushion. Put an ice pack on your ankle four times a day, twenty minutes each time. Never put the ice pack directly on your skin, but always in a towel, so that your skin is not damaged. Wear the bandage all day; at night you do not need to wear it. Walk on crutches for the first week, and do not put your full weight on your foot. Wear your arm in the sling for a week, so that your shoulder can rest. For the pain you may take a painkiller, not more than three times a day.',
+      },
+      {
+        nl: 'Kinesist en sportarts. Een verstuiking geneest niet goed als u alleen rust. Ga daarom binnen een week naar een kinesist. Bij deze brief zit een voorschrift voor de kinesist. Hij geeft u oefeningen voor uw enkel, uw kuit en uw schouder. Over ongeveer zes weken hebt u een afspraak bij de sportarts van ons ziekenhuis, op dinsdag 29 december om 10 uur. Hij beslist wanneer u weer mag trainen en een wedstrijd mag spelen. Sport niet voor die afspraak, ook al voelt u geen pijn meer: een spier met een scheur die nog niet genezen is, scheurt snel opnieuw.',
+        en: 'Physiotherapist and sports doctor. A sprain does not heal well if you only rest. So go to a physiotherapist within a week. A prescription for the physiotherapist comes with this letter. He will give you exercises for your ankle, your calf and your shoulder. In about six weeks you have an appointment with the sports doctor of our hospital, on Tuesday 29 December at 10 o’clock. He will decide when you may train and play a match again. Do not do any sport before that appointment, even if you no longer feel any pain: a muscle with a tear that has not yet healed tears again easily.',
+      },
+      {
+        nl: 'Wanneer komt u terug? Mocht de zwelling na drie dagen niet kleiner worden, mocht u koorts krijgen of mocht de pijn in uw kuit plotseling groter worden, kom dan terug naar de spoedafdeling of bel uw huisarts. De spoedafdeling is dag en nacht open, ook in het weekend. Hebt u vragen over deze brief? Bel ons dan op 016 12 34 56. Wij hopen dat u snel herstelt. Met vriendelijke groeten, dokter Claes, spoedafdeling.',
+        en: 'When do you come back? Should the swelling not get smaller after three days, should you get a fever or should the pain in your calf suddenly get worse, come back to A&E or ring your GP. A&E is open day and night, at weekends too. Do you have questions about this letter? Then ring us on 016 12 34 56. We hope you recover quickly. Kind regards, Doctor Claes, A&E department.',
+      },
+    ],
+    items: [
+      { paragraph: 0, nl: 'Wat lees je hier?', choices: ['een brief van een ziekenhuis', 'een verslag van een wedstrijd', 'een rekening van de huisarts'], answer: 'een brief van een ziekenhuis' },
+      { paragraph: 0, nl: 'Hoe is Bram naar de spoedafdeling gekomen?', answer: 'Hij is met een brancard naar de spoedafdeling gebracht.', accept: ['Met een brancard.', 'Hij werd met een brancard gebracht.', 'Hij is met een brancard gebracht.', 'Met een brancard, nadat hij tijdens een wedstrijd gevallen was.', 'Hij werd met een brancard naar de spoedafdeling gebracht.', 'Op een brancard.'] },
+      { paragraph: 1, nl: 'Bram heeft een gebroken bot in zijn enkel.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Niet waar' },
+      { paragraph: 1, nl: 'Wat hebben ze op de echografie gezien?', answer: 'Een zware verstuiking van de enkel en een kleine scheur in een spier van zijn kuit.', accept: ['Een verstuiking en een kleine scheur in een spier van zijn kuit.', 'Een zware verstuiking van de enkel en een kleine scheur in zijn kuit.', 'Een verstuiking en een scheur in een spier.', 'Een verstuiking van de enkel en een scheur in een spier van zijn kuit.', 'Hij heeft een zware verstuiking van de enkel en een kleine scheur in een spier van zijn kuit.', 'Een zware verstuiking en een kleine scheur in een spier van de kuit.'] },
+      { paragraph: 1, nl: 'Wat heeft Bram aan zijn schouder?', answer: 'Hij heeft een verrekking aan zijn schouder.', accept: ['Een verrekking.', 'Een verrekking, geen scheur.', 'Hij heeft een verrekking.', 'Aan zijn schouder heeft hij een verrekking.', 'Een verrekking, niet een scheur.'] },
+      { paragraph: 2, nl: 'Wat wil „geen narcose” hier zeggen?', choices: ['Bram was de hele tijd wakker.', 'Bram kreeg geen pijnstiller.', 'Bram sliep tijdens het hechten.'], answer: 'Bram was de hele tijd wakker.' },
+      { paragraph: 2, nl: 'Wie verwijdert de draden, en wanneer?', answer: 'De huisarts verwijdert de draden na tien dagen.', accept: ['De huisarts, na tien dagen.', 'Zijn huisarts, na tien dagen.', 'Na tien dagen, door de huisarts.', 'Na tien dagen, door zijn huisarts.', 'Zijn huisarts verwijdert ze na tien dagen.', 'De huisarts verwijdert ze na tien dagen.', 'Na tien dagen worden ze door zijn huisarts verwijderd.', 'Zijn huisarts verwijdert de draden na tien dagen.'] },
+      { paragraph: 3, nl: 'Waarom bleef Bram een nacht in het ziekenhuis?', answer: 'Omdat hij na de wedstrijd duizelig was en veel pijn had.', accept: ['Omdat hij duizelig was en veel pijn had.', 'Hij was duizelig en had veel pijn.', 'Omdat hij duizelig was.', 'Hij was duizelig.', 'Omdat hij duizelig was en pijn had.', 'Hij was na de wedstrijd duizelig en had veel pijn.'] },
+      { paragraph: 3, nl: 'Wat toonde de verpleegkundige tijdens het bezoekuur aan de partner van Bram?', choices: ['hoe de zwachtel moet zitten', 'hoe het infuus werkt', 'de uitslag van de bloedafname'], answer: 'hoe de zwachtel moet zitten' },
+      { paragraph: 4, nl: 'Waarom legt Bram de ijszak in een handdoek?', answer: 'Zodat zijn huid niet beschadigd raakt.', accept: ['Zodat de huid niet beschadigd raakt.', 'Omdat zijn huid anders beschadigd raakt.', 'Anders raakt zijn huid beschadigd.', 'Om zijn huid te beschermen.', 'Zodat zijn huid niet beschadigd wordt.', 'Omdat de ijszak niet direct op zijn huid mag.'] },
+      { paragraph: 4, nl: 'Hoe lang draagt Bram zijn arm in de mitella?', answer: 'Hij draagt zijn arm een week in de mitella.', accept: ['Een week.', 'Eén week.', 'Een week lang.', 'Een week, zodat zijn schouder kan rusten.', 'Hij draagt hem een week.', 'Hij draagt zijn arm een week in de mitella, zodat zijn schouder kan rusten.'] },
+      { paragraph: 5, nl: 'Waarom mag Bram voor de afspraak bij de sportarts niet sporten?', choices: ['De spier kan opnieuw scheuren.', 'De kinesist wil dat niet.', 'Zijn knie is nog niet gehecht.'], answer: 'De spier kan opnieuw scheuren.' },
+      { paragraph: 5, nl: 'Wie beslist wanneer Bram weer een wedstrijd mag spelen?', answer: 'De sportarts beslist dat.', accept: ['De sportarts.', 'De sportarts van het ziekenhuis.', 'De sportarts beslist wanneer hij weer mag spelen.', 'De sportarts beslist wanneer hij weer een wedstrijd mag spelen.', 'Dat beslist de sportarts.', 'De sportarts van het ziekenhuis beslist dat.'] },
+      { paragraph: 6, nl: 'Wat doet Bram als hij koorts krijgt?', answer: 'Hij komt terug naar de spoedafdeling of hij belt zijn huisarts.', accept: ['Hij komt terug naar de spoedafdeling of belt zijn huisarts.', 'Hij komt terug naar de spoedafdeling.', 'Hij belt zijn huisarts.', 'Terug naar de spoedafdeling komen of zijn huisarts bellen.', 'Hij gaat terug naar de spoedafdeling of belt zijn huisarts.', 'Hij gaat terug naar de spoedafdeling of hij belt zijn huisarts.', 'Dan komt hij terug naar de spoedafdeling of belt hij zijn huisarts.'] },
+      { paragraph: 6, nl: 'Wat wil de spoedafdeling vooral met deze brief?', choices: ['dat Bram goed geneest', 'dat Bram snel weer sport', 'dat Bram de rekening betaalt'], answer: 'dat Bram goed geneest' },
+    ],
+  },
+  dutchOnly: [
+    {
+      type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+      instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+      items: [
+        { nl: 'Op welke afdeling van het ziekenhuis krijg je dag en nacht hulp na een ongeluk?', answer: 'de spoedafdeling', accept: ['spoedafdeling', 'een spoedafdeling', 'op de spoedafdeling'] },
+        { nl: 'Hoe heet het bed waarop een patiënt naar de ambulance gedragen wordt?', answer: 'de brancard', accept: ['brancard', 'een brancard'] },
+        { nl: 'Hoe heet de dokter die patiënten opereert en wonden hecht?', answer: 'de chirurg', accept: ['chirurg', 'een chirurg'] },
+        { nl: 'Je schouder moet rusten. Waarin draag je dan je arm?', answer: 'de mitella', accept: ['mitella', 'een mitella', 'in een mitella', 'in de mitella'] },
+        { nl: 'Hoe heet de brief die je van het ziekenhuis krijgt als je naar huis mag?', answer: 'de ontslagbrief', accept: ['ontslagbrief', 'een ontslagbrief'] },
+        { nl: 'Na een val is je enkel dik. Hoe heet dat dikke deel?', answer: 'de zwelling', accept: ['zwelling', 'een zwelling'] },
+      ],
+    },
+    {
+      type: 'drill', title: 'Zeg het anders',
+      instruction: 'Dutch only. Say each sentence differently, as the task beside it asks. Keep the meaning.',
+      items: [
+        { nl: 'De chirurg hechtte de wond aan de knie.', task: 'Zeg het in de lijdende vorm, met door', answer: 'De wond aan de knie werd door de chirurg gehecht.', accept: ['De wond aan de knie werd gehecht door de chirurg.'] },
+        { nl: 'Dit is de kinesist. Bram gaat elke dinsdag naar hem.', task: 'Zeg het in één zin, met naar wie', answer: 'Dit is de kinesist naar wie Bram elke dinsdag gaat.', accept: ['Dit is de kinesist, naar wie Bram elke dinsdag gaat.'] },
+        { nl: 'De pijn was groot. Toch kreeg Bram geen narcose.', task: 'Zeg het in één zin, met hoewel', answer: 'Hoewel de pijn groot was, kreeg Bram geen narcose.', accept: ['Bram kreeg geen narcose, hoewel de pijn groot was.', 'Bram kreeg geen narcose hoewel de pijn groot was.'] },
+        { nl: 'Als de zwelling groter wordt, kom dan terug.', task: 'Zeg het anders, met Mocht …', answer: 'Mocht de zwelling groter worden, kom dan terug.', accept: ['Mocht de zwelling groter worden, kom terug.'] },
+        { nl: 'Ga naar de sportarts voordat je weer traint.', task: 'Zeg het als een raad, met je zou … moeten', answer: 'Je zou naar de sportarts moeten gaan voordat je weer traint.', accept: ['Je zou naar de sportarts moeten gaan, voordat je weer traint.', 'Je zou voordat je weer traint naar de sportarts moeten gaan.', 'Voordat je weer traint, zou je naar de sportarts moeten gaan.'] },
+        { nl: 'De echografie werd gemaakt. Daarna wist de dokter dat het een verstuiking was.', task: 'Zeg het in één zin, met nadat', answer: 'Nadat de echografie gemaakt was, wist de dokter dat het een verstuiking was.', accept: ['Nadat de echografie was gemaakt, wist de dokter dat het een verstuiking was.', 'Nadat de echografie gemaakt werd, wist de dokter dat het een verstuiking was.', 'De dokter wist dat het een verstuiking was, nadat de echografie gemaakt was.', 'De dokter wist dat het een verstuiking was nadat de echografie gemaakt was.', 'De dokter wist dat het een verstuiking was, nadat de echografie was gemaakt.', 'De dokter wist dat het een verstuiking was nadat de echografie was gemaakt.'] },
+      ],
+    },
+  ],
+};

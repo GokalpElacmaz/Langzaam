@@ -1,3 +1,84 @@
 // Lesson 185 · B2 · b2-fotografie — Emma leert fotograferen
-// Reading part not written yet.
-export default null;
+// Reading part: an opinion piece by the teacher of Emma's photography course on how far a photo may be edited, with the figures of the school's competition (Dutch setting).
+export default {
+  reading: {
+    type: 'reading', title: 'Hoeveel mag je een foto bewerken?',
+    instruction: 'Emma follows a photography course at a school in the Netherlands. After the school’s yearly competition her teacher, who sat on the jury, writes this opinion piece. Read it one paragraph at a time and answer in Dutch: choose where there are buttons, type a full sentence where there is a box. Each paragraph’s English opens once its questions are answered. Watch the figures, and keep apart what the writer accepts and what the writer rejects.',
+    paragraphs: [
+      {
+        nl: 'Mening. Hoeveel mag je een foto bewerken? Door de docent van de cursus fotografie. Elk jaar is er op onze school in Nederland een wedstrijd voor mensen die fotografie als hobby hebben. Dit jaar kregen wij 640 foto’s, meer dan in alle jaren daarvoor. Ik zat in de jury en heb ze allemaal gezien. Bij bijna de helft dacht ik: mooi, maar is dit nog een foto? Een hemel die te blauw is, een gezicht zonder één rimpel, bergen die er in het echt niet staan. Daarover gaat dit stuk.',
+        en: 'Opinion. How much may you edit a photo? By the teacher of the photography course. Every year there is a competition at our school in the Netherlands for people who have photography as a hobby. This year we received 640 photos, more than in all the years before. I sat on the jury and saw them all. With almost half of them I thought: beautiful, but is this still a photo? A sky that is too blue, a face without a single wrinkle, mountains that are not there in reality. That is what this piece is about.',
+      },
+      {
+        nl: 'Wie denkt dat bewerken iets van deze tijd is, heeft het mis. Ook in de tijd van de foto’s in zwartwit werd er bewerkt, in de donkere kamer. Een fotograaf verwijderde een schaduw, maakte een wazig stuk scherper of gaf een portret meer contrast. Maar toen kostte dat veel tijd en moest je het kunnen. Vandaag doet een telefoon het meteen, met één filter, en vaak zonder dat je het vraagt.',
+        en: 'Anyone who thinks that editing is something of our time is mistaken. In the days of black-and-white photos, too, editing was done, in the darkroom. A photographer removed a shadow, made a blurred part sharper or gave a portrait more contrast. But then it took a lot of time and you had to know how. Today a phone does it at once, with one filter, and often without your asking.',
+      },
+      {
+        nl: 'Voor mij zijn er twee soorten bewerken. De eerste soort herstelt wat de camera slecht deed: de belichting was te donker, de hemel was te wit, het contrast was te zwak. Wie dat herstelt, is nog altijd eerlijk; hij toont wat hij met zijn eigen ogen zag. Ook een foto in zwartwit zetten of een stuk weg snijden om de compositie beter te maken vind ik geen probleem. De tweede soort verandert wat er was: iemand wordt uit de foto verwijderd, er wordt een andere hemel achter het huis gezet, een gezicht wordt jonger gemaakt. Dan is het geen foto meer, maar een sprookje.',
+        en: 'For me there are two kinds of editing. The first kind repairs what the camera did badly: the exposure was too dark, the sky was too white, the contrast was too weak. Anyone who repairs that is still honest; he shows what he saw with his own eyes. Putting a photo into black and white, or cutting a piece away to improve the composition, I do not find a problem either. The second kind changes what was there: someone is removed from the photo, a different sky is put behind the house, a face is made younger. Then it is no longer a photo, but a fairy tale.',
+      },
+      {
+        nl: 'Nu de cijfers van onze wedstrijd. Bij 290 van de 640 foto’s schreef de fotograaf dat zij niet of bijna niet bewerkt waren. Aan de fotografen van de dertig beste foto’s vroegen wij om ook het origineel te sturen: de foto die uit de camera kwam, voor zij bewerkt werd. Toen zagen wij dat er bij elf van de dertig iets bij gezet of verwijderd was. Soms zie je dat al als je een foto heel groot op het scherm zet: waar iets verwijderd is, kloppen de pixels niet meer. Die elf foto’s hebben wij uit de wedstrijd verwijderd. Niet omdat ze lelijk waren, drie ervan waren heel mooi, maar omdat onze regels dat vragen.',
+        en: 'Now the figures of our competition. For 290 of the 640 photos the photographer wrote that they had not, or hardly, been edited. We asked the photographers of the thirty best photos to send the original as well: the photo that came out of the camera, before it was edited. Then we saw that in eleven of the thirty something had been added or removed. Sometimes you can already see that when you put a photo very large on the screen: where something has been removed, the pixels no longer fit. We removed those eleven photos from the competition. Not because they were ugly, three of them were very beautiful, but because our rules require it.',
+      },
+      {
+        nl: 'Dat het anders kan, toonde een van mijn studenten: Emma, uit België. Zij fotografeert pas sinds dit jaar. Op haar foto staat haar broer in tegenlicht, als een donkere schaduw voor een heldere hemel, met een boom op de voorgrond en bergen op de achtergrond. Zij gebruikte een statief, geen flits en geen filter. Thuis gaf zij de foto alleen wat meer contrast. De foto is niet zonder fouten: de boom is een beetje wazig, en met een andere lens was hij scherper geweest. Toch won zij de derde prijs, omdat de compositie klopt en omdat je voelt dat zij daar echt gestaan heeft.',
+        en: 'That it can be done differently was shown by one of my students: Emma, from Belgium. She has only been taking photos since this year. In her photo her brother stands against the light, as a dark shadow in front of a clear sky, with a tree in the foreground and mountains in the background. She used a tripod, no flash and no filter. At home she only gave the photo a little more contrast. The photo is not without faults: the tree is a little blurred, and with a different lens it would have been sharper. Still she won third prize, because the composition is right and because you feel that she really stood there.',
+      },
+      {
+        nl: 'Niet al mijn collega’s zijn het met mij eens. Een van hen vindt mij te streng. Zij zegt dat fotografie altijd al kiezen was: welke lens je neemt, waar je gaat staan, wat scherp is en wat wazig blijft. Daar heeft zij gelijk in. Een foto toont nooit alles. Maar kiezen wat je toont, is iets anders dan tonen wat er niet was. En hoe makkelijker het bewerken wordt, hoe belangrijker het wordt om dat te blijven zeggen.',
+        en: 'Not all my colleagues agree with me. One of them thinks I am too strict. She says that photography has always been a matter of choosing: which lens you take, where you go and stand, what is sharp and what stays blurred. She is right about that. A photo never shows everything. But choosing what you show is something different from showing what was not there. And the easier editing becomes, the more important it becomes to keep saying so.',
+      },
+      {
+        nl: 'Wat ik zeg tegen wie begint: leer eerst kijken. Zou je foto beter zijn met ander licht? Kom dan een uur later terug, en maak het licht niet thuis op je laptop. Staat er op de achtergrond iets wat je niet wilt zien? Zet dan een stap naar links. Wil er iemand voor je poseren? Zet hem dan niet in de volle zon, maar in de schaduw. Wie zo werkt, heeft na een jaar minder foto’s op zijn geheugenkaart, maar betere. En hij hoeft thuis bijna niets meer te bewerken.',
+        en: 'What I say to anyone who is starting: first learn to look. Would your photo be better with different light? Then come back an hour later, and do not make the light at home on your laptop. Is there something in the background that you do not want to see? Then take a step to the left. Does someone want to pose for you? Then do not put him in full sun, but in the shade. Anyone who works like that has fewer photos on his memory card after a year, but better ones. And at home he hardly needs to edit anything any more.',
+      },
+      {
+        nl: 'Volgend jaar veranderen wij de regels van de wedstrijd niet, maar wij vragen bij elke foto meteen ook het origineel. Zo ziet de jury wat er veranderd is. Wie eerlijk bewerkt heeft, zal dat geen probleem vinden. En wie liever tekent dan fotografeert: daar is niets mis mee, maar zeg dan niet dat het een foto is.',
+        en: 'Next year we are not changing the rules of the competition, but with every photo we will ask for the original straight away. That way the jury sees what has been changed. Anyone who has edited honestly will not find that a problem. And anyone who prefers drawing to photographing: there is nothing wrong with that, but then do not say that it is a photo.',
+      },
+    ],
+    items: [
+      { paragraph: 0, nl: 'Wat lees je hier?', choices: ['de mening van een docent', 'de regels van een wedstrijd', 'een brief aan Emma'], answer: 'de mening van een docent' },
+      { paragraph: 0, nl: 'Hoeveel foto’s kreeg de school dit jaar voor de wedstrijd?', answer: 'De school kreeg 640 foto’s.', accept: ['640 foto’s.', '640.', 'Zij kreeg 640 foto’s.', 'Dit jaar kreeg de school 640 foto’s.', 'De school kreeg dit jaar 640 foto’s.', 'De school kreeg er 640.'] },
+      { paragraph: 1, nl: 'Waar werden foto’s in de tijd van zwartwit bewerkt?', answer: 'In de donkere kamer.', accept: ['In een donkere kamer.', 'Zij werden in de donkere kamer bewerkt.', 'Foto’s werden in de donkere kamer bewerkt.', 'Ze werden bewerkt in de donkere kamer.', 'De donkere kamer.'] },
+      { paragraph: 2, nl: 'Wat herstelt de eerste soort bewerken?', answer: 'Zij herstelt wat de camera slecht deed.', accept: ['Wat de camera slecht deed.', 'De eerste soort herstelt wat de camera slecht deed.', 'Die herstelt wat de camera slecht deed.', 'Het herstelt wat de camera slecht deed.', 'De eerste soort bewerken herstelt wat de camera slecht deed.'] },
+      { paragraph: 2, nl: 'Wat bedoelt de schrijver met “een sprookje”?', choices: ['De foto toont iets wat er niet was.', 'De foto is voor kinderen.', 'De foto is heel mooi.'], answer: 'De foto toont iets wat er niet was.' },
+      { paragraph: 3, nl: 'Bij hoeveel van de dertig beste foto’s was er iets bij gezet of verwijderd?', answer: 'Bij elf van de dertig.', accept: ['Bij elf.', 'Elf.', 'Bij 11.', '11.', 'Bij elf foto’s.', 'Bij 11 van de 30.', 'Bij elf van de dertig foto’s.', 'Bij elf van de dertig beste foto’s.', 'Elf van de dertig.'] },
+      { paragraph: 3, nl: 'De elf foto’s werden uit de wedstrijd verwijderd omdat ze lelijk waren.', choices: ['Waar', 'Niet waar', 'Staat er niet'], answer: 'Niet waar' },
+      { paragraph: 4, nl: 'Wat deed Emma thuis met haar foto?', answer: 'Zij gaf de foto wat meer contrast.', accept: ['Zij gaf de foto alleen wat meer contrast.', 'Zij gaf de foto meer contrast.', 'Zij gaf hem wat meer contrast.', 'Zij gaf hem meer contrast.', 'Emma gaf de foto wat meer contrast.', 'Emma gaf de foto alleen wat meer contrast.', 'Emma gaf de foto meer contrast.', 'Zij gaf haar foto wat meer contrast.', 'Zij gaf haar foto meer contrast.'] },
+      { paragraph: 4, nl: 'Waarom won Emma de derde prijs?', answer: 'Omdat de compositie klopt en omdat je voelt dat zij daar echt gestaan heeft.', accept: ['Omdat de compositie klopt.', 'Omdat de compositie klopt en je voelt dat zij daar echt gestaan heeft.', 'Omdat je voelt dat zij daar echt gestaan heeft.', 'De compositie klopt.', 'De compositie klopt en je voelt dat zij daar echt gestaan heeft.', 'Omdat de compositie van haar foto klopt.', 'Omdat de compositie klopt en omdat je voelt dat zij er echt gestaan heeft.'] },
+      { paragraph: 5, nl: 'Wat vindt de schrijver van het argument van de collega?', choices: ['Het klopt, maar er is meer.', 'Het is helemaal fout.', 'Het is te moeilijk.'], answer: 'Het klopt, maar er is meer.' },
+      { paragraph: 6, nl: 'Wat moet je doen als er op de achtergrond iets staat wat je niet wilt zien?', answer: 'Je moet een stap naar links zetten.', accept: ['Een stap naar links zetten.', 'Zet een stap naar links.', 'Je zet een stap naar links.', 'Dan zet je een stap naar links.', 'Dan moet je een stap naar links zetten.', 'Zet dan een stap naar links.'] },
+      { paragraph: 6, nl: 'Met welke zin zou de schrijver het eens zijn?', choices: ['Leer kijken voor je bewerkt.', 'Een dure camera maakt de beste foto’s.', 'Elke foto moet bewerkt worden.'], answer: 'Leer kijken voor je bewerkt.' },
+      { paragraph: 7, nl: 'Wat vraagt de school volgend jaar bij elke foto?', answer: 'De school vraagt ook het origineel.', accept: ['Het origineel.', 'Ook het origineel.', 'De school vraagt het origineel.', 'Zij vraagt ook het origineel.', 'Zij vraagt het origineel.', 'De school vraagt bij elke foto ook het origineel.', 'De school vraagt bij elke foto het origineel.', 'Bij elke foto vraagt de school ook het origineel.'] },
+      { paragraph: 7, nl: 'Hoe staat de schrijver tegenover bewerken?', choices: ['Het mag, als het eerlijk blijft.', 'Het mag nooit.', 'Alles mag.'], answer: 'Het mag, als het eerlijk blijft.' },
+    ],
+  },
+  dutchOnly: [
+    {
+      type: 'drill', title: 'Welk woord is het?', task: 'Noem het woord, met de of het',
+      instruction: 'Dutch only. Read each description and type the word it describes, with de or het.',
+      items: [
+        { nl: 'Waar zet je de camera op, zodat zij stil blijft staan en de foto scherp wordt?', answer: 'het statief', accept: ['statief', 'een statief', 'op het statief', 'op een statief'] },
+        { nl: 'Hoe heet het korte, sterke licht dat de camera geeft als het te donker is?', answer: 'de flits', accept: ['flits', 'een flits'] },
+        { nl: 'Hoe heet het deel van de foto dat ver weg is, achter de mensen?', answer: 'de achtergrond', accept: ['achtergrond', 'een achtergrond'] },
+        { nl: 'Hoe heet het licht dat van achter je broer komt, zodat hij op de foto een donkere schaduw wordt?', answer: 'het tegenlicht', accept: ['tegenlicht'] },
+        { nl: 'Hoe heet de kleine kaart in de camera waar de foto’s op staan?', answer: 'de geheugenkaart', accept: ['geheugenkaart', 'een geheugenkaart'] },
+        { nl: 'Hoe heet het glas voor aan de camera, waar het licht door naar binnen komt?', answer: 'de lens', accept: ['lens', 'een lens'] },
+      ],
+    },
+    {
+      type: 'drill', title: 'Zeg het anders',
+      instruction: 'Dutch only. Say each sentence differently, as the task beside it asks. Keep the meaning.',
+      items: [
+        { nl: 'De jury verwijdert elf foto’s uit de wedstrijd.', task: 'Zeg het in de lijdende vorm, met door', answer: 'Elf foto’s worden door de jury uit de wedstrijd verwijderd.', accept: ['Elf foto’s worden uit de wedstrijd verwijderd door de jury.', 'Elf foto’s worden door de jury verwijderd uit de wedstrijd.', 'Er worden door de jury elf foto’s uit de wedstrijd verwijderd.', 'Er worden elf foto’s door de jury uit de wedstrijd verwijderd.'] },
+        { nl: 'Emma heeft de foto van haar broer op haar laptop bewerkt.', task: 'Zeg het in de lijdende vorm, met door', answer: 'De foto van haar broer is door Emma op haar laptop bewerkt.', accept: ['De foto van haar broer is op haar laptop door Emma bewerkt.', 'De foto van haar broer is door Emma bewerkt op haar laptop.', 'De foto van haar broer is op haar laptop bewerkt door Emma.', 'De foto van haar broer werd door Emma op haar laptop bewerkt.'] },
+        { nl: 'De boom is een beetje wazig. Toch wint Emma een prijs.', task: 'Zeg het in één zin, met hoewel', answer: 'Hoewel de boom een beetje wazig is, wint Emma een prijs.', accept: ['Emma wint een prijs, hoewel de boom een beetje wazig is.', 'Emma wint een prijs hoewel de boom een beetje wazig is.', 'Hoewel de boom een beetje wazig is, wint Emma toch een prijs.'] },
+        { nl: 'Dit is de lens. Emma heeft er de bergen mee gefotografeerd.', task: 'Zeg het in één zin, met waarmee', answer: 'Dit is de lens waarmee Emma de bergen heeft gefotografeerd.', accept: ['Dit is de lens waarmee Emma de bergen gefotografeerd heeft.'] },
+        { nl: 'Emma had geen andere lens. De boom was niet scherp.', task: 'Zeg het in één zin: begin met Als Emma een andere lens had gehad', answer: 'Als Emma een andere lens had gehad, was de boom scherp geweest.', accept: ['Als Emma een andere lens had gehad, zou de boom scherp zijn geweest.', 'Als Emma een andere lens had gehad, zou de boom scherp geweest zijn.', 'Als Emma een andere lens had gehad, dan was de boom scherp geweest.', 'Als Emma een andere lens had gehad, was de boom wel scherp geweest.'] },
+        { nl: 'Zet je broer in de schaduw.', task: 'Zeg het als een raad, met je zou … moeten', answer: 'Je zou je broer in de schaduw moeten zetten.', accept: ['Je zou je broer moeten zetten in de schaduw.', 'Je broer zou je in de schaduw moeten zetten.'] },
+      ],
+    },
+  ],
+};
