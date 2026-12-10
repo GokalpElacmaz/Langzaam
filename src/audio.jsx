@@ -5,6 +5,8 @@ import { stripMarkup } from './curriculum/text.js';
 
 const Context = createContext(null);
 const lookup = (text) => manifest[text] || manifest[Object.keys(manifest).find(k => k.toLowerCase() === text.toLowerCase())];
+const AUDIO_BASE = (import.meta.env?.VITE_AUDIO_BASE_URL || '').replace(/\/$/, '');
+const SKIP_LOCAL_AUDIO = import.meta.env?.VITE_IOS_OFFLINE_AUDIO === 'true' && !AUDIO_BASE;
 
 export function AudioProvider({ children, slow }) {
   const player = useRef(null);
@@ -21,17 +23,26 @@ export function AudioProvider({ children, slow }) {
     setPlaying(key);
     const entry = lookup(text);
     const recording = entry && (entry[voice] || entry[entry.default]);
-    if (recording) {
-      const audio = new Audio(recording[slow ? 'slow' : 'normal']);
+    if (recording && !SKIP_LOCAL_AUDIO) {
+      const path = recording[slow ? 'slow' : 'normal'];
+      const audio = new Audio(AUDIO_BASE ? `${AUDIO_BASE}${path}` : path);
       player.current = audio;
       audio.onended = () => { if (player.current === audio) { player.current = null; onDone(); } };
       try { await audio.play(); return; } catch { if (player.current !== audio) return; }
     }
     if ('speechSynthesis' in window) {
-      const browserVoice = window.speechSynthesis.getVoices().find(v => v.lang.replace('_', '-').startsWith('nl'));
-      if (browserVoice) {
+      const preferred = (voice || entry?.default || '').toLowerCase();
+      const dutchVoices = window.speechSynthesis.getVoices().filter(v => v.lang.replace('_', '-').startsWith('nl'));
+      const browserVoice = (preferred && dutchVoices.find(v => v.name.toLowerCase().includes(preferred))) || dutchVoices[0];
+      if (browserVoice || SKIP_LOCAL_AUDIO || AUDIO_BASE) {
         const utterance = new SpeechSynthesisUtterance(text);
-        utterance.voice = browserVoice; utterance.lang = browserVoice.lang; utterance.rate = slow ? .7 : .9;
+        if (browserVoice) {
+          utterance.voice = browserVoice;
+          utterance.lang = browserVoice.lang;
+        } else {
+          utterance.lang = preferred === 'ellen' ? 'nl-BE' : 'nl-NL';
+        }
+        utterance.rate = slow ? .7 : .9;
         utterance.onend = onDone;
         utterance.onerror = () => { setPlaying(''); setError('Audio is unavailable. You can still use the written exercises.'); };
         window.speechSynthesis.speak(utterance); return;

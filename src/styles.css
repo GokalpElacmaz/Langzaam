@@ -188,3 +188,15 @@ textarea.drill-input.block{display:block;resize:none;overflow:hidden;line-height
 .app-loading{min-height:100vh}
 .settings-panel .secondary-button.full-width+.secondary-button.full-width{margin-top:10px}
 .restore-error{margin:12px 0 0;color:#9a5b1e;font-size:14px}
+.catch-up{padding:18px 0 4px;border-top:1px solid #e4eadb;margin-top:18px}.catch-up label strong{display:block;font-size:12px;font-weight:500;color:#6c8459}.catch-up label small{display:block;font-size:11px;line-height:1.7;color:#7c8b6d;margin-top:7px}.catch-up-row{display:flex;gap:10px;margin-top:12px}.catch-up-row select{flex:1;min-width:0;min-height:43px;border:1px solid #d7dfce;border-radius:5px;background:#fffef9;color:#45633a;font:inherit;font-size:12px;padding:0 10px}.catch-up-row .secondary-button:disabled{opacity:.45}.catch-up-note{font-size:11px;color:#7c8b6d;margin-top:10px}
+
+@supports (padding-top: env(safe-area-inset-top)) {
+  body { padding-bottom: env(safe-area-inset-bottom); }
+  .topbar { height: calc(76px + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); }
+  .sidebar { padding-top: calc(36px + env(safe-area-inset-top)); padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+  .mobile-menu { top: calc(16px + env(safe-area-inset-top)); }
+  @media (max-width: 700px) {
+    .topbar { height: calc(67px + env(safe-area-inset-top)); }
+    .sidebar { padding-top: calc(35px + env(safe-area-inset-top)); }
+  }
+}

@@ -1,0 +1,110 @@
+name: Build Unsigned iOS IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      audio_base_url:
+        description: 'Optional base URL hosting /audio/*.m4a (leave empty to use iOS built-in Ellen/Xander Dutch TTS offline)'
+        required: false
+        default: ''
+
+jobs:
+  build-unsigned-ipa:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository (excluding 2.1 GB public/audio)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/public/audio/
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install JavaScript dependencies
+        run: npm ci || npm install
+
+      - name: Build slim iOS web bundle (with illustrations, excluding raw .m4a files)
+        env:
+          VITE_AUDIO_BASE_URL: ${{ inputs.audio_base_url }}
+          VITE_IOS_OFFLINE_AUDIO: 'true'
+        run: node scripts/build-ios-web.mjs
+
+      - name: Generate native iOS Capacitor project
+        run: |
+          npm install --no-save @capacitor/core@8 @capacitor/cli@8 @capacitor/ios@8
+          npx cap add ios
+          npx cap sync ios
+
+      - name: Install Langzaam iOS AppIcon
+        run: |
+          ICON_DIR="ios/App/App/Assets.xcassets/AppIcon.appiconset"
+          cp ios-assets/icon-1024.png "$ICON_DIR/AppIcon-512@2x.png"
+          cat > "$ICON_DIR/Contents.json" << 'JSON'
+          {
+            "images": [
+              {
+                "filename": "AppIcon-512@2x.png",
+                "idiom": "universal",
+                "platform": "ios",
+                "size": "1024x1024"
+              }
+            ],
+            "info": {
+              "author": "xcode",
+              "version": 1
+            }
+          }
+          JSON
+
+      - name: Build unsigned iOS archive
+        run: |
+          set -euo pipefail
+          if [ -d "ios/App/App.xcworkspace" ]; then
+            BUILD_TARGET=(-workspace ios/App/App.xcworkspace)
+          else
+            BUILD_TARGET=(-project ios/App/App.xcodeproj)
+          fi
+
+          xcodebuild \
+            "${BUILD_TARGET[@]}" \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/Langzaam.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            AD_HOC_CODE_SIGNING_ALLOWED=NO \
+            COMPILER_INDEX_STORE_ENABLE=NO \
+            archive
+
+      - name: Verify web bundle and package unsigned IPA
+        env:
+          IPA_NAME: Langzaam-unsigned.ipa
+        run: |
+          set -euo pipefail
+          APP_PATH=$(find "$RUNNER_TEMP/Langzaam.xcarchive/Products/Applications" -maxdepth 1 -name "*.app" -print -quit)
+          if [ -z "$APP_PATH" ] || [ ! -f "$APP_PATH/public/index.html" ]; then
+            echo "ERROR: Built App.app or public/index.html missing"
+            exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$APP_PATH" "$RUNNER_TEMP/ipa/Payload/"
+          (cd "$RUNNER_TEMP/ipa" && zip -qry "$GITHUB_WORKSPACE/$IPA_NAME" Payload)
+          ls -lh "$GITHUB_WORKSPACE/$IPA_NAME"
+
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Langzaam-unsigned-ipa
+          path: Langzaam-unsigned.ipa
+          retention-days: 30

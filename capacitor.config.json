@@ -1,0 +1,10 @@
+{
+  "appId": "com.gokalpelacmaz.langzaam",
+  "appName": "Langzaam",
+  "webDir": "dist-ios",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#faf9f6",
+    "preferredContentMode": "mobile"
+  }
+}
